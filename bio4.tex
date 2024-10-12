@@ -1,0 +1,1302 @@
+\documentclass{article}
+\usepackage{amssymb}
+\usepackage{amsthm}
+\usepackage{amsmath}
+\usepackage{cite}
+\usepackage{mathrsfs}
+\theoremstyle{definition}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{question}[theorem]{Question}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{definition}{Definition}
+\def\path{\mathrm{path}}
+
+\begin{document}
+
+\title{Atomic Species: A species notion based on identical ancestor points}
+
+\author{Samuel Alexander}
+
+\maketitle
+
+\section{Introduction}
+
+Studying a two-parent analog of the Wright-Fisher population model
+with constant population size $n\gg 1$,
+Chang observed \cite{chang1999recent} that with high probability,
+everyone alive at least $1.77\log_2(n)$ generations ago was either a
+common ancestor of all present-day individuals or a common non-ancestor of
+all present-day individuals. More realistic simulations confirmed that
+probably within the past ten thousand years, there was a point at which
+every living human was either a common ancestor or a common non-ancestor
+of all humans alive today; the most recent such time is called the
+identical ancestor point \cite{rohde2004modelling} (implicitly: for
+\emph{homo sapiens} as of the date of that paper's publication).
+
+Chang suggested, in \cite{chang1999recent}
+and \cite{changreply}, that this identical ancestor point could
+help us better understand species trees ``with a reality that is not tied to
+or derived from gene trees'' but purely from genealogy.
+From the idea of identical ancestor points, we derive a certain
+axiom that can be imposed upon
+sets of organisms: some organism-sets satisfy the axiom
+and some do not; we argue that species should be defined so as to satisfy it.
+We show that this axiom plus a certain weak
+convexity axiom already uniquely determine species up to a certain
+equivalence relation. And if a certain two other reasonable axioms are
+imposed on species,
+then every organism is a member of some maximal set satisfying all four
+axioms. These maximal sets satisfy (up to the above-mentioned equivalence relation)
+a strong desideratum identified by Velasco: they are
+`{``}collapsible'' and can be treated like a single point with
+respect to every other part of the Tree of Life' \cite{velasco2009monophyly},
+thus we call them \emph{atomic species}.
+
+Given only the birthdates and parent-child relationships of a set of organisms
+(a directed graph where edges are directed from parents to children and every
+vertex has a real number birthdate),
+we would like to classify those organisms into species. How can we do so?
+What abstract properties should species satisfy, and what properties can we
+assume about the larger graph? In other words, what
+distinguishes such biological graphs and their species?
+For example, an organism should never be born earlier than its own parents.
+One might be tempted to suggest
+that organisms are always the same species as their parents, but this would
+have undesirable consequences: if the full biological graph is connected, then
+this constraint would imply that every species is empty or contains every
+organism.
+
+We consider the above questions under the simplifying assumption that the
+biological graph of all organisms is infinite, i.e., that life will never fully
+go extinct. Alexander pointed out \cite{alexander2013infinite} that
+this simplifying assumption is implicit in certain parts of Darwin's
+\emph{Origin of Species} \cite{darwin2004origin} and Hennig's
+\emph{Phylogenetic Systematics} \cite{hennig1999phylogenetic}.
+The idea of including \emph{future} as well as present and past organisms
+in our study of species was made explicit by D.J.\ Kornet
+\cite{kornet1993permanent,kornet1995internodons,kornet2005composite}.
+
+Whatever axioms one decides to impose upon species, it seems natural to
+require species to be extrema (either maxima or minima) with respect to
+those axioms. This is because it seems undesirable for $S_1\subsetneq S_2$
+to be two competing different species candidates.
+The atomic species
+we define in this paper are maximal organism-sets subject to a certain
+four axioms. In order to prove the existence of these maxima, we develop
+a general framework which could also be applied to prove existence of extrema
+of other sets of axioms.
+
+The layout of the paper is as follows.
+\begin{itemize}
+    \item
+    In Section \ref{biospheresection} we impose some assumptions on the
+    parent-child graph of all living organisms.
+    \item
+    In Section \ref{speciesaxiomssection} we introduce four species axioms:
+    the \emph{universal descendant property}
+    (motivated by identical ancestor points),
+    the \emph{convexity property}, the \emph{common ancestor} property,
+    and the \emph{reflection property}.
+    % \item
+    % In Section \ref{iapsection} we discuss the identical ancestor point property.
+    %We also discuss its relationship to the so-called Knight-Darwin Law.
+    \item
+    In Section \ref{objectivespeciessection} we show that if species are
+    assumed to satisfy the universal descendant property and the convexity
+    property, then, modulo a natural equivalence
+    relation, the subjective nature of species definition is reduced.
+    \item
+    In Section \ref{genericitysection} we develop a general framework for ensuring
+    existence of maximal or minimal organism-sets
+    subject to species axioms.
+    \item
+    In Section \ref{inclusivespeciessectn} we introduce what we call
+    atomic species. These are maximal organism-sets satisfying the universal
+    descendant, convexity, common ancestor, and reflection properties.
+    We show that every organism inhabits some atomic species.
+    \item
+    In Section \ref{summarysection} we summarize and make concluding remarks.
+\end{itemize}
+
+% Note to self: Mention connection to "If a random walk has a recurrent state x then all possible states are recurrent" (Loeve p.392)
+
+\section{Infinite Biospheres}
+\label{biospheresection}
+
+A key informal criterion of species is that members of the same species should be
+able to have common descendants. Such hypothetical abilities, however, are not
+captured by the raw structure of parent-child relations and birthdates. Yes, if
+two vertices share a child, we can say they are capable of having common descendants,
+but the converse is not so clear. Given only that two organisms have no common
+descendant as of today, we cannot conclude that they will never have a common
+descendant. Thus, if we are to define species solely in terms of parent-child
+relationships and birthdates, it seems these definitions must depend not only
+on past and present parent-child relations, but also on future such
+relations\footnote{In our decision to include future organisms in the graph
+of all living organisms, we follow
+\cite{kornet1993permanent, kornet1995internodons, kornet2005composite}.}.
+And indeed, not just finitely far in the future, but infinitely far in the future,
+for if all life goes extinct at a certain date, then no organisms alive at that
+date can possibly share descendants, which renders species classification trivial.
+Thus, as simplifying assumption, we shall assume our biological graphs are infinite.
+
+To be clear, we are not claiming that life in reality will necessarily last
+forever. Rather, we are considering the infinitude of future life as a simplifying
+assumption in the same way that physicists assume translation symmetry in crystals.
+No crystal in the real world is infinite, but it is convenient to act as if crystals
+are infinite, and the resulting translation symmetries help us understand physics.
+In the same way, even if life cannot continue forever in reality, by assuming that
+it does continue forever, we can gain insight into the combinatorial
+structure of life. See \cite{alexander2013infinite} for additional justification
+for this simplifying assumption. In particular, Alexander argues that both
+Charles Darwin and Willi Hennig made this assumption (we will see an instance
+of Darwin's usage of this assumption when we consider the Knight-Darwin Law in
+Section \ref{iapkdwsubsection}).
+
+In addition to this infinitary assumption, we will make some additional assumptions.
+We assume organisms have real number birthdates,
+that parents are born before children,
+and that at most finitely many organisms have birthdates earlier than any
+given real number. Finally, we assume no organism has infinitely many children.
+
+In the context\footnote{In representing the set of all living organisms
+as a directed graph, we follow \cite{dress2010species}.}
+of a directed graph $G$, we will use the following terminology.
+We will say vertex $v$ is a \emph{parent} of vertex $w$ (and that $w$ is a
+\emph{child} of $v$) if there is an edge directed from $v$ to $w$.
+We will say $v$ is an \emph{ancestor} of $w$ (and that $w$ is a \emph{descendant}
+of $v$) if there is a sequence $v=v_1,\ldots,v_n=w$ such that each $v_i$
+is a parent of $v_{i+1}$. By abuse of notation, we will write $v\in G$ to
+indicate that $v$ is a vertex of $G$, and we will write $S\subseteq G$ (and call
+$S$ a \emph{subset} of $G$) if $S$ is a subset of the set of vertices of $G$.
+
+\begin{definition}
+\label{infinitebiospheredefn}
+    An \emph{infinite biosphere} is an infinite directed graph $G$ along with
+    a birthdate function $t$
+    assigning a birthdate $t(v)\in \mathbb R$ to every vertex $v$ of $G$,
+    such that:
+    \begin{itemize}
+        \item Whenever $v$ is a parent of $w$, then $t(v)<t(w)$.
+        \item For every $r\in\mathbb R$, at most finitely many $v\in G$
+            have $t(v)<r$.
+        \item Every vertex has at most finitely many children.
+        \item $G$ is infinite.
+    \end{itemize}
+\end{definition}
+
+We will frequently make use of the following lemma, or of reasoning similar
+to the proof thereof.
+
+\begin{lemma}
+    (K\"onig's Lemma)
+    If $G$ is an infinite biosphere and $v\in G$ has infinitely many descendants,
+    then there is an infinite directed path in $G$ starting at $v$.
+\end{lemma}
+
+\begin{proof}
+    Let $v_1=v$. Since $v_1$ has infinitely many descendants in $G$,
+    and since $v_1$ has only finitely many children, some child $v_2$ of $v_1$
+    has infinitely many descendants in $G$. Likewise, some child $v_3$ of $v_2$
+    has infinitely many descendants in $G$. This process continues forever,
+    defining an infinite directed path $v_1,v_2,v_3,\ldots$ in $G$ starting at $v$.
+\end{proof}
+
+\section{Identical Ancestor Points}
+\label{iapsection}
+
+The identical ancestor point (of humans, as of today) is described
+in \cite{rohde2004modelling}. It is the most recent time $p$ in the past
+such that every human alive at time $p$ was either an ancestor of
+every, or of no, human alive today. Rohde et al show that statistical
+models suggest the identical ancestor point might be quite recent.
+This has some amusing implications. For example,
+Plato reports \cite{alcibiades} that
+when Alcibiades boasted of having Eurysaces (and thus allegedly Zeus)
+as ancestor, Socrates countered by claiming Daedalus
+(and thus allegedly Zeus) as ancestor.
+But if the identical ancestor point is at least as recent as Eurysaces,
+and if any human alive today is a descendant of Eurysaces, then \emph{every}
+human alive today is a descendant of Eurysaces; and the same goes for Daedalus.
+
+The following definition generalizes
+the identical ancestor point to arbitrary sets of organisms and arbitrary times.
+
+\begin{definition}
+\label{basiciapdefn}
+    Suppose $G$ is an infinite biosphere, $q\in \mathbb R$,
+    and $S\subseteq G$. By $p(S,q)$ (the \emph{identical ancestor point
+    for $S$ at time $q$}), we mean the largest $p\in\mathbb R$
+    (if any) such that $p\leq q$ and such that
+    for all $v\in S$, if $t(v)\leq p$ then exactly
+    one of the following holds:
+    \begin{enumerate}
+        \item For every $w\in S$, if $t(w)\geq q$ then $v$ is an ancestor of $w$.
+        \item For every $w\in S$, if $t(w)\geq q$ then $v$ is not an ancestor of $w$.
+    \end{enumerate}
+\end{definition}
+
+\begin{lemma}
+    For all $G,q,S$ as in Definition \ref{basiciapdefn},
+    $p(S,q)$ exists.
+\end{lemma}
+
+\begin{proof}
+    Since $G$ has only finitely many vertices born before any given time,
+    it follows that there is some time $p_0\leq q$ so early that no
+    vertex in $G$ is
+    born before $p_0$. Thus $p_0$ is vacuously a candidate for $p(S,q)$.
+    Clearly the range of $t$ is discrete, so it follows that there is a maximum
+    candidate for $p(S,q)$.
+\end{proof}
+
+We find the reverse question much more interesting.
+
+\begin{definition}
+\label{reverseiapdefn}
+    Let $G$ be an infinite biosphere, $p\in\mathbb R$, $S\subseteq G$.
+    By $q(S,p)$ (the \emph{reverse identical ancestor point for $S$ at time
+    $p$}) we mean the smallest $q\in\mathbb R$ (if any) such that
+    $p\leq q$ and such that
+    for all $v\in S$, if $t(v)\leq p$ then exactly one of the following holds:
+    \begin{enumerate}
+        \item
+        For every $w\in S$, if $t(w)\geq q$ then $v$ is an ancestor of $w$.
+        \item
+        For every $w\in S$, if $t(w)\geq q$ then $v$ is not an ancestor of $w$.
+    \end{enumerate}
+\end{definition}
+
+\begin{lemma}
+    There exist $G$, $p$, $S$ as in Definition \ref{reverseiapdefn}
+    such that $q(S,p)$ is undefined.
+\end{lemma}
+
+\begin{proof}
+    Let $G$ consist of two infinite directed paths
+    paths $v_1,v_2,\ldots$ and $w_1,w_2,\ldots$ with no
+    vertices in common,
+    with each $t(v_i)=t(w_i)=i$.
+    Let $S=G$. For any
+    $p\geq 1$, $q(S,p)$ is undefined because for all $q>p$,
+    $v_1$ has descendants in $S$ born later than $q$ and also
+    non-descendants in $S$ born later than $q$.
+\end{proof}
+
+\begin{definition}
+    Let $G$ be an infinite biosphere, $S\subseteq G$. We say $S$ has the
+    \emph{identical ancestor point property} (or the \emph{IAP property})
+    if for every $p\in\mathbb R$,
+    $q(S,p)$ is defined.
+\end{definition}
+
+We consider the IAP property to be biologically plausible for species $S$.
+If $S$ fails to satisfy the IAP property, then this implies that there is some
+organism $v$ in $S$ such that, no matter how far into the future we look, there are
+always descendants of $v$ in $S$ and also non-descendants of $v$ in $S$.
+If $S_1$ is the set of descendants of $v$ in $S$ and $S_2$ is the set of
+non-descendants of $v$ in $S$, then $S_1$ and $S_2$ therefore define a permanent
+split in $S$. According to Hennig \cite{hennig1999phylogenetic},
+such a permanent split should be a speciation
+event, and the different sides $S_1$ and $S_2$ of the split
+cannot be within the same species.
+
+Furthermore, consider what would happen if we deliberately tried
+to engineer a failure of the IAP property in, say, humans. For example, we might
+launch a colony spaceship away from Earth at lightspeed, so that if $p$
+is one of the original colony-members, then no matter how far in the future we look,
+there will always be human descendants of $p$ (on the colony-ship) and
+human non-descendants of $p$ (on Earth). But in actual practice, the members of
+the colony would inhabit a different environment than the humans on Earth, and so
+over a long enough time, the two groups would follow different evolutionary
+paths, and would cease to be the same species. They could not \emph{both} remain
+human.
+
+Two potential ways to define species are: define species to be minimal sets of
+organisms satisfying such-and-such largeness properties; or define species to
+be maximal sets of organisms satisfying such-and-such smallness properties.
+Largeness properties must be used in the minimality approach to avoid the resulting
+species from ending up empty or too small; smallness properties must be used in the maximality
+approach to avoid the resulting species from being all of $G$ (or all of a
+connected component of $G$).
+The IAP property is a smallness property, because it limits which organisms can
+be included in a species. In later sections we will see that the IAP property
+is very effective for defining species notions, when strategically combined with
+certain other properties. But first, we will restate the IAP property in a more
+useful form.
+
+\begin{lemma}
+    Let $G$ be an infinite biosphere, $S\subseteq G$.
+    The following are equivalent:
+    \begin{enumerate}
+        \item
+        $S$ has the IAP property.
+        \item
+        For every $v\in S$, at most one of the following can be true:
+        \begin{itemize}
+            \item
+            $S$ contains infinitely many descendants of $v$.
+            \item
+            $S$ contains infinitely many non-descendants of $v$.
+        \end{itemize}
+    \end{enumerate}
+\end{lemma}
+
+\begin{proof}
+    $(1\Rightarrow 2)$
+    Assume $S$ has the IAP property and let $v\in S$.
+    By the IAP property, $q(S,t(v))$ exists.
+    Since $t(v)\leq t(v)$, exactly one of the following holds:
+    \begin{itemize}
+        \item
+        For every $w\in S$, if $t(w)\geq q$ then $v$ is an ancestor of $w$.
+        \item
+        For every $w\in S$, if $t(w)\geq q$ then $v$ is not an ancestor of $w$.
+    \end{itemize}
+    Since all but finitely many vertices in $G$ are born after time $q$,
+    the former case implies that $S$ has only finitely many non-descendants of
+    $v$, and the latter case implies that $S$ has only finitely many
+    descendants of $v$.
+
+    $(2\Rightarrow 1)$
+    Let $p\in\mathbb R$.
+    Let $X_1$ be the set of vertices in $S$ with birthdate $\leq p$
+    and which have only finitely many descendants in $S$,
+    and let $X_2$ be the set of vertices in $S$ with birthdate $\leq p$
+    and which have infinitely many descendants in $S$.
+    Since $G$ is an infinite biosphere, $X_1$ and $X_2$ are finite.
+
+    Since each vertex in $X_1$ has only finitely many descendants,
+    the set $Y_1$ of descendants of vertices in $X_1$ is finite.
+    Thus there exists some real number $q_1$ larger than all the birthdates
+    of all the vertices in $Y_1$.
+
+    By (2), each member of $X_2$ is in fact ancestor of all but
+    finitely many members of $S$.
+    Since $X_2$ is finite, this implies that with finitely many
+    exceptions $E$,
+    every vertex in $S$ is a descendant of every member of $X_2$.
+    There exists some real number $q_2$ larger than all the birthdates of
+    all the vertices in $E$.
+
+    Clearly $\max\{q_1,q_2\}$ is a candidate for
+    $q(S,p)$, implying $q(S,p)$ exists.
+\end{proof}
+
+\subsection{The IAP property and the Knight-Darwin Law}
+\label{iapkdwsubsection}
+
+The Knight-Darwin Law \cite{darwin1898knight} is an axiom due to Charles Darwin
+and Andrew Knight. Darwin observed
+\cite{darwin2004origin} that
+even seemingly-asexual
+plants do sometimes sexually reproduce, for example, if a
+violent storm damages part of a flower which would usually
+shield the stamen. So motivated, Darwin suggested that life
+has the following property\footnote{The Knight-Darwin Law was recently
+used to illuminate the structure of
+internodons \cite{alexander2015alternative}. We have also argued that it
+arises naturally in the population dynamics of
+AI \cite{alexander2020agi}.}.
+
+\begin{definition}
+\label{kdldefn}
+    (The Knight-Darwin Law)
+    Suppose $G$ is an infinite biosphere, $S\subseteq G$.
+    We say that \emph{$S$ satisfies the Knight-Darwin Law}
+    if the following property holds: every infinite directed
+    path in $S$ passes through a vertex which has at least
+    two distinct parents in $S$.
+\end{definition}
+
+To be more precise, Darwin's suggestion would be that $G$ itself
+has the Knight-Darwin Law. We have generalized the law to subsets
+of $G$ in order to state a theorem connecting the Knight-Darwin
+Law to species notions and the IAP property.
+
+The Knight-Darwin Law vindicates our decision to consider infinite
+biospheres because it shows that Darwin was not reluctant to make
+the simplifying assumption, just like we do, that life will never
+go extinct. Indeed, if life goes extinct, then there \emph{are} no
+infinite directed paths in $G$, rendering the Knight-Darwin Law
+trivial and not worth stating. Darwin certainly would have
+been aware of this.
+
+The following variation of the Knight-Darwin Law is due
+to \cite{alexander2013infinite}.
+Note that the following definition is identical to Definition
+\ref{kdldefn} except that we change ``parents'' to ``children''.
+
+\begin{definition}
+    (The Dual Knight-Darwin Law)
+    Suppose $G$ is an infinite biosphere, $S\subseteq G$.
+    We say that \emph{$S$ satisfies the Dual Knight-Darwin Law}
+    if the following property holds:
+    every infinite directed path in $S$ passes through a vertex
+    which has at least two distinct children in $S$.
+\end{definition}
+
+The following result shows the power of the IAP property.
+This generalizes a theorem of \cite{alexander2013infinite}.
+
+\begin{theorem}
+    Let $G$ be an infinite biosphere.
+    Suppose $S\subseteq G$ has the IAP property.
+    If $S$ satisfies the Knight-Darwin law then $S$ satisfies
+    the dual Knight-Darwin law.
+\end{theorem}
+
+\begin{proof}
+    Assume $S$ satisfies Knight-Darwin.
+    Suppose $v_1,v_2,\ldots$ is an infinite path in $S$.
+    Since $S$ satisfies the Knight-Darwin Law, there are infinitely many
+    $i>1$ such that $v_i$ has a parent $w_i\not=v_{i-1}$,
+    $w_i\in S$. The fact that each $w_i$ has only finitely many
+    children implies there are infinitely many distinct $w_i$'s.
+    By the IAP property, $v_1$ is an ancestor of some $w_i$.
+    Fix such an $i$ and let $j$ be maximal such that $v_j$ is an ancestor
+    of $w_i$ (some such $j$ must exist since $w_i$ has only finitely many
+    ancestors). Since $v_j$ is an ancestor of $w_i$ but $v_{j+1}$ is not,
+    either $v_j$ has a different child than $v_{j+1}$ (in which case we are
+    done), or $v_{j+1}=w_i$. In the latter case, $v_i\not=v_{j+2}$ since
+    $w_i\not=v_{i-1}$, so $w_i=v_{j+1}$ has two distinct children
+    (namely $v_{j+2}$ and $v_i$) and we are done.
+\end{proof}
+
+Later we will show that the Knight-Darwin Law is implied by the IAP property
+plus two additional mild assumptions.
+The IAP property and the Knight-Darwin Law are examples of species axioms,
+which we will now proceed to discuss more generally.
+
+\section{Species Axioms}
+\label{speciesaxiomssection}
+
+\begin{definition}
+    By a \emph{species axiom} we mean a function $A$ which takes
+    an infinite biosphere $G$ and outputs a set $A(G)$ of
+    nonempty subsets of $G$. If $S\subseteq G$, we say that $S$
+    \emph{satisfies} species axiom $A$ if $S\in A(G)$.
+\end{definition}
+
+For the remainder of the section, we will give examples of species axioms;
+in this section, $G$ denotes an arbitrary infinite biosphere.
+
+\begin{definition}
+\label{convexitydefn}
+    (Convexity) Say that $S\subseteq G$ is \emph{convex} if the following
+    requirement holds:
+    \begin{itemize}
+        \item For every $v\in G$, if $v$ has an ancestor in $S$ and $v$
+            has a descendant in $S$, then $v\in S$.
+    \end{itemize}
+    Let $\mathrm{CONV}(G)$ be the set of all nonempty convex subsets of $G$.
+\end{definition}
+
+Convexity seems biologically plausible. If $v_1$ is an ancestor of $v_2$ and
+$v_1$ is in a species $S$, this might not necessarily imply $v_2\in S$,
+because maybe $v_2$ (or an intermediate organism between $v_1$ and $v_2$)
+mutated into a new species. But if additionally $v_2$ is an ancestor of $v_3\in S$,
+then it seems unlikely that the line from $v_1$ to $v_3$ could have mutated into
+a new species by the time it reached $v_2$, and then mutated back to the original
+species again by the time it reached $v_3$. Any such mutation apparently would
+be temporary and thus not significant enough to induce speciation.
+Indeed, if birds could give birth to dinosaurs, we would have to revise our basic
+ideas about bird and dinosaur species.
+
+\begin{definition}
+\label{CAdefn}
+    (Common Ancestor) Let $\mathrm{CA}(G)$ be the set of all subsets $S$ of
+    $G$ such that there is some $v\in S$ such that for every $w\in S$,
+    if $w\not=v$ then $w$ is a descendant of $v$.
+\end{definition}
+
+The $\mathrm{CA}$ species axiom is biologically plausible on the basis that mutations
+are infrequent. If a random mutation makes an organism more viable, it is
+plausible that said organism will reproduce in order to saturate its environment
+long before a second organism
+would undergo said mutation by random chance.
+
+\begin{definition}
+\label{reflectiondefn}
+    (Reflection) Say that $S\subseteq G$ has the \emph{reflection property}
+    if the following requirement holds.
+    \begin{itemize}
+        \item
+        For every $v\in S$, if $v$ has infinitely many descendants,
+        then $v$ has infinitely many descendants in $S$.
+    \end{itemize}
+    Let $\mathrm{REF}(G)$ be the set of nonempty subsets of $G$ with the
+    reflection property.
+\end{definition}
+
+The reflection property is motivated by reflection properties from mathematical
+logic \cite{carlson2001elementary}. It is
+biologically plausible as a species axiom because if an organism
+has many descendants in species $A$ and few (or no) descendants in species
+$B$, then $A$ would seem like a better choice for that organism itself, rather
+than $B$.
+
+\begin{definition}
+\label{iapaxiomdefn}
+    (The IAP axiom) Let $\mathrm{IAP}(G)$ denote the set of
+    nonempty subsets of $G$ with the IAP property. Thus,
+    $S\subseteq G$ satisfies $\mathrm{IAP}$ iff the following requirement
+    holds:
+    \begin{itemize}
+        \item There does not exist any $v\in S$ such that
+        $S$ contains infinitely many descendants of $v$ and infinitely
+        many non-descendants of $v$.
+    \end{itemize}
+\end{definition}
+
+For the reader's convenience, we gather the above species
+axioms in the following table.
+
+\begin{center}
+\begin{tabular}{ |c|c|c| } 
+ \hline
+ Axiom & Name & Definition \\
+ \hline
+ $\mathrm{CONV}$ & Convexity & Definition \ref{convexitydefn} \\
+ $\mathrm{CA}$ & Common Ancestor & Definition \ref{CAdefn}\\
+ $\mathrm{REF}$ & Reflection & Definition \ref{reflectiondefn}\\
+ $\mathrm{IAP}$ & Identical Ancestor Points & Definition \ref{iapaxiomdefn}\\
+ \hline
+\end{tabular}
+\end{center}
+
+In the following definition we introduce deliberate redundancy in
+our vocabulary. We follow the example of mathematical logicians,
+who use \emph{theory} and \emph{axiom schema} in the same sense
+technically (although there is an informal difference in the nuance
+of the two expressions).
+
+\begin{definition}
+    By a \emph{species theory} we mean a species axiom.
+    Informally, we will use \emph{species axiom} to refer to
+    simple functions like those in Section \ref{speciesaxiomssection},
+    and we will use \emph{species theory}
+    to refer to functions built up from simple species axioms.
+\end{definition}
+
+\begin{definition}
+    If $A_1,\ldots,A_n$ are species axioms,
+    let $A_1\wedge\cdots\wedge A_n$ be the species theory defined by
+    \[
+        (A_1\wedge\cdots\wedge A_n)(G) = A_1(G)\cap \cdots \cap A_n(G).
+    \]
+    If $\mathcal A$ is a set of species axioms,
+    $\bigwedge \mathcal A$ is the species theory defined by
+    \[
+        (\bigwedge\mathcal A)(G) = \bigcap_{A\in\mathcal A}A(G).
+    \]
+    If $\mathcal A=\{A_\xi\}_{\xi\in X}$, we might also
+    write $\bigwedge_\xi A_\xi$ for $\bigwedge \mathcal A$.
+\end{definition}
+
+\subsection{More on the Knight-Darwin Law}
+
+The following theorem illustrates species axioms at work
+and further illuminates the strength of the IAP property.
+In some sense, this theorem also ``proves'' the Knight-Darwin
+Law; we imagine Charles Darwin and Andrew Knight would have
+been delighted to read this result.
+
+\begin{theorem}
+\label{kdlsuffcondthm}
+    (Knight-Darwin Law Sufficient Conditions)
+    Let $S\subseteq G$.
+    If $S$ satisfies $\mathrm{CONV}\wedge\mathrm{IAP}$
+    and $S$ contains two infinite directed paths with no vertices in common,
+    then $S$ satisfies the Knight-Darwin Law.
+\end{theorem}
+
+\begin{proof}
+    Let $P_1$ and $P_2$ be two infinite directed paths in $S$ with
+    no vertices in common.
+    Suppose $P$ is an infinite directed path in $S$, we must show $P$ includes
+    a vertex with at least two distinct parents in $S$.
+
+    % Case 1: All but finitely many vertices in $P$ are in $P_1$.
+    % Discarding a finite
+    % number of initial points, we may assume all vertices in $P$
+    % are in $P_1$.
+    % Thus $P$ has no vertices in common with $P_2$. Write
+    % $P_2$ as $v_1,v_2,v_3,\ldots$,
+    % $P$ as $w_1,w_2,\ldots$.
+    % Definition \ref{infinitebiospheredefn} implies no vertex has infinitely
+    % many ancestors, so there is some $i$ such that $v_i$ is not an ancestor
+    % of $w_1$. Since $v_i$ has infinitely many descendants in $S$ (namely
+    % $v_{i+1},v_{i+2},\ldots$), the IAP property ensures $v_i$ has some
+    % descendant $w_j$ in $P$ (we may take $j$ minimal such). By choice of
+    % $i$, we have $j>1$. Since $v_i$ is an ancestor of $w_j$, there is a
+    % finite directed path $v_i=u_1,u_2,\ldots,u_n=w_j$ in $G$.
+    % Either $u_{n-1}=v_i\in S$, or else $u_{n-1}$ has both a descendant in $S$
+    % (namely $w_j$) and an ancestor in $S$ (namely $v_i$), whence
+    % $\mathrm{CONV}$ ensures $u_{n-1}\in S$. Either way, $u_{n-1}\in S$.
+    % Thus, $w_j$ has two distinct parents in $S$, namely $w_{j-1}$ and $u_{n-1}$.
+
+    Case 1: All but finitely many vertices in $P_1$ are in $P$.
+    We may assume all vertices in $P_1$ are in $P$.
+    Write $P_1$ as $v_1,v_2,\ldots$, $P$ as $w_1,w_2,\ldots$.
+    By discarding finitely many vertices from $P$, we may assume
+    $v_1=w_1$.
+
+    Subcase 1.1: There is some $i$ such that $v_i\not=w_i$.
+    We may take such an $i$ as small as possible.
+    Since all vertices in $P_1$ are in $P$,
+    it follows that $v_i=w_j$ for some $j>i$.
+    Now $v_i=w_j$ has two parents $v_{i-1}$ and $w_{j-1}$ in $S$, which
+    are distinct since $v_{i-1}=w_{i-1}$ (by minimality of $i$)
+    but $w_{i-1}\not=w_{j-1}$ (since $j>i$).
+
+    Subcase 1.2: For all $i$, $v_i=w_i$. So $P=P_1$.
+    Write $P_2$ as $u_1,u_2,\ldots$.
+    Definition \ref{infinitebiospheredefn} implies no vertex has infinitely
+    many ancestors, so there is some $i$ such that $u_i$ is not an ancestor
+    of $v_1$. Since $u_i$ has infinitely many descendants in $S$ (namely
+    $u_{i+1},u_{i+2},\ldots$), the IAP property ensures $u_i$ has some descendant
+    $v_j$ in $P$. We may assume $j$ is as small as possible.
+    By choice of $i$, $j>1$.
+    Since $u_i$ is an ancestor of $v_j$, there is a finite directed path
+    $u_i=x_1,\ldots,x_n=v_j$ in $G$.
+    Now $v_j$ has two parents, $v_{j-1}$ and $x_{n-1}$.
+    They must be distinct, because otherwise we would either have
+    $v_{j-1}=x_{n-1}=x_1=u_i$ (contradicting the fact
+    that $P_1$ and $P_2$ have no common
+    vertices) or else $v_{j-1}$ would be a descendant of $u_i$
+    (contradicting minimality of $j$). By convexity, $x_{n-1}\in S$.
+
+    Case 2: $P_1$ has infinitely many vertices outside $P$.
+    %, and vice versa.
+    Assume no vertex in $P$ has two distinct parents.
+    Write $P_1$ as $v_1,v_2,\ldots$, and write $P$ as $w_1,w_2,\ldots$.
+    For each $i$, let $f(i)$ be minimal such that
+    $w_{f(i)}$ is a descendant of $v_i$ (the existence of $f(i)$ is implied
+    by the IAP property).
+    For each $i$, since $v_i$ is an ancestor of $w_{f(i)}$,
+    there is a finite directed path
+    $v_i=x^i_1,x^i_2,\ldots,x^i_{n(i)}=w_{f(i)}$ in $G$.
+    By $\mathrm{CONV}$, each $x^i_j\in S$.
+    Now, $w_1$ has only finitely many ancestors,
+    so there is some $i_0$ such that $\forall i>i_0$,
+    $v_i$ is neither $w_1$ nor an ancestor of $w_1$.
+    Fix some such $i_0$. Let $i>i_0$.
+    Since $v_i$ is not an ancestor of $w_1$, $f(i)>1$.
+    Observe $w_{f(i)}$ has two parents in $S$:
+    $w_{f(i)-1}$ and $x^i_{n(i)-1}$.
+    These are non-distinct by assumption, that is,
+    $w_{f(i)-1}=x^i_{n(i)-1}$.
+    We must have $f(i)-1>1$, lest $w_{f(i)-1}=w_1$, contradicting
+    the fact $v_i$ is not $w_1$ nor an ancestor of $w_1$.
+    Suppose $n(i)-1>1$.
+    Then $w_{f(i)-1}$ has two parents in $S$: $w_{f(i)-2}$ and $x^i_{n(i)-2}$,
+    non-distinct by assumption, that is,
+    $w_{f(i)-2}=x^i_{n(i)-2}$.
+    We must have $f(i)-2>1$, lest $w_{f(i)-2}=w_1$, contradicting
+    that $v_i$ is not $w_1$ nor an ancestor of $w_1$.
+    Continuing this process, we see that
+    \begin{align*}
+        w_{f(i)-1} &= x^i_{n(i)-1}\\
+        w_{f(i)-2} &= x^i_{n(i)-2}\\
+        {} &\vdots {}\\
+        w_{f(i)-(n(i)-1)} &= x^i_{n(i)-(n(i)-1)},
+    \end{align*}
+    that is,
+    $w_{f(i)-n(i)+1}=x^i_1$. But $x^i_1=v_i$ and $w_{f(i)-n(i)+1}\in P$.
+    So by arbitrariness of $i>i_0$, we see that
+    $v_i\in P$ for all $i>i_0$. This contradicts that $P_1$ has infinitely
+    many vertices outside $P$.
+\end{proof}
+
+In our opinion, Theorem \ref{kdlsuffcondthm} disproves Francis Darwin's
+claim that `the aphorism [the Knight-Darwin Law]
+is clearly not a literal statement of fact, and in describing it as ``true,''
+he [my father] probably meant that perpetual self-fertilisation is
+very strongly and very generally guarded against in nature'
+\cite{darwin1898knight}. Indeed, Theorem \ref{kdlsuffcondthm} suggests
+the Knight-Darwin Law could very well be literally true, if species
+satisfy the theorem's hypotheses; and even if the Knight-Darwin Law is not
+a literal statement of fact, in any case it's not ``clearly'' not so.
+
+Furthermore, we would assert Theorem \ref{kdlsuffcondthm} as a solution to
+an open problem implicitly posed by Charles Darwin when he wrote:
+``These facts alone incline me to believe that it is a general law of nature
+(\emph{utterly ignorant though we be of the meaning of the law}) that
+no organic being self-fertilises itself for an eternity of generations;
+but that a cross with another individual is occasionally---perhaps at very
+long intervals---indispensable'' \cite{origined1} (emph.\ added) (quoted
+in \cite{darwin1898knight}). Namely, the theorem resolves the ``utter ignorance''
+of the ``meaning of the law'' which Darwin mentions.
+
+
+\section{Objective Species}
+\label{objectivespeciessection}
+
+The question of how to classify organisms into species seems inherently
+subjective. One could contrive edge-cases where the same organism might get
+classified into very different species depending on certain arbitrary
+choices in the definition of species. In this section, we will show that
+if we constrain species to satisfy
+%$\mathrm{CONV}\wedge\mathrm{CA}\wedge\mathrm{IAP}$ then in a technical
+$\mathrm{IAP}\wedge\mathrm{CONV}$ then in a technical
+sense, this subjectivity is reduced.
+
+If we consider mules to be simultaneously horses and donkeys, then the
+horse species and the donkey species, despite being distinct, nevertheless
+have a nontrivial overlap. This is less scandalous than it initially sounds,
+because mules are sterile. The overlap between horse species and donkey
+species only contains sterile members. We could also imagine higher-order
+mules. For example, a 2nd-order mule would be a horse-donkey hybrid which
+is not sterile, but which can only produce sterile mule offspring.
+Likewise, a 3rd-order mule would be a horse-donkey hybrid which can only
+produce 2nd-order mule offspring. A 2nd-order mule is not directly sterile,
+but because it can only produce sterile offspring, it is sterile in an
+indirect sense. Likewise, a 3rd-order mule, only being able to produce
+offspring that are sterile in said indirect sense, is sterile in an even
+more indirect sense. Even if mules of all finite orders existed,
+their indirect sterility would still prevent the
+resulting horse-donkey species-overlap from being too scandalous.
+This motivates the first part of the following definition.
+
+\begin{definition}
+    Suppose $S\subseteq G$, $v\in S$.
+    \begin{itemize}
+        \item We say $v$ is \emph{strongly non-mule in $S$} if
+        $v$ has infinitely many descendants in $S$.
+        We write $\mathrm{snm}(S)$ for the set of all
+        such $v$.
+        \item We say $v$ is a \emph{generator of $S$}
+        if $v$ is an ancestor of all but finitely many elements of $S$.
+        We write $\mathrm{gen}(S)$ for the set of all such $v$.
+    \end{itemize}
+\end{definition}
+
+\begin{definition}
+    Suppose $S_1,S_2\subseteq G$ are infinite.
+    We say $S_1\sim S_2$ if
+    $\mathrm{gen}(S_1)\triangle \mathrm{gen}(S_2)$ is finite
+    (here $\triangle$ denotes symmetric difference).
+\end{definition}
+
+\begin{theorem}
+    (Objective Species Theorem)
+    Suppose $S_1,S_2\subseteq G$ satisfy $\mathrm{IAP}\wedge\mathrm{CONV}$.
+    If $\mathrm{snm}(S_1)\cap\mathrm{snm}(S_2)$ is infinite
+    then $S_1\sim S_2$.
+\end{theorem}
+
+\begin{proof}
+    Assume the hypotheses. For sake of contradiction, assume
+    $S_1\not\sim S_2$, i.e., that
+    $\mathrm{gen}(S_1)\triangle \mathrm{gen}(S_2)$ is infinite.
+    Without loss of generality, we may assume
+    $\mathrm{gen}(S_1)\backslash \mathrm{gen}(S_2)$ is infinite,
+    let its members be $v_1,v_2,\ldots$.
+    Let $v\in \mathrm{snm}(S_1)\cap \mathrm{snm}(S_2)$.
+    Since $S_1$ satisfies $\mathrm{IAP}$, it follows that
+    $v$ is a generator of $S_1$.
+    Thus, there is some $i$ such that $v$ is an ancestor of
+    $v_i$. Since $v_i$ is a generator of $S_1$ and
+    $\mathrm{snm}(S_1)\cap \mathrm{snm}(S_2)$ is an infinite
+    subset of $S_1$, $v_i$ has some descendant
+    $w\in \mathrm{snm}(S_1)\cap\mathrm{snm}(S_2)$.
+    In particular, $w\in S_2$.
+    Since $v_i$ has an ancestor in $S_2$ (namely $v$)
+    and a descendant in $S_2$ (namely $w$), and since
+    $S_2$ satisfies $\mathrm{CONV}$, we have $v_i\in S_2$.
+    Since $v_i$ is a generator of $S_1$, it follows that $v_i$
+    is an ancestor of infinitely many members of
+    $\mathrm{snm}(S_1)\cap\mathrm{snm}(S_2)$,
+    all of whom are members of $S_2$. Since $S_2$ satisfies
+    $\mathrm{IAP}$, it follows that $v_i\in \mathrm{gen}(S_2)$.
+    Absurd: $v_1,v_2,\ldots$ are the members of
+    $\mathrm{gen}(S_1)\backslash \mathrm{gen}(S_2)$.
+\end{proof}
+
+Thus, in a sense, the arbitrariness of species classification is
+reduced as long as we require
+species satisfy $\mathrm{CONV}\wedge\mathrm{IAP}$.
+If we only care about species up to $\sim$-equivalence classes,
+and if we consider $\mathrm{CONV}\wedge\mathrm{IAP}$
+a reasonable assumption for species,
+then no two distinct (modulo $\sim$) species
+can have significant overlap, except possibly (as in the case of
+horses and donkeys) for (possibly higher-order) mules.
+
+But if we care about the species itself and not just its $\sim$-equivalence
+class, then it remains to choose some representative of
+each $\sim$-equivalence
+class. One natural way to do this would be to choose a maximal or a minimal
+representative of each equivalence class. Unfortunately, one can contrive
+infinite biospheres such that there are $\sim$-equivalence classes without
+maximal elements, or without minimal elements.
+In the next section, we will show that if we further require that species satisfy
+the reflection property ($\mathrm{REF}$)
+and the common ancestor property ($\mathrm{CA}$),
+then the resulting $\sim$-equivalence classes always have maximal elements.
+
+\section{Generic Species Theories}
+\label{genericitysection}
+
+We will show that sets of organisms satisfying
+$\mathrm{CONV}\wedge\mathrm{CA}\wedge\mathrm{IAP}\wedge\mathrm{REF}$
+induce $\sim$-equivalence classes with maximal elements, which therefore
+serve as natural choices for species.
+But we do not want to give this particular species theory an undeserved
+privileged status. Thus, we will develop a general framework for
+guaranteeing maxima and minima of $\sim$-equivalence classes.
+We will define notions of \emph{upward genericity} and \emph{downward genericity}
+of species theories. Upward generic species theories lend themselves to construction
+of maximal sets, and downward generic species theories lend themselves to
+construction of minimal sets. We also find that investigating the genericity of
+theories is a systematic way of shedding light on the structure of those theories.
+
+If $(X,<)$ is a linear order, then an \emph{ascending (resp.\ descending)
+chain of sets
+indexed by $X$} is a family $\{S_\alpha\}_{\alpha\in X}$
+such that for all $\alpha,\beta\in X$, if $\alpha<\beta$ then
+$S_\alpha\subseteq S_\beta$ (resp.\ $S_\beta\subseteq S_\alpha$).
+An \emph{ascending (resp.\ descending) chain} of sets is an
+ascending (resp.\ descending) chain of sets indexed by some nonempty
+linear order $(X,<)$.
+
+\begin{definition}
+    (Genericity)
+    Suppose $T$ is a species theory.
+    \begin{itemize}
+        \item
+        $T$ is \emph{upward generic} if the following property holds.
+        For every infinite biosphere $G$,
+        for every ascending chain $\{C_\alpha\}_{\alpha\in X}$
+        of nonempty subsets of $G$,
+        if each $C_\alpha$ satisfies $T$, then $\cup_\alpha C_\alpha$
+        satisfies $T$.
+        \item
+        $T$ is \emph{downward generic} if the following property holds.
+        For every infinite biosphere $G$,
+        for every descending chain $\{C_\alpha\}_{\alpha\in X}$
+        of nonempty subsets of $G$,
+        if each $C_\alpha$ satisfies $T$, then $\cap_\alpha C_\alpha$ satisfies $T$.
+    \end{itemize}
+\end{definition}
+
+\begin{lemma}
+\label{closureunderwedgelemma}
+    (Closure under $\wedge$)
+    Suppose $\mathcal T$ is a set of species axioms.
+    \begin{enumerate}
+        \item
+        If every $A\in\mathcal T$ is upward generic,
+        then $\bigwedge \mathcal T$ is upward generic.
+        \item
+        If every $A\in\mathcal T$ is downward generic,
+        then $\bigwedge\mathcal T$ is downward generic.
+    \end{enumerate}
+\end{lemma}
+
+\begin{proof}
+    (1)
+    Let $G$ be any infinite biosphere and let
+    $\{C_\alpha\}_{\alpha\in X}$ be an ascending chain
+    of nonempty
+    subsets of $G$ such that each $C_\alpha$
+    satisfies $\bigwedge\mathcal T$.
+    Let $C=\cup_\alpha S_\alpha$, we must show
+    $C$ satisfies $\bigwedge\mathcal T$.
+    In other words, we must show that for every $T\in\mathcal T$,
+    $C$ satisfies $T$.
+    Let $T\in\mathcal T$.
+    Since each $C_\alpha$ satisfies $\bigwedge\mathcal T$,
+    it follows that each $C_\alpha$ satisfies $T$.
+    Thus, since $T$ is upward generic, $C$ satisfies $T$, as desired.
+
+    (2)
+    Similar to (1).
+\end{proof}
+
+\begin{theorem}
+\label{abstractspeciesexistencetheorem}
+    (Abstract species existence theorem)
+    Suppose $G$ is an infinite biosphere and $T$ is a species theory.
+    Suppose $\mathscr S$ is any set of subsets of $V$ such that
+    $\mathscr S\cap T(G)\not=\emptyset$.
+    \begin{enumerate}
+        \item
+        If $T$ is upward generic and
+        $\mathscr S$ is closed under ascending unions,
+        then $\mathscr S\cap T(G)$ has a maximal element.
+        \item
+        If $T$ is downward generic and $\mathscr S$ is closed
+        under descending intersections, then $\mathscr S\cap T(G)$ has
+        a minimal element.
+    \end{enumerate}
+\end{theorem}
+
+\begin{proof}
+    (1) By Zorn's lemma. Since $\mathscr S\cap T(G)\not=\emptyset$,
+    it suffices to let $\{S_\alpha\}_{\alpha\in X}$ be an ascending chain
+    of elements of $\mathscr S\cap T(G)$ and show that
+    $\mathscr S\cap T(G)$ contains $S=\cup_\alpha S_\alpha$.
+    Since $\mathscr S$ is closed under ascending unions, $\mathscr S$
+    contains $S$. And since $T$ is upward generic, $T(G)$ contains $S$.
+
+    (2) Similar to (1).
+\end{proof}
+
+\subsection{Positive genericity results}
+
+\begin{lemma}
+\label{upwardgenericpositiveresultslemma}
+    \begin{enumerate}
+        \item
+        $\mathrm{CONV}$ is upward generic.
+        \item
+        $\mathrm{CA}$ is upward generic.
+        \item
+        $\mathrm{REF}$ is upward generic.
+        \item
+        $\mathrm{CONV}\wedge\mathrm{CA}\wedge\mathrm{IAP}\wedge\mathrm{REF}$
+        is upward generic.
+    \end{enumerate}
+\end{lemma}
+
+\begin{proof}
+    Let $G$ be an infinite biosphere.
+    For each case below, let $A$ be the species axiom in question (for example,
+    in the first case, $A=\mathrm{CONV}$).
+    In each case, let $\mathscr C=\{C_\alpha\}_{\alpha\in X}$ be a nonempty
+    ascending chain where each $C_\alpha\in T(G)$,
+    and let $C=\cup_\alpha C_\alpha$.
+
+    ($\mathrm{CONV}$) We must show $C$ is convex.
+    Suppose $v$ has an ancestor $v'$ and a descendant $v''$ in $C$.
+    Since $\mathscr C$ is ascending, there is some $\alpha\in X$ such that
+    $v',v''\in C_\alpha$. Since $C_\alpha\in T(G)$, $C_\alpha$ is convex.
+    Thus $v\in C_\alpha$, thus $v\in C$.
+
+    ($\mathrm{CA}$) We must show $C$ has the common ancestor property.
+    Assume not. Let $\alpha_0\in X$ be arbitrary.
+    Since $C_{\alpha_0}$ has the common ancestor property,
+    some $v_0\in C_{\alpha_0}$ is a common ancestor for $C_{\alpha_0}$.
+    By assumption, $v_0$ is not a common ancestor for $C$, so there is
+    some $\alpha_1\in X$ such that $v_0$ is not a common ancestor for
+    $C_{\alpha_1}$. Clearly this implies $\alpha_1>\alpha_0$.
+    Since $C_{\alpha_1}$ has the common ancestor property,
+    some $v_1\in C_{\alpha_1}$ is a common ancestor for $C_{\alpha_1}$.
+    Since $v_1\not=v_0$ and $C_{\alpha_0}\subseteq C_{\alpha_1}$,
+    $v_1$ is an ancestor of $v_0$. This process can be continued
+    forever, yielding a sequence $v_0,v_1,\ldots$ where each $v_{i+1}$
+    is an ancestor of $v_i$. This contradicts the fact $G$ is an infinite
+    biosphere.
+
+    ($\mathrm{REF}$) We must show $C$ has the reflection property.
+    Suppose $v\in C$ has infinitely many descendants.
+    Since $v\in C$, $v\in C_\alpha$ for some $\alpha$.
+    By the reflection property of $C_\alpha$,
+    $v$ has infinitely many descendants in $C_\alpha$.
+    Since $C\supseteq C_\alpha$, we are done.
+
+    ($\mathrm{CONV}\wedge\mathrm{CA}\wedge\mathrm{REF}\wedge\mathrm{IAP}$)
+    By (2), (5), and (6), $C$ is convex and has the common ancestor and
+    reflection properties, respectively.
+    It remains to show $C$ has the IAP property.
+    Assume not. Then there is some $v\in C$ such that $C$ contains
+    infinitely many descendants of $v$ and infinitely many non-descendants
+    of $v$.
+    Let $w_1$ be the common ancestor of $C$. By K\"onig's lemma, there is
+    an infinite path $Q=w_1,w_2,\ldots$ starting at $w_1$ and passing through
+    infinitely many non-descendants of $v$ in $C$.
+
+    Let $\alpha\in X$ be such that $v,w_1\in C_\alpha$.
+    We claim that $w_n\in C_\alpha$ for all $n$; we will prove this
+    by induction on $n$.
+    The base case is given. Assume $w_n\in C_\alpha$.
+    Let $\beta\in X$ be such that $w_{n+1}\in C_\beta$, we may assume
+    $\beta\geq\alpha$.
+    Since $w_n$ has infinitely many descendants (namely $w_{n+1},w_{n+2},\ldots$),
+    the reflection property of $C_\alpha$ ensures $w_n$ has infinitely
+    many descendants in $C_\alpha$.
+    By a similar argument, $w_{n+1}$ has infinitely many descendants in
+    $C_\beta$. By the IAP property in $C_\beta$, $w_{n+1}$ can have at most
+    finitely many non-descendants in $C_\beta$. Thus,
+    since $C_\alpha\subseteq C_\beta$, one of $w_n$'s infinitely many
+    descendants $d$ in $C_\alpha$ must be a descendant of $w_{n+1}$.
+    So $w_{n+1}$ has a descendant in $C_\alpha$ (namely $d$) and an ancestor
+    in $C_\alpha$ (namely $w_n$). By convexity of $C_\alpha$,
+    $w_{n+1}\in C_\alpha$. This proves the claim.
+
+    Since $v$ has infinitely many descendants and $v\in C_\alpha$,
+    the reflection property of $C_\alpha$ ensures $v$ has infinitely
+    many descendants in $C_\alpha$.
+    But $v$ also has infinitely many non-descendants in $C_\alpha$,
+    namely $w_1,w_2,\ldots$.
+    This contradicts the IAP property of $C_\alpha$.
+\end{proof}
+
+\begin{lemma}
+\label{downwardgenericityresultslemma}
+    \begin{enumerate}
+        \item
+        $\mathrm{CONV}$ is downward generic.
+        \item
+        $\mathrm{CONV}\wedge\mathrm{REF}$ is downward generic.
+        \item
+        $\mathrm{IAP}$ is downward generic.
+    \end{enumerate}
+\end{lemma}
+
+\begin{proof}
+    Let $G$ be an infinite biosphere.
+    For each case below, let $A$ be the species axiom in question (for example,
+    in the first case, $A=\mathrm{CONV}$).
+    In each case, let $\mathscr C=\{C_\alpha\}_{\alpha\in X}$ be a nonempty
+    descending chain where each $C_\alpha\in T(G)$,
+    and let $C=\cap_\alpha C_\alpha$.
+
+    ($\mathrm{CONV}$)
+    Suppose vertex $v$ has an ancestor $v'\in C$ and a descendant
+    $v''\in C$.
+    For every $\alpha\in X$, $v'\in C_\alpha$ and $v''\in C_\alpha$,
+    thus $v\in C_\alpha$ by convexity of $C_\alpha$.
+    Thus $v\in C$.
+
+    ($\mathrm{CONV}\wedge\mathrm{REF}$)
+    By (1), $C$ is convex.
+    To show $C$ has the reflection property, suppose $v\in C$ has
+    infinitely many descendants.
+    For each $\alpha\in X$, the reflection property for $C_\alpha$
+    ensures $v$ has infinitely many descendants in $C_\alpha$.
+    It follows that $v$ has some child $v_1$ who has infinitely
+    many descendants in every $C_\alpha$, and that $v_1$ has some child
+    $v_2$ who has infinitely many descendants in every $C_\alpha$, and
+    so on. For each $\alpha$, convexity of $C_\alpha$ forces
+    each $v_i\in C_\alpha$. So each $v_i\in C$, so $v$ has infinitely
+    many descendants in $C$.
+
+    ($\mathrm{IAP}$)
+    Suppose $C$ fails to have the IAP property. Then there is some
+    $v\in C$ such that $C$ contains infinitely many descendants of
+    $v$ and infinitely many non-descendants of $v$.
+    Fix some $\alpha\in X$. Since $C_\alpha\supseteq C$,
+    $v\in C_\alpha$ and
+    $C_\alpha$ contains infinitely many descendants of $v$ and
+    infinitely many non-descendants of $v$.
+    This violates the IAP property of $C_\alpha$.
+\end{proof}
+
+\subsection{Negative genericity results}
+
+\begin{proposition}
+    (Compare Lemma \ref{upwardgenericpositiveresultslemma})
+    If $X$ is a proper subset of
+    \[\{\mathrm{CONV},\mathrm{CA},\mathrm{REF},\mathrm{IAP}\},\]
+    and $X$ contains $\mathrm{IAP}$, then $\bigwedge X$ is not
+    upward generic.
+\end{proposition}
+
+\begin{proof}
+    Case 1: $X$ fails to contain $\mathrm{REF}$.
+    Let $G$ consist of two infinite directed paths $v_1,v_2,\ldots$ and
+    $w_1,w_2,\ldots$ such that $v_1=w_1$ but such that
+    $G\backslash\{v_1\}$ is disconnected.
+    For each $\alpha\in\mathbb N$, let
+    $S_\alpha=\{v_1,v_2,\ldots\}\cup\{w_1,\ldots,w_\alpha\}$.
+    It is easy to show each $S_\alpha$ satisfies
+    $\mathrm{CONV}\wedge\mathrm{CA}\wedge\mathrm{IAP}$,
+    but $S=\cup S_\alpha$ fails to satisfy $\mathrm{IAP}$.
+
+    Case 2: $X$ fails to contain $\mathrm{CA}$.
+    Let $G$ consist of an infinite directed path $v_1,v_2,\ldots$,
+    along with additional distinct vertices $w_1,w_2,\ldots$
+    such that each $w_i$ is parentless and has $v_i$ as lone child.
+    For each $\alpha\in \mathbb N$, let
+    $S_\alpha=\{v_1,v_2,\ldots\}\cup\{w_1,\ldots,w_\alpha\}$.
+    It is easy to show each $S_\alpha$ satisfies
+    $\mathrm{CONV}\wedge\mathrm{REF}\wedge\mathrm{IAP}$,
+    but $S=\cup S_\alpha$ fails to satisfy $\mathrm{IAP}$.
+
+    Case 3: $X$ fails to contain $\mathrm{CONV}$.
+    Let $G$ consist of two infinite directed paths $v_1,v_2,\ldots$ and
+    $w_1,w_2,\ldots$ such that $v_1=w_1$, along with distinct additional
+    vertices $u_1,u_2,\ldots$, such that:
+    \begin{itemize}
+        \item
+        Each $u_i$ has lone parent $w_i$.
+        \item
+        Each $u_i$ has lone child $v_i$.
+        \item
+        $G\backslash (\{v_1\}\cup\{u_1,u_2,\ldots\})$ is disconnected.
+    \end{itemize}
+    For each $\alpha\in\mathbb N^+$, let
+    \[
+        S_\alpha
+        =
+        \{v_1,v_2,\ldots\}
+        \cup
+        \{w_1,\ldots,w_\alpha\}.
+    \]
+    It is easy to show that each $S_\alpha$ satisfies
+    $\mathrm{CA}\wedge\mathrm{REF}\wedge\mathrm{IAP}$,
+    but $S=\cup_\alpha S_\alpha$ fails to satisfy $\mathrm{IAP}$.
+\end{proof}
+
+\begin{proposition}
+    (Compare Lemma \ref{downwardgenericityresultslemma})
+    $\mathrm{REF}$ is not downward generic.
+\end{proposition}
+
+\begin{proof}
+    Let $G$ consist of an infinite directed path $v_1,v_2,\ldots$.
+    For each $\alpha\in\mathbb N$, let
+    $S_\alpha=\{v_1\}\cup\{v_i\,:\,i>\alpha\}$.
+    It is easy to see that each $S_\alpha$ satisfies $\mathrm{REF}$
+    but $S=\cap_\alpha S_\alpha=\{v_1\}$ fails $\mathrm{REF}$.
+\end{proof}
+
+\section{Inclusive species}
+\label{inclusivespeciessectn}
+
+One important desideratum of species is that every organism should belong to
+a species. From Section \ref{objectivespeciessection} we know that if we
+require species to satisfy $\mathrm{CONV}\wedge\mathrm{IAP}$
+then this determines species,
+in the sense that if any two species have infinite overlap
+of strongly non-mule members, then they are the same modulo $\sim$.
+From Section \ref{genericitysection} we know
+that we can systematically choose maximal representatives of
+these $\sim$-equivalence classes if we further require that species
+have the reflection property
+($\mathrm{REF}$) and the common ancestor
+property ($\mathrm{CA}$). In this section we will
+show that by doing so, we do indeed
+guarantee every organism is placed in some species. 
+
+\begin{definition}
+    Let $G$ be an infinite biosphere.
+    By an \emph{inclusive species} in $G$ we mean a nonempty subset $S$ of $G$
+    which satisfies
+    $\mathrm{CONV}$,
+    $\mathrm{CA}$, $\mathrm{REF}$, and $\mathrm{IAP}$, and which is
+    maximal subject to these requirements.
+\end{definition}
+
+\begin{theorem}
+    Let $G$ be an infinite biosphere.
+    For every $v\in G$, there is an inclusive species containing $v$.
+\end{theorem}
+
+\begin{proof}
+    Let $\mathcal T=\mathrm{CONV}\wedge\mathrm{CA}
+        \wedge\mathrm{IAP}\wedge\mathrm{REF}$.
+    By Lemma \ref{upwardgenericpositiveresultslemma}, $\mathcal T$
+    is upward generic.
+    We will show that $v$ is contained in some $S_v$ satisfying $\mathcal T$.
+    This will prove the theorem because
+    Theorem \ref{abstractspeciesexistencetheorem}
+    (with $\mathscr S$ the set of
+    subsets of $G$ containing $v$) will then guarantee
+    there is a maximal set satisfying $\mathcal T$ and containing $v$,
+    and this is clearly a maximal set satisfying $\mathcal T$.
+
+    If $v$ has only finitely many descendants,
+    then it is easy to show that $\{v\}$ satisfies $\mathcal T$.
+    But assume $v$ has infinitely many descendants.
+
+    Let $\mathcal T_0=\mathrm{CONV}\wedge\mathrm{REF}$.
+    By Lemma \ref{downwardgenericityresultslemma}, $\mathcal T_0$ is downward
+    generic.
+    Let $\mathscr S$ be the set of all subsets of $G$ which include
+    $v$ as common ancestor.
+    Clearly $\mathscr S\cap \mathcal T_0(G)$ contains the set
+    consisting of $v$ and all $v$'s descendants.
+    By Theorem \ref{abstractspeciesexistencetheorem},
+    there is some $S$ which is convex, has the reflection property,
+    includes $v$ as common ancestor, and is minimal subject to those requirements.
+    We claim $S$ satisfies $\mathcal T$, which will finish the proof since
+    $v\in S$.
+
+    Since $S$ includes $v$ as a common ancestor,
+    clearly $S$ satisfies $\mathrm{CA}$.
+    All that remains to show is that $S$ has the IAP
+    property. Assume not. Then there is some $v'\in S$ such that $v'$ has
+    infinitely many descendants in $S$ and infinitely many non-descendants in $S$.
+    
+    By a K\"onig's lemma argument,
+    there is an infinite path $Q$ starting at $v$ and passing
+    through infinitely many non-descendants of $v'$ in $S$.
+    Let $T_0=Q$, and inductively, for every $n$,
+    let $T_{n+1}$ consist of $T_n$ along with all vertices that
+    have both an ancestor and a descendant in $T_n$.
+    Let $T=\cup_n T_n$. Convexity of $S$ implies
+    $T\subseteq S$.
+
+    Claim 1: $T$ contains no descendant of $v'$.
+    
+    We prove by induction that $T_n$ contains no descendant of $v'$.
+    The base case is true by construction of $Q$.
+    Assume $T_n$ contains no descendants of $v'$.
+    If $T_{n+1}$ contained a descendant $w$ of $v'$, then by definition of
+    $T_{n+1}$, $w$ would have an ancestor $w'\in T_n$ and a descendant $w''\in T_n$.
+    But then $w''$ would be a descendant
+    of $v'$, absurd.
+
+    Claim 2: $T$ is convex, has the reflection property, and includes $v$
+    as common ancestor.
+
+    Convexity and inclusion of $v$ as common ancestor are straightforward.
+    For the reflection property, it is easy to prove by induction on $n$ that
+    every vertex in $T_n$ has infinitely many descendants in $T$.
+
+    Claims 1 and 2 together contradict the minimality of $S$.
+    So $S$ has the IAP property, as desired.
+\end{proof}
+
+\section{Summary and Conclusion}
+\label{summarysection}
+
+We are concerned with the problem of identifying species within the biosphere
+using nothing besides the parent-child relationship graph. This seems to be
+subjective, depending on many arbitrary choices, but in
+Section \ref{objectivespeciessection} we show that if we require that species
+are convex and satisfy what we call the identical ancestor
+point (IAP) property, then, modulo a natural equivalence relation, this
+subjectivity is reduced.
+
+The IAP property, discussed in
+Section \ref{iapsection}, is the property that no member of the species can
+both be ancestor to infinitely many members of that species and also
+non-ancestor to infinitely many members of that species.
+This is biologically plausible (see Section \ref{iapsection}).
+Besides using the IAP property to remove subjectivity, we also used
+the IAP property to give a sufficient condition for the Knight-Darwin Law
+to hold (Theorem \ref{kdlsuffcondthm}). Arguably this result is
+contrary to Francis Darwin's
+claim that the Knight-Darwin law ``is clearly not a literal statement of
+fact,'' and thus this result vindicates Charles Darwin and Andrew Knight.
+Theorem \ref{kdlsuffcondthm} also solves an open problem which
+Darwin implicitly stated in the 1st edition of the Origin of Species
+when he mentioned the ``utter ignorance'' of the ``meaning of the law'' of which
+Theorem \ref{kdlsuffcondthm} gives sufficient conditions.
+
+After reducing subjectivity modulo equivalence relation, there still remains
+the question of how to select a representative from each equivalence class.
+One systematic solution would be to take representatives as large as possible,
+but a priori there is no guarantee such maximal representatives exist.
+We establish a general framework for establishing existence of maximal
+representatives (Section \ref{genericitysection}) subject to various
+constraints. Finally, we show that one particular choice of constraints
+not only guarantees existence of maximal representatives, but has the
+additional desirable property that every organism inhabits some such
+representative (Section \ref{inclusivespeciessectn}).
+
+\bibliographystyle{plain}
+\bibliography{bio.bib}
+\end{document}
+
+
+
