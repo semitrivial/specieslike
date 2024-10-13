@@ -97,17 +97,17 @@ The layout of the paper is as follows.
     parent-child graph of all living organisms.
     \item
     In Section \ref{speciesaxiomssection} we introduce four species axioms:
-    the \emph{universal descendant property}
+    the \emph{universal descendant axiom}
     (motivated by identical ancestor points),
-    the \emph{convexity property}, the \emph{common ancestor} property,
-    and the \emph{reflection property}.
+    the \emph{convexity axiom}, the \emph{common ancestor axiom},
+    and the \emph{reflection axiom}.
     % \item
     % In Section \ref{iapsection} we discuss the identical ancestor point property.
     %We also discuss its relationship to the so-called Knight-Darwin Law.
     \item
     In Section \ref{objectivespeciessection} we show that if species are
-    assumed to satisfy the universal descendant property and the convexity
-    property, then, modulo a natural equivalence
+    assumed to satisfy the universal descendant axiom and the convexity
+    axiom, then, modulo a natural equivalence
     relation, the subjective nature of species definition is reduced.
     \item
     In Section \ref{genericitysection} we develop a general framework for ensuring
@@ -136,9 +136,7 @@ descendant as of today, we cannot conclude that they will never have a common
 descendant. Thus, if we are to define species solely in terms of parent-child
 relationships and birthdates, it seems these definitions must depend not only
 on past and present parent-child relations, but also on future such
-relations\footnote{In our decision to include future organisms in the graph
-of all living organisms, we follow
-\cite{kornet1993permanent, kornet1995internodons, kornet2005composite}.}.
+relations.
 And indeed, not just finitely far in the future, but infinitely far in the future,
 for if all life goes extinct at a certain date, then no organisms alive at that
 date can possibly share descendants, which renders species classification trivial.
@@ -152,10 +150,7 @@ are infinite, and the resulting translation symmetries help us understand physic
 In the same way, even if life cannot continue forever in reality, by assuming that
 it does continue forever, we can gain insight into the combinatorial
 structure of life. See \cite{alexander2013infinite} for additional justification
-for this simplifying assumption. In particular, Alexander argues that both
-Charles Darwin and Willi Hennig made this assumption (we will see an instance
-of Darwin's usage of this assumption when we consider the Knight-Darwin Law in
-Section \ref{iapkdwsubsection}).
+for this simplifying assumption.
 
 In addition to this infinitary assumption, we will make some additional assumptions.
 We assume organisms have real number birthdates,
@@ -169,7 +164,8 @@ of a directed graph $G$, we will use the following terminology.
 We will say vertex $v$ is a \emph{parent} of vertex $w$ (and that $w$ is a
 \emph{child} of $v$) if there is an edge directed from $v$ to $w$.
 We will say $v$ is an \emph{ancestor} of $w$ (and that $w$ is a \emph{descendant}
-of $v$) if there is a sequence $v=v_1,\ldots,v_n=w$ such that each $v_i$
+of $v$) if there is a sequence $v=v_1,\ldots,v_n=w$ (with $n>1$)
+such that each $v_i$
 is a parent of $v_{i+1}$. By abuse of notation, we will write $v\in G$ to
 indicate that $v$ is a vertex of $G$, and we will write $S\subseteq G$ (and call
 $S$ a \emph{subset} of $G$) if $S$ is a subset of the set of vertices of $G$.
@@ -206,294 +202,221 @@ to the proof thereof.
     defining an infinite directed path $v_1,v_2,v_3,\ldots$ in $G$ starting at $v$.
 \end{proof}
 
-\section{Identical Ancestor Points}
-\label{iapsection}
+\section{Four Species Axioms}
+\label{speciesaxiomssection}
 
-The identical ancestor point (of humans, as of today) is described
-in \cite{rohde2004modelling}. It is the most recent time $p$ in the past
-such that every human alive at time $p$ was either an ancestor of
-every, or of no, human alive today. Rohde et al show that statistical
-models suggest the identical ancestor point might be quite recent.
-This has some amusing implications. For example,
-Plato reports \cite{alcibiades} that
-when Alcibiades boasted of having Eurysaces (and thus allegedly Zeus)
-as ancestor, Socrates countered by claiming Daedalus
-(and thus allegedly Zeus) as ancestor.
-But if the identical ancestor point is at least as recent as Eurysaces,
-and if any human alive today is a descendant of Eurysaces, then \emph{every}
-human alive today is a descendant of Eurysaces; and the same goes for Daedalus.
+In this section we will introduce four axioms, each of which may or may not
+apply to any particular set of organisms. We propose that species should be
+defined so as to satisfy these four axioms. The most important, and perhaps
+most controversial, which we call the universal descendants axiom, is an
+axiom derived from the idea of identical ancestor points.
 
-The following definition generalizes
-the identical ancestor point to arbitrary sets of organisms and arbitrary times.
+\subsection{The universal descendants axiom}
 
 \begin{definition}
-\label{basiciapdefn}
-    Suppose $G$ is an infinite biosphere, $q\in \mathbb R$,
-    and $S\subseteq G$. By $p(S,q)$ (the \emph{identical ancestor point
-    for $S$ at time $q$}), we mean the largest $p\in\mathbb R$
-    (if any) such that $p\leq q$ and such that
-    for all $v\in S$, if $t(v)\leq p$ then exactly
-    one of the following holds:
-    \begin{enumerate}
-        \item For every $w\in S$, if $t(w)\geq q$ then $v$ is an ancestor of $w$.
-        \item For every $w\in S$, if $t(w)\geq q$ then $v$ is not an ancestor of $w$.
-    \end{enumerate}
+    A set $S\subseteq G$ of organisms satisfies the \emph{universal descendants
+    axiom} if the following requirement holds. For every $v\in S$,
+    one of the following statements is true:
+    \begin{itemize}
+        \item All but finitely many members of $S$ are descendants of $v$.
+        \item All but finitely many members of $S$ are non-descendants of $v$.
+    \end{itemize}
+    In other words, $S$ satisfies the universal descendants axiom if and
+    only if there is no $v\in S$ such that $S$ contains both infinitely many
+    descendants of $v$ and infinitely many non-descendants of $v$.
 \end{definition}
 
-\begin{lemma}
-    For all $G,q,S$ as in Definition \ref{basiciapdefn},
-    $p(S,q)$ exists.
-\end{lemma}
+We consider the universal descendants axiom to be biologically plausible
+as a species axiom. We will give five informal arguments for this position.
+These five arguments are not rigorous, but that is okay, as we are only
+attempting to motivate the axiom, not to prove it.
+To be clear, the theorems in our paper are true whether or not species really
+satisfy the universal descendants axiom; they are true even if (as some
+authors have claimed) species don't actually exist at all. But we hope the
+following five arguments will at least make it plausible that species really
+might satisfy the axiom.
 
-\begin{proof}
-    Since $G$ has only finitely many vertices born before any given time,
-    it follows that there is some time $p_0\leq q$ so early that no
-    vertex in $G$ is
-    born before $p_0$. Thus $p_0$ is vacuously a candidate for $p(S,q)$.
-    Clearly the range of $t$ is discrete, so it follows that there is a maximum
-    candidate for $p(S,q)$.
-\end{proof}
+\textit{First argument.}
+This first argument, based on identical ancestor points, is what originally
+motivated us to formulate the axiom.
+Assuming a Wright-Fisher population model with population size
+$n\gg 1$, Chang showed \emph{chang1999recent} that probably
+every individual at least $1.77\log_2(n)$ generations before the current
+generation is either a common ancestor of the current generation or a common
+non-ancestor of the current generation. For each $k$,
+let $f(k)$ be maximal such that every member of the $f(k)$th generation
+is either a common ancestor of the $k$th generation or a common non-ancestor
+of the $k$th generation\footnote{The idea of this function $f$ is
+hinted at by Hein, who writes: ``Because of the effects of isolation, had
+we been living in 1700, say, and tried to work out when our universal and
+identical ancestors lived, the answers would have been further back in time
+than the answers we obtain now'' \cite{hein2004pedigrees}}.
+By Chang's result, probably
+$f(k)\geq \lfloor k-1.77\log_2(n)\rfloor$.
+The exact formula is of course
+not important; the important thing is that
+$\lim_{k\to\infty} \lfloor k-1.77\log_2(n)\rfloor=\infty$.
+This suggests that $\lim_{k\to\infty}f(k)=\infty$.
+If so, then for any particular individual $v$, in, say, generation $k$,
+there must be some $k'>k$ such that $f(k')>k$, thus
+either $v$ is a common ancestor of
+generation $k'$, or $v$ is a common non-ancestor of generation $k'$.
+Since only finitely many individuals inhabit generations $<k'$,
+the whole population (past, present, and future) cannot contain both
+infinitely many descendants of $v$ and infinitely many non-descendants of $v$.
+\qed
 
-We find the reverse question much more interesting.
+If the above argument holds for humans,
+it has some amusing implications. For example,
+Plato reports \cite{alcibiades} that Socrates claimed to be a descendant
+of Daedalus (and thus allegedly Zeus) in response to Alcibiades claiming
+to be a descendant of Eurysaces (and thus allegedly Zeus).
+But if the 500 BC \emph{homo sapien}
+identical ancestor point is at least as recent as Zeus's original human descendants,
+and if anyone in Socrates' time was a descendant of Zeus,
+then \emph{everyone} in Socrates' time was a descendant of Zeus.
+Perhaps Socrates was trying to hint at the idea of the identical ancestor point.
+That would certainly be more in character for a philosopher known for his
+humility, not known for bragging about his pedigree.
 
-\begin{definition}
-\label{reverseiapdefn}
-    Let $G$ be an infinite biosphere, $p\in\mathbb R$, $S\subseteq G$.
-    By $q(S,p)$ (the \emph{reverse identical ancestor point for $S$ at time
-    $p$}) we mean the smallest $q\in\mathbb R$ (if any) such that
-    $p\leq q$ and such that
-    for all $v\in S$, if $t(v)\leq p$ then exactly one of the following holds:
-    \begin{enumerate}
-        \item
-        For every $w\in S$, if $t(w)\geq q$ then $v$ is an ancestor of $w$.
-        \item
-        For every $w\in S$, if $t(w)\geq q$ then $v$ is not an ancestor of $w$.
-    \end{enumerate}
-\end{definition}
+The above argument can be extended to species capable of asexual reproduction,
+too. Wiuf and Hein conjectured \cite{donnelly1999discussion} a formula similar
+to Chang's formula for a variation where individuals randomly have either
+one or two parents. See also \cite{linder2009common}.
 
-\begin{lemma}
-    There exist $G$, $p$, $S$ as in Definition \ref{reverseiapdefn}
-    such that $q(S,p)$ is undefined.
-\end{lemma}
 
-\begin{proof}
-    Let $G$ consist of two infinite directed paths
-    paths $v_1,v_2,\ldots$ and $w_1,w_2,\ldots$ with no
-    vertices in common,
-    with each $t(v_i)=t(w_i)=i$.
-    Let $S=G$. For any
-    $p\geq 1$, $q(S,p)$ is undefined because for all $q>p$,
-    $v_1$ has descendants in $S$ born later than $q$ and also
-    non-descendants in $S$ born later than $q$.
-\end{proof}
+\textit{Second argument.}
+The reader might wonder: couldn't we deliberately arrange a failure of
+the universal descendants axiom? For example, we could launch a colony of
+humans into space, never again to interact with humans on earth or vice versa.
+This would violate the universal descendants axiom assuming the earthlings
+and the space colonists remained human for all time. But this example perfectly
+illustrates the \emph{biological} nature of the axiom. For, in this example,
+over millions of years, inevitably the two groups would evolutionarily diverge
+from each other. They could not \emph{both} remain human forever. The same
+would hold if we built an impassable wall around the equator, or sealed off
+an island in the Pacific, or tried to violate the axiom in some similar
+way (nevermind the great difficulty of strictly enforcing such isolation
+for eternity).
+\qed
 
-\begin{definition}
-    Let $G$ be an infinite biosphere, $S\subseteq G$. We say $S$ has the
-    \emph{identical ancestor point property} (or the \emph{IAP property})
-    if for every $p\in\mathbb R$,
-    $q(S,p)$ is defined.
-\end{definition}
-
-We consider the IAP property to be biologically plausible for species $S$.
-If $S$ fails to satisfy the IAP property, then this implies that there is some
+\textit{Third argument.}
+We appeal to Hennig \cite{hennig1999phylogenetic}.
+Assume a species $S$ fails to satisfy the universal descendants axiom.
+This means that there is some
 organism $v$ in $S$ such that, no matter how far into the future we look, there are
 always descendants of $v$ in $S$ and also non-descendants of $v$ in $S$.
 If $S_1$ is the set of descendants of $v$ in $S$ and $S_2$ is the set of
-non-descendants of $v$ in $S$, then $S_1$ and $S_2$ therefore define a permanent
-split in $S$. According to Hennig \cite{hennig1999phylogenetic},
-such a permanent split should be a speciation
-event, and the different sides $S_1$ and $S_2$ of the split
-cannot be within the same species.
+non-descendants of $v$ in $S$, then $S_1$ and $S_2$ therefore define at least a
+one-way permanent split in $S$, if not a two-way permanent split (it is possible
+for members of $S_2$ to have children in $S_1$, but not vice versa).
+According to Hennig, permanent splits induce speciation.
+But it is absurd for speciation to occur in $S$, since $S$ itself
+is a species. To be sure, it is a little unclear whether Hennig would include
+``one-way'' permanent splits as permanent splits; the example graphs he depicts
+all involve two-way splits. The closest we can find is on p.\ 67, where he says:
+``In principle, verification [of a species hypothesis] is possible only by proving
+that unimpaired reproductive relations are actually possible between all
+individuals with the specified characters.'' It seems this is not the case
+for the $S,S_1,S_2$ above, since no member of $S_1$ can have a child in $S_2$.
 
-Furthermore, consider what would happen if we deliberately tried
-to engineer a failure of the IAP property in, say, humans. For example, we might
-launch a colony spaceship away from Earth at lightspeed, so that if $p$
-is one of the original colony-members, then no matter how far in the future we look,
-there will always be human descendants of $p$ (on the colony-ship) and
-human non-descendants of $p$ (on Earth). But in actual practice, the members of
-the colony would inhabit a different environment than the humans on Earth, and so
-over a long enough time, the two groups would follow different evolutionary
-paths, and would cease to be the same species. They could not \emph{both} remain
-human.
+The goatsbeard plant \emph{Tragopogon miscellus},
+a hybrid species of other \emph{Tragopogon} species, may be an example of such a
+one-way permanent split. Campbell et al write: ``Although the \emph{T.\ miscellus}
+population grows mainly by reproduction of its own members,
+additional episodes of hybridization between the parent species continue to
+add new members to the \emph{T.\ miscellus} population'' \cite{reece2014campbell}.
+While of course Campbell et al are not using the Hennigian species concept,
+nevertheless the widespread recognition of \emph{T.\ miscellus} as a distinct
+species from its parents is evidence that one-way permanent splits
+induce speciation.
+\qed
 
-Two potential ways to define species are: define species to be minimal sets of
-organisms satisfying such-and-such largeness properties; or define species to
-be maximal sets of organisms satisfying such-and-such smallness properties.
-Largeness properties must be used in the minimality approach to avoid the resulting
-species from ending up empty or too small; smallness properties must be used in the maximality
-approach to avoid the resulting species from being all of $G$ (or all of a
-connected component of $G$).
-The IAP property is a smallness property, because it limits which organisms can
-be included in a species. In later sections we will see that the IAP property
-is very effective for defining species notions, when strategically combined with
-certain other properties. But first, we will restate the IAP property in a more
-useful form.
+\textit{Fourth argument.}
+We present a simple probability argument.
+Let $v$ be some organism in a species, and consider the species some
+time after $v$. Suppose that at this time $X\%$ of the species
+consists of descendants of $v$ and $(100-X)\%$ of the species consists
+of non-descendants of $v$. If two descendants of $v$ have a child, the child
+will be a descendant of $v$; if two non-descendants of $v$ have a child,
+the child will be a non-descendant of $v$. So far, the ``competition''
+between the $v$-descendant and $v$-non-descendant ``teams'' is fair.
+But, if a descendant of $v$ and a non-descendant of $v$ have a child together,
+the child will be a descendant of $v$. This asymmetry
+gives the $v$-descendants ``team''
+an unfair advantage. As a result, we should expect that on average, the
+proportion of $v$-descendants will increase until it reaches $100\%$, unless
+this team goes extinct before then. Thus, we expect that eventually all
+members of the species will be descendants of $v$, or eventually no members
+of the species will be descendants of $v$.
+\qed
 
-\begin{lemma}
-    Let $G$ be an infinite biosphere, $S\subseteq G$.
-    The following are equivalent:
-    \begin{enumerate}
-        \item
-        $S$ has the IAP property.
-        \item
-        For every $v\in S$, at most one of the following can be true:
-        \begin{itemize}
-            \item
-            $S$ contains infinitely many descendants of $v$.
-            \item
-            $S$ contains infinitely many non-descendants of $v$.
-        \end{itemize}
-    \end{enumerate}
-\end{lemma}
+\textit{Fifth argument.}
+We present an informal combinatorial argument.
+Let $v$ be an organism in a species in generation $n$, and consider an
+organism $w$ in the same species in generation $n+m$. If $m=1$, then there
+are two ``paths'' back in time from $w$ to generation $n$: $w$ to $w$'s mother,
+and $w$ to $w$'s father. If $m=2$, then there are four such paths:
+\begin{enumerate}
+    \item
+    $w$ $\rightarrow$ $w$'s mother $\rightarrow$ $w$'s mother's mother.
+    \item
+    $w$ $\rightarrow$ $w$'s mother $\rightarrow$ $w$'s mother's father.
+    \item
+    $w$ $\rightarrow$ $w$'s father $\rightarrow$ $w$'s father's mother.
+    \item
+    $w$ $\rightarrow$ $w$'s father $\rightarrow$ $w$'s father's father.
+\end{enumerate}
+In general, there are $2^m$ such paths. For $m$ large enough,
+$2^m$ is astronomically larger than the size of the
+whole generation $n$. Now, if a dartboard has $X$ regions, and we throw
+$Y$ darts at it where $Y$ is astronomically larger than $X$, we should expect
+every single region to get hit, except possibly some regions which are
+unhittable. The regions of the dartboard are metaphors for the members of
+generation $n$, the dart-throws are metaphors for the $2^m$ paths,
+and unhittable regions are metaphors for members of generation $n$ who have
+no living descendants in generation $n+m$. So either $v$ is unhittable,
+in which case it has no descendants by generation $n+m$, or else $v$ is hittable,
+in which case one of the $2^m$ paths hits it, so $w$ is $v$'s descendant. By
+arbitariness of $w$, if $v$ is hittable, $v$ is an ancestor of all members
+of generation $n+m$.
+\qed
 
-\begin{proof}
-    $(1\Rightarrow 2)$
-    Assume $S$ has the IAP property and let $v\in S$.
-    By the IAP property, $q(S,t(v))$ exists.
-    Since $t(v)\leq t(v)$, exactly one of the following holds:
-    \begin{itemize}
-        \item
-        For every $w\in S$, if $t(w)\geq q$ then $v$ is an ancestor of $w$.
-        \item
-        For every $w\in S$, if $t(w)\geq q$ then $v$ is not an ancestor of $w$.
-    \end{itemize}
-    Since all but finitely many vertices in $G$ are born after time $q$,
-    the former case implies that $S$ has only finitely many non-descendants of
-    $v$, and the latter case implies that $S$ has only finitely many
-    descendants of $v$.
+Some of the above arguments assume sexual reproduction.
+But they still work in modified form if we merely assume occasional
+sexual reproduction. Darwin himself asserted \cite{darwin2004origin}
+that occasional sexual reproduction is unavoidable. In fact, he articulated
+this in a precise and combinatorial way, in what was later known as
+the \emph{Knight-Darwin Law} \cite{darwin1898knight}.
+See \cite{alexander2013infinite} for a translation of the Knight-Darwin
+Law into modern graph-theoretical language; see \cite{alexander2015alternative}
+for precise theorems about how the Knight-Darwin Law sharply constrains
+the shape of the asexual parts of the biosphere.
+Of course, there is now evidence for some species being genuinely purely
+asexual \cite{judson1996ancient}. But even this has been challenged recently.
+The most extreme cases are certain species of bdelloid rotifers.
+One of those, \emph{Adineta vaga}, might not be asexual after all,
+according to a recent paper \cite{vakhrusheva2020genomic}, although the
+data is still insufficient to distinguish between meiosis and horizontal
+gene transfer. And if it is just horizontal gene transfer, we could still
+follow Dress et al, who consider horizontal gene transfer to qualify as
+a parent-child relationship in their version of $G$ \cite{dress2010species}. 
 
-    $(2\Rightarrow 1)$
-    Let $p\in\mathbb R$.
-    Let $X_1$ be the set of vertices in $S$ with birthdate $\leq p$
-    and which have only finitely many descendants in $S$,
-    and let $X_2$ be the set of vertices in $S$ with birthdate $\leq p$
-    and which have infinitely many descendants in $S$.
-    Since $G$ is an infinite biosphere, $X_1$ and $X_2$ are finite.
+Finally, we emphasize that in the universal descendants axiom, we are
+talking about genealogical ancestorhood, not genetic ancestorhood.
+It is possible for an organism to be an ancestor of almost every member
+of its species and yet be a genetic ancestor of almost no members of its
+species. In fact, Gravel and Steel have argued that this happens with high
+probability \cite{gravel2015existence}.
 
-    Since each vertex in $X_1$ has only finitely many descendants,
-    the set $Y_1$ of descendants of vertices in $X_1$ is finite.
-    Thus there exists some real number $q_1$ larger than all the birthdates
-    of all the vertices in $Y_1$.
-
-    By (2), each member of $X_2$ is in fact ancestor of all but
-    finitely many members of $S$.
-    Since $X_2$ is finite, this implies that with finitely many
-    exceptions $E$,
-    every vertex in $S$ is a descendant of every member of $X_2$.
-    There exists some real number $q_2$ larger than all the birthdates of
-    all the vertices in $E$.
-
-    Clearly $\max\{q_1,q_2\}$ is a candidate for
-    $q(S,p)$, implying $q(S,p)$ exists.
-\end{proof}
-
-\subsection{The IAP property and the Knight-Darwin Law}
-\label{iapkdwsubsection}
-
-The Knight-Darwin Law \cite{darwin1898knight} is an axiom due to Charles Darwin
-and Andrew Knight. Darwin observed
-\cite{darwin2004origin} that
-even seemingly-asexual
-plants do sometimes sexually reproduce, for example, if a
-violent storm damages part of a flower which would usually
-shield the stamen. So motivated, Darwin suggested that life
-has the following property\footnote{The Knight-Darwin Law was recently
-used to illuminate the structure of
-internodons \cite{alexander2015alternative}. We have also argued that it
-arises naturally in the population dynamics of
-AI \cite{alexander2020agi}.}.
-
-\begin{definition}
-\label{kdldefn}
-    (The Knight-Darwin Law)
-    Suppose $G$ is an infinite biosphere, $S\subseteq G$.
-    We say that \emph{$S$ satisfies the Knight-Darwin Law}
-    if the following property holds: every infinite directed
-    path in $S$ passes through a vertex which has at least
-    two distinct parents in $S$.
-\end{definition}
-
-To be more precise, Darwin's suggestion would be that $G$ itself
-has the Knight-Darwin Law. We have generalized the law to subsets
-of $G$ in order to state a theorem connecting the Knight-Darwin
-Law to species notions and the IAP property.
-
-The Knight-Darwin Law vindicates our decision to consider infinite
-biospheres because it shows that Darwin was not reluctant to make
-the simplifying assumption, just like we do, that life will never
-go extinct. Indeed, if life goes extinct, then there \emph{are} no
-infinite directed paths in $G$, rendering the Knight-Darwin Law
-trivial and not worth stating. Darwin certainly would have
-been aware of this.
-
-The following variation of the Knight-Darwin Law is due
-to \cite{alexander2013infinite}.
-Note that the following definition is identical to Definition
-\ref{kdldefn} except that we change ``parents'' to ``children''.
-
-\begin{definition}
-    (The Dual Knight-Darwin Law)
-    Suppose $G$ is an infinite biosphere, $S\subseteq G$.
-    We say that \emph{$S$ satisfies the Dual Knight-Darwin Law}
-    if the following property holds:
-    every infinite directed path in $S$ passes through a vertex
-    which has at least two distinct children in $S$.
-\end{definition}
-
-The following result shows the power of the IAP property.
-This generalizes a theorem of \cite{alexander2013infinite}.
-
-\begin{theorem}
-    Let $G$ be an infinite biosphere.
-    Suppose $S\subseteq G$ has the IAP property.
-    If $S$ satisfies the Knight-Darwin law then $S$ satisfies
-    the dual Knight-Darwin law.
-\end{theorem}
-
-\begin{proof}
-    Assume $S$ satisfies Knight-Darwin.
-    Suppose $v_1,v_2,\ldots$ is an infinite path in $S$.
-    Since $S$ satisfies the Knight-Darwin Law, there are infinitely many
-    $i>1$ such that $v_i$ has a parent $w_i\not=v_{i-1}$,
-    $w_i\in S$. The fact that each $w_i$ has only finitely many
-    children implies there are infinitely many distinct $w_i$'s.
-    By the IAP property, $v_1$ is an ancestor of some $w_i$.
-    Fix such an $i$ and let $j$ be maximal such that $v_j$ is an ancestor
-    of $w_i$ (some such $j$ must exist since $w_i$ has only finitely many
-    ancestors). Since $v_j$ is an ancestor of $w_i$ but $v_{j+1}$ is not,
-    either $v_j$ has a different child than $v_{j+1}$ (in which case we are
-    done), or $v_{j+1}=w_i$. In the latter case, $v_i\not=v_{j+2}$ since
-    $w_i\not=v_{i-1}$, so $w_i=v_{j+1}$ has two distinct children
-    (namely $v_{j+2}$ and $v_i$) and we are done.
-\end{proof}
-
-Later we will show that the Knight-Darwin Law is implied by the IAP property
-plus two additional mild assumptions.
-The IAP property and the Knight-Darwin Law are examples of species axioms,
-which we will now proceed to discuss more generally.
-
-\section{Species Axioms}
-\label{speciesaxiomssection}
-
-\begin{definition}
-    By a \emph{species axiom} we mean a function $A$ which takes
-    an infinite biosphere $G$ and outputs a set $A(G)$ of
-    nonempty subsets of $G$. If $S\subseteq G$, we say that $S$
-    \emph{satisfies} species axiom $A$ if $S\in A(G)$.
-\end{definition}
-
-For the remainder of the section, we will give examples of species axioms;
-in this section, $G$ denotes an arbitrary infinite biosphere.
+\subsection{The convexity axiom}
 
 \begin{definition}
 \label{convexitydefn}
-    (Convexity) Say that $S\subseteq G$ is \emph{convex} if the following
-    requirement holds:
-    \begin{itemize}
-        \item For every $v\in G$, if $v$ has an ancestor in $S$ and $v$
-            has a descendant in $S$, then $v\in S$.
-    \end{itemize}
-    Let $\mathrm{CONV}(G)$ be the set of all nonempty convex subsets of $G$.
+    A set $S\subseteq G$ of organisms satisfies the \emph{convexity axiom}
+    if the following requirement holds. For every $v\in G$,
+    if $v$ has an ancestor in $S$ and also $v$ has a descendant in $S$,
+    then $v\in S$.
 \end{definition}
 
 Convexity seems biologically plausible. If $v_1$ is an ancestor of $v_2$ and
@@ -507,96 +430,52 @@ be temporary and thus not significant enough to induce speciation.
 Indeed, if birds could give birth to dinosaurs, we would have to revise our basic
 ideas about bird and dinosaur species.
 
+The convexity axiom is similar to Dollo's law of irreversibility.
+Dollo wrote in a letter: ``Nautilus does not yet have fins; Octopus has
+them no longer. From this point of view the series ends where it begins.
+But there is nothing contrary to irreversibility in this. After all,
+Octopus has not turned into a nautiloid''
+\cite{gould1970dollo}. The axiom is a compromise between two naive laws: (i) that
+every organism is the same species as its parent; (ii) that every organism is
+the same species as its child. Either of these two stronger laws has the
+unintended consequence of implying that all organisms are the same species
+(assuming all are descended from a single original organism). The convexity
+axiom avoids this unintended consequence while salvaging much of the combinatorial
+fruit of the naive versions.
+
+\subsection{The common ancestor axiom}
+
 \begin{definition}
 \label{CAdefn}
-    (Common Ancestor) Let $\mathrm{CA}(G)$ be the set of all subsets $S$ of
-    $G$ such that there is some $v\in S$ such that for every $w\in S$,
-    if $w\not=v$ then $w$ is a descendant of $v$.
+    A set $S\subseteq G$ of organisms satisfies the
+    \emph{common ancestor axiom} if there exists some $v\in S$ (called
+    the \emph{common ancestor} of $S$) such that for all $w\in S$,
+    if $w\not=v$ then $v$ is an ancestor of $w$.
 \end{definition}
 
-The $\mathrm{CA}$ species axiom is biologically plausible on the basis that mutations
+The common ancestor axiom is biologically plausible on the basis that mutations
 are infrequent. If a random mutation makes an organism more viable, it is
 plausible that said organism will reproduce in order to saturate its environment
 long before a second organism
 would undergo said mutation by random chance.
 
+\subsection{The reflection axiom}
+
 \begin{definition}
 \label{reflectiondefn}
-    (Reflection) Say that $S\subseteq G$ has the \emph{reflection property}
-    if the following requirement holds.
-    \begin{itemize}
-        \item
-        For every $v\in S$, if $v$ has infinitely many descendants,
-        then $v$ has infinitely many descendants in $S$.
-    \end{itemize}
-    Let $\mathrm{REF}(G)$ be the set of nonempty subsets of $G$ with the
-    reflection property.
+    A set $S\subseteq G$ of organisms satisfies the \emph{reflection axiom}
+    if the following statement is true. For every organism $v\in S$, if
+    $v$ has infinitely many descendants, then $v$ has infinitely many
+    descendants in $S$.
 \end{definition}
 
-The reflection property is motivated by reflection properties from mathematical
+The reflection axiom is motivated by reflection properties from mathematical
 logic \cite{carlson2001elementary}. It is
 biologically plausible as a species axiom because if an organism
 has many descendants in species $A$ and few (or no) descendants in species
 $B$, then $A$ would seem like a better choice for that organism itself, rather
 than $B$.
 
-\begin{definition}
-\label{iapaxiomdefn}
-    (The IAP axiom) Let $\mathrm{IAP}(G)$ denote the set of
-    nonempty subsets of $G$ with the IAP property. Thus,
-    $S\subseteq G$ satisfies $\mathrm{IAP}$ iff the following requirement
-    holds:
-    \begin{itemize}
-        \item There does not exist any $v\in S$ such that
-        $S$ contains infinitely many descendants of $v$ and infinitely
-        many non-descendants of $v$.
-    \end{itemize}
-\end{definition}
-
-For the reader's convenience, we gather the above species
-axioms in the following table.
-
-\begin{center}
-\begin{tabular}{ |c|c|c| } 
- \hline
- Axiom & Name & Definition \\
- \hline
- $\mathrm{CONV}$ & Convexity & Definition \ref{convexitydefn} \\
- $\mathrm{CA}$ & Common Ancestor & Definition \ref{CAdefn}\\
- $\mathrm{REF}$ & Reflection & Definition \ref{reflectiondefn}\\
- $\mathrm{IAP}$ & Identical Ancestor Points & Definition \ref{iapaxiomdefn}\\
- \hline
-\end{tabular}
-\end{center}
-
-In the following definition we introduce deliberate redundancy in
-our vocabulary. We follow the example of mathematical logicians,
-who use \emph{theory} and \emph{axiom schema} in the same sense
-technically (although there is an informal difference in the nuance
-of the two expressions).
-
-\begin{definition}
-    By a \emph{species theory} we mean a species axiom.
-    Informally, we will use \emph{species axiom} to refer to
-    simple functions like those in Section \ref{speciesaxiomssection},
-    and we will use \emph{species theory}
-    to refer to functions built up from simple species axioms.
-\end{definition}
-
-\begin{definition}
-    If $A_1,\ldots,A_n$ are species axioms,
-    let $A_1\wedge\cdots\wedge A_n$ be the species theory defined by
-    \[
-        (A_1\wedge\cdots\wedge A_n)(G) = A_1(G)\cap \cdots \cap A_n(G).
-    \]
-    If $\mathcal A$ is a set of species axioms,
-    $\bigwedge \mathcal A$ is the species theory defined by
-    \[
-        (\bigwedge\mathcal A)(G) = \bigcap_{A\in\mathcal A}A(G).
-    \]
-    If $\mathcal A=\{A_\xi\}_{\xi\in X}$, we might also
-    write $\bigwedge_\xi A_\xi$ for $\bigwedge \mathcal A$.
-\end{definition}
 
 \subsection{More on the Knight-Darwin Law}
 
