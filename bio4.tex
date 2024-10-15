@@ -676,7 +676,7 @@ linear order $(X,<)$.
 \begin{theorem}
 \label{abstractspeciesexistencetheorem}
     (Existence of Extrema)
-    Suppose $T$ is a set of $G$-subsets.
+    Suppose $T$ is a nonempty set of $G$-subsets.
     \begin{enumerate}
         \item
         If $T$ is upward generic then $T$ contains a maximal element
@@ -709,12 +709,15 @@ linear order $(X,<)$.
             satisfy the reflection axiom
             (Definition \ref{reflectiondefn}).
         \item For each $v\in G$, $v^*$ is the set of $G$-subsets
-            which contain $v$.
+            which have $v$ common ancestor $v$ (in other words,
+            the set of $G$-subsets $S$ such that $v$ is an ancestor
+            of every element of $S$ besides $v$ itself).
     \end{itemize}
 \end{definition}
 
-\begin{lemma}
+\begin{theorem}
 \label{upwardgenericpositiveresultslemma}
+    (Some upward genericity results)
     \begin{enumerate}
         \item
         $\mathrm{CONV}$ is upward generic.
@@ -728,7 +731,7 @@ linear order $(X,<)$.
         \item
         For each $v\in G$, $v^*$ is upward generic.
     \end{enumerate}
-\end{lemma}
+\end{theorem}
 
 \begin{proof}
     For each case below, let $A$ be the set of $G$-subsets in question
@@ -827,64 +830,79 @@ linear order $(X,<)$.
     Straightforward.
 \end{proof}
 
-\begin{lemma}
+\begin{theorem}
 \label{downwardgenericityresultslemma}
+    (Some downward genericity results)
     \begin{enumerate}
         \item
         $\mathrm{CONV}$ is downward generic.
         \item
-        $\mathrm{CONV}\wedge\mathrm{REF}$ is downward generic.
+        $\mathrm{CONV}\cap\mathrm{REF}$ is downward generic.
         \item
-        $\mathrm{IAP}$ is downward generic.
+        $\mathrm{UDA}$ is downward generic.
+        \item
+        For every $v\in G$, $v^*$ is downward generic.
     \end{enumerate}
-\end{lemma}
+\end{theorem}
 
 \begin{proof}
-    Let $G$ be an infinite biosphere.
-    For each case below, let $A$ be the species axiom in question (for example,
+    For each case below, let $A$ be the set of $G$-subsets in question (for example,
     in the first case, $A=\mathrm{CONV}$).
     In each case, let $\mathscr C=\{C_\alpha\}_{\alpha\in X}$ be a nonempty
-    descending chain where each $C_\alpha\in T(G)$,
+    descending chain where each $C_\alpha\in A$,
     and let $C=\cap_\alpha C_\alpha$.
 
+    \item
     ($\mathrm{CONV}$)
-    Suppose vertex $v$ has an ancestor $v'\in C$ and a descendant
+    Suppose organism $v$ has an ancestor $v'\in C$ and a descendant
     $v''\in C$.
     For every $\alpha\in X$, $v'\in C_\alpha$ and $v''\in C_\alpha$,
-    thus $v\in C_\alpha$ by convexity of $C_\alpha$.
+    thus $v\in C_\alpha$ by the convexity axiom for $C_\alpha$.
     Thus $v\in C$.
 
-    ($\mathrm{CONV}\wedge\mathrm{REF}$)
-    By (1), $C$ is convex.
-    To show $C$ has the reflection property, suppose $v\in C$ has
+    \item
+    ($\mathrm{CONV}\cap\mathrm{REF}$)
+    By (1), $C$ satisfies the convexity axiom.
+    To show $C$ satisfies the reflection axiom, suppose $v\in C$ has
     infinitely many descendants.
-    For each $\alpha\in X$, the reflection property for $C_\alpha$
+    For each $\alpha\in X$, the reflection axiom for $C_\alpha$
     ensures $v$ has infinitely many descendants in $C_\alpha$.
-    It follows that $v$ has some child $v_1$ who has infinitely
+    It follows by a K\"onig's lemma-style argument
+    that $v$ has some child $v_1$ who has infinitely
     many descendants in every $C_\alpha$, and that $v_1$ has some child
     $v_2$ who has infinitely many descendants in every $C_\alpha$, and
-    so on. For each $\alpha$, convexity of $C_\alpha$ forces
+    so on. For each $\alpha$, the convexity axiom for $C_\alpha$ forces
     each $v_i\in C_\alpha$. So each $v_i\in C$, so $v$ has infinitely
     many descendants in $C$.
 
-    ($\mathrm{IAP}$)
-    Suppose $C$ fails to have the IAP property. Then there is some
+    \item
+    ($\mathrm{UDA}$)
+    Suppose $C$ fails to satisfy the universal descendants axiom.
+    Then there is some
     $v\in C$ such that $C$ contains infinitely many descendants of
     $v$ and infinitely many non-descendants of $v$.
     Fix some $\alpha\in X$. Since $C_\alpha\supseteq C$,
     $v\in C_\alpha$ and
     $C_\alpha$ contains infinitely many descendants of $v$ and
     infinitely many non-descendants of $v$.
-    This violates the IAP property of $C_\alpha$.
+    This violates the universal descendants axiom for $C_\alpha$.
+
+    \item
+    ($v^*$) Straightforward.
 \end{proof}
 
 \subsection{Negative genericity results}
 
+In this subsection we will show that in one sense
+Theorems \ref{upwardgenericpositiveresultslemma}
+and \ref{downwardgenericityresultslemma} are as strong as possible.
+
 \begin{proposition}
-    (Compare Lemma \ref{upwardgenericpositiveresultslemma})
+    (Compare Theorem \ref{upwardgenericpositiveresultslemma})
     If $X$ is a proper subset of
-    \[\{\mathrm{CONV},\mathrm{CA},\mathrm{REF},\mathrm{IAP}\},\]
-    and $X$ contains $\mathrm{IAP}$, then $\bigwedge X$ is not
+    \[\{\mathrm{CONV},\mathrm{CA},\mathrm{REF},\mathrm{UDA}\},\]
+    and $X$ contains $\mathrm{UDA}$, then there is some infinite
+    biosphere $G$ such that $\bigcap X$ is not
     upward generic.
 \end{proposition}
 
@@ -895,9 +913,9 @@ linear order $(X,<)$.
     $G\backslash\{v_1\}$ is disconnected.
     For each $\alpha\in\mathbb N$, let
     $S_\alpha=\{v_1,v_2,\ldots\}\cup\{w_1,\ldots,w_\alpha\}$.
-    It is easy to show each $S_\alpha$ satisfies
-    $\mathrm{CONV}\wedge\mathrm{CA}\wedge\mathrm{IAP}$,
-    but $S=\cup S_\alpha$ fails to satisfy $\mathrm{IAP}$.
+    It is easy to show each $S_\alpha\in
+    \mathrm{CONV}\cap\mathrm{CA}\cap\mathrm{UDA}$,
+    but $S=\cup S_\alpha\not\in\mathrm{UDA}$.
 
     Case 2: $X$ fails to contain $\mathrm{CA}$.
     Let $G$ consist of an infinite directed path $v_1,v_2,\ldots$,
@@ -905,9 +923,9 @@ linear order $(X,<)$.
     such that each $w_i$ is parentless and has $v_i$ as lone child.
     For each $\alpha\in \mathbb N$, let
     $S_\alpha=\{v_1,v_2,\ldots\}\cup\{w_1,\ldots,w_\alpha\}$.
-    It is easy to show each $S_\alpha$ satisfies
-    $\mathrm{CONV}\wedge\mathrm{REF}\wedge\mathrm{IAP}$,
-    but $S=\cup S_\alpha$ fails to satisfy $\mathrm{IAP}$.
+    It is easy to show each
+    $S_\alpha\in\mathrm{CONV}\cap\mathrm{REF}\cap\mathrm{UDA}$,
+    but $S=\cup S_\alpha\not\in\mathrm{UDA}$.
 
     Case 3: $X$ fails to contain $\mathrm{CONV}$.
     Let $G$ consist of two infinite directed paths $v_1,v_2,\ldots$ and
@@ -929,13 +947,14 @@ linear order $(X,<)$.
         \cup
         \{w_1,\ldots,w_\alpha\}.
     \]
-    It is easy to show that each $S_\alpha$ satisfies
-    $\mathrm{CA}\wedge\mathrm{REF}\wedge\mathrm{IAP}$,
-    but $S=\cup_\alpha S_\alpha$ fails to satisfy $\mathrm{IAP}$.
+    It is easy to show that each
+    $S_\alpha\in\mathrm{CA}\cap\mathrm{REF}\cap\mathrm{UDA}$,
+    but $S=\cup_\alpha S_\alpha\not\in\mathrm{UDA}$.
 \end{proof}
 
 \begin{proposition}
-    (Compare Lemma \ref{downwardgenericityresultslemma})
+    (Compare Theorem \ref{downwardgenericityresultslemma})
+    There exists an infinite biosphere $G$ such that
     $\mathrm{REF}$ is not downward generic.
 \end{proposition}
 
@@ -943,8 +962,8 @@ linear order $(X,<)$.
     Let $G$ consist of an infinite directed path $v_1,v_2,\ldots$.
     For each $\alpha\in\mathbb N$, let
     $S_\alpha=\{v_1\}\cup\{v_i\,:\,i>\alpha\}$.
-    It is easy to see that each $S_\alpha$ satisfies $\mathrm{REF}$
-    but $S=\cap_\alpha S_\alpha=\{v_1\}$ fails $\mathrm{REF}$.
+    It is easy to see that each $S_\alpha\in\mathrm{REF}$
+    but $S=\cap_\alpha S_\alpha=\{v_1\}\not\in\mathrm{REF}$.
 \end{proof}
 
 \section{Atomic species}
@@ -952,79 +971,101 @@ linear order $(X,<)$.
 
 One important desideratum of species is that every organism should belong to
 a species. From Section \ref{objectivespeciessection} we know that if we
-require species to satisfy $\mathrm{CONV}\wedge\mathrm{IAP}$
+require species to satisfy the universal descendants axiom and the
+convexity axiom
 then this determines species,
 in the sense that if any two species have infinite overlap
-of strongly non-mule members, then they are the same modulo $\sim$.
-From Section \ref{genericitysection} we know
-that we can systematically choose maximal representatives of
-these $\sim$-equivalence classes if we further require that species
-have the reflection property
-($\mathrm{REF}$) and the common ancestor
-property ($\mathrm{CA}$). In this section we will
-show that by doing so, we do indeed
-guarantee every organism is placed in some species. 
+of members that are not higher-order mules, then those two species
+are the same modulo $\sim$.
+It remains to choose particular $\sim$-equivalence classes, and we
+will do by choosing them as large as possible, but in order to prove such
+maximal equivalence classes exist, we need to further require
+the common ancestor axiom and the reflection axiom.
+We will show that the species thus obtained satisfy the desideratum that
+every organism inhabits some such species.
 
 \begin{definition}
-    Let $G$ be an infinite biosphere.
-    By an \emph{inclusive species} in $G$ we mean a nonempty subset $S$ of $G$
-    which satisfies
-    $\mathrm{CONV}$,
-    $\mathrm{CA}$, $\mathrm{REF}$, and $\mathrm{IAP}$, and which is
-    maximal subject to these requirements.
+    By an \emph{atomic species} we mean a nonempty subset $S$ of $G$
+    such that:
+    \begin{enumerate}
+        \item
+        $S$ satisfies the universal descendants axiom.
+        \item
+        $S$ satisfies the convexity axiom.
+        \item
+        $S$ satisfies the common ancestor axiom.
+        \item
+        $S$ satisfies the reflection axiom.
+        \item
+        $S$ is maximal: no superset of $S$ satisfies 1--4.
+    \end{enumerate}
 \end{definition}
 
 \begin{theorem}
-    Let $G$ be an infinite biosphere.
-    For every $v\in G$, there is an inclusive species containing $v$.
+    For every $v\in G$, there is an atomic species containing $v$.
 \end{theorem}
 
 \begin{proof}
-    Let $\mathcal T=\mathrm{CONV}\wedge\mathrm{CA}
-        \wedge\mathrm{IAP}\wedge\mathrm{REF}$.
-    By Lemma \ref{upwardgenericpositiveresultslemma}, $\mathcal T$
+    Let $\mathcal T=\mathrm{UDA}\cap\mathrm{CONV}
+        \cap\mathrm{CA}\cap\mathrm{REF}\cap v^*$.
+    By Theorem \ref{upwardgenericpositiveresultslemma}
+    and Lemma \ref{closureunderwedgelemma}, $\mathcal T$
     is upward generic.
-    We will show that $v$ is contained in some $S_v$ satisfying $\mathcal T$.
-    This will prove the theorem because
-    Theorem \ref{abstractspeciesexistencetheorem}
-    (with $\mathscr S$ the set of
-    subsets of $G$ containing $v$) will then guarantee
-    there is a maximal set satisfying $\mathcal T$ and containing $v$,
-    and this is clearly a maximal set satisfying $\mathcal T$.
+    If $\mathcal T\not=\emptyset$ then
+    the theorem is immediate by
+    Theorem \ref{abstractspeciesexistencetheorem}.
+    Showing that $\mathcal T\not=\emptyset$ is surprisingly nontrivial.
 
     If $v$ has only finitely many descendants,
-    then it is easy to show that $\{v\}$ satisfies $\mathcal T$.
+    then it is easy to show that $\{v\}\in\mathcal T$.
     But assume $v$ has infinitely many descendants.
 
-    Let $\mathcal T_0=\mathrm{CONV}\wedge\mathrm{REF}$.
-    By Lemma \ref{downwardgenericityresultslemma}, $\mathcal T_0$ is downward
+    Let $\mathcal T_0=\mathrm{CONV}\cap\mathrm{REF}\cap v^*$.
+    By Theorem \ref{downwardgenericityresultslemma}
+    and Lemma \ref{closureunderwedgelemma}, $\mathcal T_0$ is downward
     generic.
-    Let $\mathscr S$ be the set of all subsets of $G$ which include
-    $v$ as common ancestor.
-    Clearly $\mathscr S\cap \mathcal T_0(G)$ contains the set
-    consisting of $v$ and all $v$'s descendants.
-    By Theorem \ref{abstractspeciesexistencetheorem},
-    there is some $S$ which is convex, has the reflection property,
-    includes $v$ as common ancestor, and is minimal subject to those requirements.
-    We claim $S$ satisfies $\mathcal T$, which will finish the proof since
-    $v\in S$.
 
-    Since $S$ includes $v$ as a common ancestor,
-    clearly $S$ satisfies $\mathrm{CA}$.
-    All that remains to show is that $S$ has the IAP
-    property. Assume not. Then there is some $v'\in S$ such that $v'$ has
-    infinitely many descendants in $S$ and infinitely many non-descendants in $S$.
-    
-    By a K\"onig's lemma argument,
-    there is an infinite path $Q$ starting at $v$ and passing
-    through infinitely many non-descendants of $v'$ in $S$.
+    Claim: $\mathcal T_0\not=\emptyset$.
+    Let $S_v$ be the set consisting of $v$ and all $v$'s
+    descendants. It is straightforward to see $S_v\in\mathcal T_0$,
+    proving the claim.
+
+    By Theorem \ref{abstractspeciesexistencetheorem},
+    $\mathcal T_0$ contains a minimal element $S$.
+    To complete the proof, we claim $S\in\mathcal T$
+    (showing $\mathcal T\not=\emptyset$).
+
+    Since $S\in v^*$, clearly $S\in\mathrm{CA}$.
+    To show $S\in \mathcal T$, it remains only to show
+    $S\in\mathrm{UDA}$.
+
+    Assume $S\not\in\mathrm{UDA}$.
+
+    Then there is
+    some organism $v'\in S$ such that $S$ contains infinitely
+    many descendants of $v'$ and infinitely many non-descendants of $v'$.
+
+    Claim 1: There exists an infinite path $Q$ in $S$ starting at $v$,
+    all of whose members are non-descendants of $v'$.
+    This is another K\"onig's lemma-style argument.
+    Since $v$ is the common ancestor of $S$ and $v$ has only
+    finitely many children (Definition \ref{infinitebiospheredefn}),
+    some child $v_1$ of $v$ must have infinitely many descendants in $S$
+    that are non-descendants of $v'$. So $v_1$ must be a non-descendant
+    of $v'$ lest all of $v_1$'s descendants would be descendants of $v'$.
+    Likewise, since $v_1$ has only finitely many children, $v_1$ must have
+    some child $v_2$ which has infinitely many descendants in $S$ that
+    are non-descendants of $v'$. And so on forever, defining a path
+    $v,v_1,v_2,\ldots$. Since $S$ satisfies the convexity axiom,
+    each $v_i\in S$. This proves the claim.
+
     Let $T_0=Q$, and inductively, for every $n$,
-    let $T_{n+1}$ consist of $T_n$ along with all vertices that
+    let $T_{n+1}$ consist of $T_n$ along with all organisms that
     have both an ancestor and a descendant in $T_n$.
-    Let $T=\cup_n T_n$. Convexity of $S$ implies
+    Let $T=\cup_n T_n$. The convexity axiom for $S$ implies
     $T\subseteq S$.
 
-    Claim 1: $T$ contains no descendant of $v'$.
+    Claim 2: $T$ contains no descendant of $v'$.
     
     We prove by induction that $T_n$ contains no descendant of $v'$.
     The base case is true by construction of $Q$.
@@ -1034,49 +1075,47 @@ guarantee every organism is placed in some species.
     But then $w''$ would be a descendant
     of $v'$, absurd.
 
-    Claim 2: $T$ is convex, has the reflection property, and includes $v$
-    as common ancestor.
+    Claim 3: $T\in\mathrm{CONV}\cap\mathrm{REF}\cap v^*$.
 
-    Convexity and inclusion of $v$ as common ancestor are straightforward.
-    For the reflection property, it is easy to prove by induction on $n$ that
+    The convexity axiom and the inclusion of $v$ as common ancestor
+    are straightforward.
+    For the reflection axiom, it is easy to prove by induction on $n$ that
     every vertex in $T_n$ has infinitely many descendants in $T$.
 
-    Claims 1 and 2 together contradict the minimality of $S$.
-    So $S$ has the IAP property, as desired.
+    Claim 4: $T\subseteq S$. This follows by the definition of $T$ and
+    the convexity axiom for $S$.
+
+    Claims 2--4, and the fact that $S$ contains infinitely many
+    non-descendants of $v'$, together contradict the minimality of $S$. Absurd.
 \end{proof}
 
 \section{Summary and Conclusion}
 \label{summarysection}
 
 We are concerned with the problem of identifying species within the biosphere
-using nothing besides the parent-child relationship graph. This seems to be
+using nothing besides the parent-child relationship graph and birthdates.
+This seems to be
 subjective, depending on many arbitrary choices, but in
 Section \ref{objectivespeciessection} we show that if we require that species
-are convex and satisfy what we call the identical ancestor
-point (IAP) property, then, modulo a natural equivalence relation, this
+satisfy the universal descendants axiom and the convexity axiom,
+then, modulo a natural equivalence relation, this
 subjectivity is reduced.
 
-The IAP property, discussed in
-Section \ref{iapsection}, is the property that no member of the species can
+The universal descendants axiom, discussed in
+Section \ref{speciesaxiomssection},
+is the property that no member of the species can
 both be ancestor to infinitely many members of that species and also
 non-ancestor to infinitely many members of that species.
-This is biologically plausible (see Section \ref{iapsection}).
-Besides using the IAP property to remove subjectivity, we also used
-the IAP property to give a sufficient condition for the Knight-Darwin Law
-to hold (Theorem \ref{kdlsuffcondthm}). Arguably this result is
-contrary to Francis Darwin's
-claim that the Knight-Darwin law ``is clearly not a literal statement of
-fact,'' and thus this result vindicates Charles Darwin and Andrew Knight.
-Theorem \ref{kdlsuffcondthm} also solves an open problem which
-Darwin implicitly stated in the 1st edition of the Origin of Species
-when he mentioned the ``utter ignorance'' of the ``meaning of the law'' of which
-Theorem \ref{kdlsuffcondthm} gives sufficient conditions.
+We gave five informal arguments that this is biologically plausible
+as a law which species should satisfy (the mathematical results in the
+paper are true whether or not species really do satisfy this axiom, or even
+whether or not species exist at all).
 
 After reducing subjectivity modulo equivalence relation, there still remains
 the question of how to select a representative from each equivalence class.
 One systematic solution would be to take representatives as large as possible,
 but a priori there is no guarantee such maximal representatives exist.
-We establish a general framework for establishing existence of maximal
+We establish a general framework for proving existence of maximal
 representatives (Section \ref{genericitysection}) subject to various
 constraints. Finally, we show that one particular choice of constraints
 not only guarantees existence of maximal representatives, but has the
