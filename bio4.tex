@@ -241,7 +241,7 @@ might satisfy the axiom.
 This first argument, based on identical ancestor points, is what originally
 motivated us to formulate the axiom.
 Assuming a Wright-Fisher population model with population size
-$n\gg 1$, Chang showed \emph{chang1999recent} that probably
+$n\gg 1$, Chang showed \cite{chang1999recent} that probably
 every individual at least $1.77\log_2(n)$ generations before the current
 generation is either a common ancestor of the current generation or a common
 non-ancestor of the current generation. For each $k$,
@@ -272,7 +272,7 @@ it has some amusing implications. For example,
 Plato reports \cite{alcibiades} that Socrates claimed to be a descendant
 of Daedalus (and thus allegedly Zeus) in response to Alcibiades claiming
 to be a descendant of Eurysaces (and thus allegedly Zeus).
-But if the 500 BC \emph{homo sapien}
+But if the 500 BC \emph{homo sapiens}
 identical ancestor point is at least as recent as Zeus's original human descendants,
 and if anyone in Socrates' time was a descendant of Zeus,
 then \emph{everyone} in Socrates' time was a descendant of Zeus.
@@ -680,9 +680,12 @@ linear order $(X,<)$.
     \begin{enumerate}
         \item
         If $T$ is upward generic then $T$ contains a maximal element
-        (a $G$-subset which is not a proper subset of any member of $T$).
+        (a $G$-subset which is not a proper subset of any element of $T$).
+        Furthermore, for any $S\in T$,
+        such a maximal element can be found which is a superset of $S$.
         \item
-        If $T$ is downward generic then $T$ contains a minimal element
+        If $T$ is downward generic
+        then $T$ contains a minimal element
         (a $G$-subset which is not a proper superset of any member of $T$).
     \end{enumerate}
 \end{theorem}
@@ -710,7 +713,7 @@ linear order $(X,<)$.
             (Definition \ref{reflectiondefn}).
         \item For each $v\in G$, $v^*$ is the set of $G$-subsets
             which have $v$ common ancestor $v$ (in other words,
-            the set of $G$-subsets $S$ such that $v$ is an ancestor
+            the set of $G$-subsets $S$ such that $v\in S$ and $v$ is an ancestor
             of every element of $S$ besides $v$ itself).
     \end{itemize}
 \end{definition}
@@ -1007,14 +1010,14 @@ every organism inhabits some such species.
 
 \begin{proof}
     Let $\mathcal T=\mathrm{UDA}\cap\mathrm{CONV}
-        \cap\mathrm{CA}\cap\mathrm{REF}\cap v^*$.
-    By Theorem \ref{upwardgenericpositiveresultslemma}
-    and Lemma \ref{closureunderwedgelemma}, $\mathcal T$
+        \cap\mathrm{CA}\cap\mathrm{REF}$.
+    By Theorem \ref{upwardgenericpositiveresultslemma}, $\mathcal T$
     is upward generic.
-    If $\mathcal T\not=\emptyset$ then
-    the theorem is immediate by
-    Theorem \ref{abstractspeciesexistencetheorem}.
-    Showing that $\mathcal T\not=\emptyset$ is surprisingly nontrivial.
+    If we can exhibit some $S\in \mathcal T$
+    such that $v\in S$,
+    then the theorem is immediate by
+    Theorem \ref{abstractspeciesexistencetheorem} (part 1).
+    Exhibiting such an $S$ is surprisingly nontrivial.
 
     If $v$ has only finitely many descendants,
     then it is easy to show that $\{v\}\in\mathcal T$.
@@ -1025,15 +1028,15 @@ every organism inhabits some such species.
     and Lemma \ref{closureunderwedgelemma}, $\mathcal T_0$ is downward
     generic.
 
-    Claim: $\mathcal T_0\not=\emptyset$.
+    Claim 1: $\mathcal T_0\not=\emptyset$.
     Let $S_v$ be the set consisting of $v$ and all $v$'s
     descendants. It is straightforward to see $S_v\in\mathcal T_0$,
     proving the claim.
 
-    By Theorem \ref{abstractspeciesexistencetheorem},
+    By Theorem \ref{abstractspeciesexistencetheorem} (part 2),
     $\mathcal T_0$ contains a minimal element $S$.
-    To complete the proof, we claim $S\in\mathcal T$
-    (showing $\mathcal T\not=\emptyset$).
+    Since $v\in S$ (because $S\in v^*$), to complete the proof of the theorem,
+    it will suffice to show $S\in\mathcal T$.
 
     Since $S\in v^*$, clearly $S\in\mathrm{CA}$.
     To show $S\in \mathcal T$, it remains only to show
@@ -1045,7 +1048,7 @@ every organism inhabits some such species.
     some organism $v'\in S$ such that $S$ contains infinitely
     many descendants of $v'$ and infinitely many non-descendants of $v'$.
 
-    Claim 1: There exists an infinite path $Q$ in $S$ starting at $v$,
+    Claim 2: There exists an infinite path $Q$ in $S$ starting at $v$,
     all of whose members are non-descendants of $v'$.
     This is another K\"onig's lemma-style argument.
     Since $v$ is the common ancestor of $S$ and $v$ has only
@@ -1062,10 +1065,9 @@ every organism inhabits some such species.
     Let $T_0=Q$, and inductively, for every $n$,
     let $T_{n+1}$ consist of $T_n$ along with all organisms that
     have both an ancestor and a descendant in $T_n$.
-    Let $T=\cup_n T_n$. The convexity axiom for $S$ implies
-    $T\subseteq S$.
+    Let $T=\cup_n T_n$.
 
-    Claim 2: $T$ contains no descendant of $v'$.
+    Claim 3: $T$ contains no descendant of $v'$.
     
     We prove by induction that $T_n$ contains no descendant of $v'$.
     The base case is true by construction of $Q$.
@@ -1075,17 +1077,17 @@ every organism inhabits some such species.
     But then $w''$ would be a descendant
     of $v'$, absurd.
 
-    Claim 3: $T\in\mathrm{CONV}\cap\mathrm{REF}\cap v^*$.
+    Claim 4: $T\in\mathrm{CONV}\cap\mathrm{REF}\cap v^*$.
 
     The convexity axiom and the inclusion of $v$ as common ancestor
     are straightforward.
     For the reflection axiom, it is easy to prove by induction on $n$ that
     every vertex in $T_n$ has infinitely many descendants in $T$.
 
-    Claim 4: $T\subseteq S$. This follows by the definition of $T$ and
+    Claim 5: $T\subseteq S$. This follows by the definition of $T$ and
     the convexity axiom for $S$.
 
-    Claims 2--4, and the fact that $S$ contains infinitely many
+    Claims 3--5, and the fact that $S$ contains infinitely many
     non-descendants of $v'$, together contradict the minimality of $S$. Absurd.
 \end{proof}
 
