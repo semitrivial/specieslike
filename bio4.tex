@@ -4,6 +4,7 @@
 \usepackage{amsmath}
 \usepackage{cite}
 \usepackage{mathrsfs}
+\usepackage{graphicx}
 \theoremstyle{definition}
 \newtheorem{theorem}{Theorem}
 \newtheorem{lemma}[theorem]{Lemma}
@@ -97,7 +98,7 @@ The layout of the paper is as follows.
     parent-child graph of all living organisms.
     \item
     In Section \ref{speciesaxiomssection} we introduce four species axioms:
-    the \emph{universal descendant axiom}
+    the \emph{identical ancestor point axiom}
     (motivated by identical ancestor points),
     the \emph{convexity axiom}, the \emph{common ancestor axiom},
     and the \emph{reflection axiom}.
@@ -106,7 +107,7 @@ The layout of the paper is as follows.
     %We also discuss its relationship to the so-called Knight-Darwin Law.
     \item
     In Section \ref{objectivespeciessection} we show that if species are
-    assumed to satisfy the universal descendant axiom and the convexity
+    assumed to satisfy the identical ancestor point axiom and the convexity
     axiom, then, modulo a natural equivalence
     relation, the subjective nature of species definition is reduced.
     \item
@@ -208,31 +209,31 @@ to the proof thereof.
 In this section we will introduce four axioms, each of which may or may not
 apply to any particular set of organisms. We propose that species should be
 defined so as to satisfy these four axioms. The most important, and perhaps
-most controversial, which we call the universal descendants axiom, is an
+most controversial, which we call the identical ancestor point axiom, is an
 axiom derived from the idea of identical ancestor points.
 
-\subsection{The universal descendants axiom}
+\subsection{The identical ancestor point axiom}
 
 \begin{definition}
 \label{udadefn}
-    A set $S\subseteq G$ of organisms satisfies the \emph{universal descendants
+    A set $S\subseteq G$ of organisms satisfies the \emph{identical ancestor point
     axiom} if the following requirement holds. For every $v\in S$,
     one of the following statements is true:
     \begin{itemize}
         \item All but finitely many members of $S$ are descendants of $v$.
         \item All but finitely many members of $S$ are non-descendants of $v$.
     \end{itemize}
-    In other words, $S$ satisfies the universal descendants axiom if and
+    In other words, $S$ satisfies the identical ancestor point axiom if and
     only if there is no $v\in S$ such that $S$ contains both infinitely many
     descendants of $v$ and infinitely many non-descendants of $v$.
 \end{definition}
 
-We consider the universal descendants axiom to be biologically plausible
+We consider the identical ancestor point axiom to be biologically plausible
 as a species axiom. We will give five informal arguments for this position.
 These five arguments are not rigorous, but that is okay, as we are only
 attempting to motivate the axiom, not to prove it.
 To be clear, the theorems in our paper are true whether or not species really
-satisfy the universal descendants axiom; they are true even if (as some
+satisfy the identical ancestor point axiom; they are true even if (as some
 authors have claimed) species don't actually exist at all. But we hope the
 following five arguments will at least make it plausible that species really
 might satisfy the axiom.
@@ -272,8 +273,8 @@ it has some amusing implications. For example,
 Plato reports \cite{alcibiades} that Socrates claimed to be a descendant
 of Daedalus (and thus allegedly Zeus) in response to Alcibiades claiming
 to be a descendant of Eurysaces (and thus allegedly Zeus).
-But if the 500 BC \emph{homo sapiens}
-identical ancestor point is at least as recent as Zeus's original human descendants,
+But if all Zeus's minimal-birthdate human descendants predate the
+500 BCE \emph{homo sapiens} identical ancestor point,
 and if anyone in Socrates' time was a descendant of Zeus,
 then \emph{everyone} in Socrates' time was a descendant of Zeus.
 Perhaps Socrates was trying to hint at the idea of the identical ancestor point.
@@ -288,9 +289,9 @@ one or two parents. See also \cite{linder2009common}.
 
 \textit{Second argument.}
 The reader might wonder: couldn't we deliberately arrange a failure of
-the universal descendants axiom? For example, we could launch a colony of
+the identical ancestor point axiom? For example, we could launch a colony of
 humans into space, never again to interact with humans on earth or vice versa.
-This would violate the universal descendants axiom assuming the earthlings
+This would violate the identical ancestor point axiom assuming the earthlings
 and the space colonists remained human for all time. But this example perfectly
 illustrates the \emph{biological} nature of the axiom. For, in this example,
 over millions of years, inevitably the two groups would evolutionarily diverge
@@ -303,7 +304,7 @@ for eternity).
 
 \textit{Third argument.}
 We appeal to Hennig \cite{hennig1999phylogenetic}.
-Assume a species $S$ fails to satisfy the universal descendants axiom.
+Assume a species $S$ fails to satisfy the identical ancestor point axiom.
 This means that there is some
 organism $v$ in $S$ such that, no matter how far into the future we look, there are
 always descendants of $v$ in $S$ and also non-descendants of $v$ in $S$.
@@ -311,6 +312,8 @@ If $S_1$ is the set of descendants of $v$ in $S$ and $S_2$ is the set of
 non-descendants of $v$ in $S$, then $S_1$ and $S_2$ therefore define at least a
 one-way permanent split in $S$, if not a two-way permanent split (it is possible
 for members of $S_2$ to have children in $S_1$, but not vice versa).
+See Figure \ref{splitfigure} for an illustration of what we are calling
+``one-way'' and ``two-way'' permanent splits.
 According to Hennig, permanent splits induce speciation.
 But it is absurd for speciation to occur in $S$, since $S$ itself
 is a species. To be sure, it is a little unclear whether Hennig would include
@@ -320,6 +323,15 @@ all involve two-way splits. The closest we can find is on p.\ 67, where he says:
 that unimpaired reproductive relations are actually possible between all
 individuals with the specified characters.'' It seems this is not the case
 for the $S,S_1,S_2$ above, since no member of $S_1$ can have a child in $S_2$.
+
+\begin{figure}
+    \begin{center}
+        \includegraphics[scale=0.5]{splits.pdf}
+    \end{center}
+    \caption{Different types of permanent splits. Left: A two-way permanent
+    split. Right: A one-way permanent split.}
+    \label{splitfigure}
+\end{figure}
 
 The goatsbeard plant \emph{Tragopogon miscellus},
 a hybrid species of other \emph{Tragopogon} species, may be an example of such a
@@ -403,7 +415,7 @@ gene transfer. And if it is just horizontal gene transfer, we could still
 follow Dress et al, who consider horizontal gene transfer to qualify as
 a parent-child relationship in their version of $G$ \cite{dress2010species}. 
 
-Finally, we emphasize that in the universal descendants axiom, we are
+Finally, we emphasize that in the identical ancestor point axiom, we are
 talking about genealogical ancestorhood, not genetic ancestorhood.
 It is possible for an organism to be an ancestor of almost every member
 of its species and yet be a genetic ancestor of almost no members of its
@@ -464,11 +476,25 @@ would undergo said mutation by random chance.
 
 \begin{definition}
 \label{reflectiondefn}
+    (See Figure \ref{reflectionaxiomfigure})
     A set $S\subseteq G$ of organisms satisfies the \emph{reflection axiom}
     if the following statement is true. For every organism $v\in S$, if
     $v$ has infinitely many descendants, then $v$ has infinitely many
     descendants in $S$.
 \end{definition}
+ 
+\begin{figure}
+    \begin{center}
+        \includegraphics[scale=0.5]{reflection.pdf}
+    \end{center}
+    \caption{The reflection axiom. If an organism $v$ inhabits a species
+    $S$ and $v$ has infinitely many descendants, then $v$ has infinitely
+    many descendants in $S$. We draw the latter as a mirror reflection of the
+    former in order to emphasize the informal relationship between them,
+    but of course the physical layout of vertices and edges is not formally
+    part of a mathematical graph.}
+    \label{reflectionaxiomfigure}
+\end{figure}
 
 The reflection axiom is motivated by reflection properties from mathematical
 logic \cite{carlson2001elementary}. It is
@@ -485,7 +511,7 @@ The question of how to classify organisms into species seems inherently
 subjective. One could contrive edge-cases where the same organism might get
 classified into very different species depending on certain arbitrary
 choices in the definition of species. In this section, we will show that
-if we constrain species to satisfy the universal descendants axiom
+if we constrain species to satisfy the identical ancestor point axiom
 and the convexity axiom, then in a technical
 sense, this subjectivity is reduced.
 
@@ -524,7 +550,7 @@ resulting species-overlap from being too scandalous.
 
 \begin{lemma}
 \label{generatorisequivalenttonotmule}
-    If $S\subseteq G$ satisfies the universal descendants axiom,
+    If $S\subseteq G$ satisfies the identical ancestor point axiom,
     then for every $v\in S$, either $v$ is a generator of $S$,
     or $v$ is a higher-order mule of $S$.
 \end{lemma}
@@ -542,7 +568,7 @@ resulting species-overlap from being too scandalous.
 \begin{theorem}
     (Objective Species Theorem)
     Suppose $S_1,S_2\subseteq G$ are infinite and
-    satisfy the universal descendants axiom
+    satisfy the identical ancestor point axiom
     and the convexity axiom.
     If $\mathrm{gen}(S_1)\cap\mathrm{gen}(S_2)$ is infinite
     then $S_1\sim S_2$.
@@ -580,7 +606,7 @@ resulting species-overlap from being too scandalous.
 
 Thus, in a sense, the arbitrariness of species classification is
 reduced as long as we require
-species satisfy the universal descendants axiom and the convexity axiom.
+species satisfy the identical ancestor point axiom and the convexity axiom.
 If we only care about species up to $\sim$-equivalence classes,
 and if we consider these two axioms
 as reasonable assumptions for species,
@@ -699,8 +725,8 @@ linear order $(X,<)$.
 \begin{definition}
     We introduce the following abbreviations.
     \begin{itemize}
-        \item $\mathrm{UDA}$ is the set of $G$-subsets which
-            satisfy the universal descendants axiom
+        \item $\mathrm{IAP}$ is the set of $G$-subsets which
+            satisfy the identical ancestor point axiom
             (Definition \ref{udadefn}).
         \item $\mathrm{CONV}$ is the set of $G$-subsets which
             satisfy the convexity axiom
@@ -711,10 +737,6 @@ linear order $(X,<)$.
         \item $\mathrm{REF}$ is the set of $G$-subsets which
             satisfy the reflection axiom
             (Definition \ref{reflectiondefn}).
-        \item For each $v\in G$, $v^*$ is the set of $G$-subsets
-            which have $v$ common ancestor $v$ (in other words,
-            the set of $G$-subsets $S$ such that $v\in S$ and $v$ is an ancestor
-            of every element of $S$ besides $v$ itself).
     \end{itemize}
 \end{definition}
 
@@ -729,10 +751,8 @@ linear order $(X,<)$.
         \item
         $\mathrm{REF}$ is upward generic.
         \item
-        $\mathrm{UDA}\cap\mathrm{CONV}\cap\mathrm{CA}\cap\mathrm{REF}$
+        $\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{CA}\cap\mathrm{REF}$
         is upward generic.
-        \item
-        For each $v\in G$, $v^*$ is upward generic.
     \end{enumerate}
 \end{theorem}
 
@@ -779,9 +799,9 @@ linear order $(X,<)$.
     Since $C\supseteq C_\alpha$, we are done.
 
     \item
-    ($\mathrm{UDA}\cap\mathrm{CONV}\cap\mathrm{CA}\cap\mathrm{REF}$)
+    ($\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{CA}\cap\mathrm{REF}$)
     By (1--3), $C\in\mathrm{CONV}\cap\mathrm{CA}\cap\mathrm{REF}$.
-    It remains to show $C\in\mathrm{UDA}$.
+    It remains to show $C\in\mathrm{IAP}$.
     Assume not. Then there is some $v\in C$ such that $C$ contains
     infinitely many descendants of $v$ and infinitely many non-descendants
     of $v$.
@@ -804,7 +824,7 @@ linear order $(X,<)$.
 
     Now let $\alpha\in X$ be such that $v,w_1\in C_\alpha$.
     We claim that $w_n\in C_\alpha$ for all $n$; we will prove this
-    by induction on $n$.
+    by induction on $n$ (see Figure \ref{inductionfigure}).
     The base case is given. Assume $w_n\in C_\alpha$.
     Let $\beta\in X$ be such that $w_{n+1}\in C_\beta$, we may assume
     $\beta\geq\alpha$.
@@ -812,7 +832,7 @@ linear order $(X,<)$.
     the reflection axiom for $C_\alpha$ ensures $w_n$ has infinitely
     many descendants in $C_\alpha$.
     By a similar argument, $w_{n+1}$ has infinitely many descendants in
-    $C_\beta$. By the universal descendants axiom for $C_\beta$,
+    $C_\beta$. By the identical ancestor point axiom for $C_\beta$,
     $w_{n+1}$ can have at most
     finitely many non-descendants in $C_\beta$. Thus,
     since $C_\alpha\subseteq C_\beta$, one of $w_n$'s infinitely many
@@ -826,12 +846,18 @@ linear order $(X,<)$.
     many descendants in $C_\alpha$.
     But $v$ also has infinitely many non-descendants in $C_\alpha$,
     namely $w_1,w_2,\ldots$.
-    This contradicts the universal descendants axiom for $C_\alpha$.
-
-    \item
-    ($v^*$)
-    Straightforward.
+    This contradicts the identical ancestor point axiom for $C_\alpha$.
 \end{proof}
+
+\begin{figure}
+    \begin{center}
+        \includegraphics[scale=0.5]{induction.pdf}
+    \end{center}
+    \caption{Proof of a claim in the proof of the
+    $\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{CA}\cap\mathrm{REF}$
+    part of Theorem \ref{upwardgenericpositiveresultslemma}.}
+    \label{inductionfigure}
+\end{figure}
 
 \begin{theorem}
 \label{downwardgenericityresultslemma}
@@ -842,9 +868,7 @@ linear order $(X,<)$.
         \item
         $\mathrm{CONV}\cap\mathrm{REF}$ is downward generic.
         \item
-        $\mathrm{UDA}$ is downward generic.
-        \item
-        For every $v\in G$, $v^*$ is downward generic.
+        $\mathrm{IAP}$ is downward generic.
     \end{enumerate}
 \end{theorem}
 
@@ -879,8 +903,8 @@ linear order $(X,<)$.
     many descendants in $C$.
 
     \item
-    ($\mathrm{UDA}$)
-    Suppose $C$ fails to satisfy the universal descendants axiom.
+    ($\mathrm{IAP}$)
+    Suppose $C$ fails to satisfy the identical ancestor point axiom.
     Then there is some
     $v\in C$ such that $C$ contains infinitely many descendants of
     $v$ and infinitely many non-descendants of $v$.
@@ -888,10 +912,7 @@ linear order $(X,<)$.
     $v\in C_\alpha$ and
     $C_\alpha$ contains infinitely many descendants of $v$ and
     infinitely many non-descendants of $v$.
-    This violates the universal descendants axiom for $C_\alpha$.
-
-    \item
-    ($v^*$) Straightforward.
+    This violates the identical ancestor point axiom for $C_\alpha$.
 \end{proof}
 
 \subsection{Negative genericity results}
@@ -901,46 +922,50 @@ Theorems \ref{upwardgenericpositiveresultslemma}
 and \ref{downwardgenericityresultslemma} are as strong as possible.
 
 \begin{proposition}
+\label{firstnegativeprop}
     (Compare Theorem \ref{upwardgenericpositiveresultslemma})
     If $X$ is a proper subset of
-    \[\{\mathrm{CONV},\mathrm{CA},\mathrm{REF},\mathrm{UDA}\},\]
-    and $X$ contains $\mathrm{UDA}$, then there is some infinite
+    \[\{\mathrm{CONV},\mathrm{CA},\mathrm{REF},\mathrm{IAP}\},\]
+    and $X$ contains $\mathrm{IAP}$, then there is some infinite
     biosphere $G$ such that $\bigcap X$ is not
     upward generic.
 \end{proposition}
 
 \begin{proof}
     Case 1: $X$ fails to contain $\mathrm{REF}$.
-    Let $G$ consist of two infinite directed paths $v_1,v_2,\ldots$ and
+    Let $G$ consist (see Figure \ref{negativefigure} part a)
+    of two infinite directed paths $v_1,v_2,\ldots$ and
     $w_1,w_2,\ldots$ such that $v_1=w_1$ but such that
     $G\backslash\{v_1\}$ is disconnected.
     For each $\alpha\in\mathbb N$, let
     $S_\alpha=\{v_1,v_2,\ldots\}\cup\{w_1,\ldots,w_\alpha\}$.
     It is easy to show each $S_\alpha\in
-    \mathrm{CONV}\cap\mathrm{CA}\cap\mathrm{UDA}$,
-    but $S=\cup S_\alpha\not\in\mathrm{UDA}$.
+    \mathrm{CONV}\cap\mathrm{CA}\cap\mathrm{IAP}$,
+    but $S=\cup S_\alpha\not\in\mathrm{IAP}$.
 
     Case 2: $X$ fails to contain $\mathrm{CA}$.
-    Let $G$ consist of an infinite directed path $v_1,v_2,\ldots$,
+    Let $G$ consist (see Figure \ref{negativefigure} part b)
+    of an infinite directed path $v_1,v_2,\ldots$,
     along with additional distinct vertices $w_1,w_2,\ldots$
     such that each $w_i$ is parentless and has $v_i$ as lone child.
     For each $\alpha\in \mathbb N$, let
     $S_\alpha=\{v_1,v_2,\ldots\}\cup\{w_1,\ldots,w_\alpha\}$.
     It is easy to show each
-    $S_\alpha\in\mathrm{CONV}\cap\mathrm{REF}\cap\mathrm{UDA}$,
-    but $S=\cup S_\alpha\not\in\mathrm{UDA}$.
+    $S_\alpha\in\mathrm{CONV}\cap\mathrm{REF}\cap\mathrm{IAP}$,
+    but $S=\cup S_\alpha\not\in\mathrm{IAP}$.
 
     Case 3: $X$ fails to contain $\mathrm{CONV}$.
-    Let $G$ consist of two infinite directed paths $v_1,v_2,\ldots$ and
+    Let $G$ consist (see Figure \ref{negativefigure})
+    of two infinite directed paths $v_1,v_2,\ldots$ and
     $w_1,w_2,\ldots$ such that $v_1=w_1$, along with distinct additional
-    vertices $u_1,u_2,\ldots$, such that:
+    vertices $u_2,u_3,\ldots$, such that:
     \begin{itemize}
         \item
         Each $u_i$ has lone parent $w_i$.
         \item
-        Each $u_i$ has lone child $v_i$.
+        Each $u_i$ has lone child $v_{i+1}$.
         \item
-        $G\backslash (\{v_1\}\cup\{u_1,u_2,\ldots\})$ is disconnected.
+        $G\backslash (\{v_1\}\cup\{u_2,u_3,\ldots\})$ is disconnected.
     \end{itemize}
     For each $\alpha\in\mathbb N^+$, let
     \[
@@ -951,18 +976,32 @@ and \ref{downwardgenericityresultslemma} are as strong as possible.
         \{w_1,\ldots,w_\alpha\}.
     \]
     It is easy to show that each
-    $S_\alpha\in\mathrm{CA}\cap\mathrm{REF}\cap\mathrm{UDA}$,
-    but $S=\cup_\alpha S_\alpha\not\in\mathrm{UDA}$.
+    $S_\alpha\in\mathrm{CA}\cap\mathrm{REF}\cap\mathrm{IAP}$,
+    but $S=\cup_\alpha S_\alpha\not\in\mathrm{IAP}$.
 \end{proof}
 
+\begin{figure}
+    \begin{center}
+        \includegraphics[scale=0.5]{negative.pdf}
+    \end{center}
+    \caption{Negative genericity examples. (a) The example in Case 1 of
+    Proposition \ref{firstnegativeprop}. (b) The example in Case 2 of
+    Proposition \ref{firstnegativeprop}. (c) The example in Case 3 of
+    Proposition \ref{firstnegativeprop}. (d) The example in
+    Proposition \ref{secondnegativeprop}.}
+    \label{negativefigure}
+\end{figure}
+
 \begin{proposition}
+\label{secondnegativeprop}
     (Compare Theorem \ref{downwardgenericityresultslemma})
     There exists an infinite biosphere $G$ such that
     $\mathrm{REF}$ is not downward generic.
 \end{proposition}
 
 \begin{proof}
-    Let $G$ consist of an infinite directed path $v_1,v_2,\ldots$.
+    Let $G$ consist (see Figure \ref{negativefigure} part d)
+    of an infinite directed path $v_1,v_2,\ldots$.
     For each $\alpha\in\mathbb N$, let
     $S_\alpha=\{v_1\}\cup\{v_i\,:\,i>\alpha\}$.
     It is easy to see that each $S_\alpha\in\mathrm{REF}$
@@ -974,7 +1013,7 @@ and \ref{downwardgenericityresultslemma} are as strong as possible.
 
 One important desideratum of species is that every organism should belong to
 a species. From Section \ref{objectivespeciessection} we know that if we
-require species to satisfy the universal descendants axiom and the
+require species to satisfy the identical ancestor point axiom and the
 convexity axiom
 then this determines species,
 in the sense that if any two species have infinite overlap
@@ -992,7 +1031,7 @@ every organism inhabits some such species.
     such that:
     \begin{enumerate}
         \item
-        $S$ satisfies the universal descendants axiom.
+        $S$ satisfies the identical ancestor point axiom.
         \item
         $S$ satisfies the convexity axiom.
         \item
@@ -1000,7 +1039,7 @@ every organism inhabits some such species.
         \item
         $S$ satisfies the reflection axiom.
         \item
-        $S$ is maximal: no superset of $S$ satisfies 1--4.
+        $S$ is maximal: no strict superset of $S$ satisfies 1--4.
     \end{enumerate}
 \end{definition}
 
@@ -1009,7 +1048,7 @@ every organism inhabits some such species.
 \end{theorem}
 
 \begin{proof}
-    Let $\mathcal T=\mathrm{UDA}\cap\mathrm{CONV}
+    Let $\mathcal T=\mathrm{IAP}\cap\mathrm{CONV}
         \cap\mathrm{CA}\cap\mathrm{REF}$.
     By Theorem \ref{upwardgenericpositiveresultslemma}, $\mathcal T$
     is upward generic.
@@ -1017,13 +1056,18 @@ every organism inhabits some such species.
     such that $v\in S$,
     then the theorem is immediate by
     Theorem \ref{abstractspeciesexistencetheorem} (part 1).
-    Exhibiting such an $S$ is surprisingly nontrivial.
-
+    Exhibiting such an $S$ is surprisingly nontrivial in general.
     If $v$ has only finitely many descendants,
     then it is easy to show that $\{v\}\in\mathcal T$.
     But assume $v$ has infinitely many descendants.
 
+    Let $v^*$ be the set of those organism-sets $S$ such that
+    $v$ is the common ancestor of $S$ (in other words,
+    $S\in v^*$ if and only if $v\in S$ and for every $w\in S$
+    with $w\not=v$, $w$ is a descendant of $v$).
     Let $\mathcal T_0=\mathrm{CONV}\cap\mathrm{REF}\cap v^*$.
+
+    It is straightforward to show that $v^*$ is downward generic.
     By Theorem \ref{downwardgenericityresultslemma}
     and Lemma \ref{closureunderwedgelemma}, $\mathcal T_0$ is downward
     generic.
@@ -1037,12 +1081,11 @@ every organism inhabits some such species.
     $\mathcal T_0$ contains a minimal element $S$.
     Since $v\in S$ (because $S\in v^*$), to complete the proof of the theorem,
     it will suffice to show $S\in\mathcal T$.
-
     Since $S\in v^*$, clearly $S\in\mathrm{CA}$.
     To show $S\in \mathcal T$, it remains only to show
-    $S\in\mathrm{UDA}$.
+    $S\in\mathrm{IAP}$.
 
-    Assume $S\not\in\mathrm{UDA}$.
+    Assume $S\not\in\mathrm{IAP}$.
 
     Then there is
     some organism $v'\in S$ such that $S$ contains infinitely
@@ -1091,6 +1134,69 @@ every organism inhabits some such species.
     non-descendants of $v'$, together contradict the minimality of $S$. Absurd.
 \end{proof}
 
+\section{Replies to Anticipated Objections}
+
+\subsection{The assumption of infinity is inappropriate}
+
+\subsection{Against IAP: Intuitive arguments}
+
+It seems at least plausible that the reader's great-grandfather's
+descendants might perpetuate indefinitely. But it does not seem plausible
+that the reader's great-grandfather's descendants will eventually include
+all living humans, as there is nothing particularly special about the
+reader's great-grandfather (the reader's great-grandfather is not Genghis
+Khan or some other figure famous for extreme fertility). This seems to
+contradict the IAP property.
+
+The above objection mistakenly assumes there is something
+special about being a person whose descendants eventually include all living
+humans. But the theory makes no predictions about this status
+being special in any way. The reader (or the reader's great-grandfather)
+might have this status, but probably a significant proportion of all their
+contemporaries also have the same status, so it is really nothing special.
+
+A similar objection is that it seems inconceivable that someday all living
+humans will visibly resemble one particular individual alive today
+(for example, the author). But the IAP property is about genealogical
+ancestry, and implies nothing about genetics.
+
+
+\subsection{Against IAP: The growth rate argument}
+
+If we choose a particular parent $x$ in 2024 and look at their offspring alive 2024,
+it is likely that said offspring will represent a very small fraction of
+the total population of their species. And presumably, we should expect that the
+set of descendants of $x$ will grow at the same rate as the population of the
+whole species (for example, if we expect the total population of humans to
+double in a hundred years, we would expect a human $x$'s pool of descendants to
+also double in a hundred years). Since the two quantities grow at equal rates,
+they will continue to be related by the same ratio, and in particular will never
+become equal. This seems to disprove the IAP property.
+
+The above argument assumes populations continue growing forever without
+any bound. In reality, it is much more likely that the species total population
+will approach some maximum capacity which can be supported by the environment.
+The objection then breaks down. But to give the objection the benefit of the doubt,
+suppose the total species population does continue growing forever without bound.
+If we assume a lower limit on the spatial volume of individual organisms and
+that two organisms cannot overlap in space, then eventually this species would
+fill up so much space that it would be difficult for members on opposite sides
+of the species' physical boundary to sexually reproduce with each other.
+At extreme sizes, this sexual isolation would become perfect if we assume
+individuals are constrained by the speed of light or other physical limits.
+And thus such polar opposite individuals would diverge into distinct species.
+
+\subsection{Against IAP: The ring species argument}
+
+
+
+
+\subsection{The finite species problem}
+
+\subsection{Computational difficulty}
+
+
+
 \section{Summary and Conclusion}
 \label{summarysection}
 
@@ -1099,11 +1205,11 @@ using nothing besides the parent-child relationship graph and birthdates.
 This seems to be
 subjective, depending on many arbitrary choices, but in
 Section \ref{objectivespeciessection} we show that if we require that species
-satisfy the universal descendants axiom and the convexity axiom,
+satisfy the identical ancestor point axiom and the convexity axiom,
 then, modulo a natural equivalence relation, this
 subjectivity is reduced.
 
-The universal descendants axiom, discussed in
+The identical ancestor point axiom, discussed in
 Section \ref{speciesaxiomssection},
 is the property that no member of the species can
 both be ancestor to infinitely many members of that species and also
