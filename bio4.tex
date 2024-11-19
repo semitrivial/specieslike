@@ -120,6 +120,8 @@ The layout of the paper is as follows.
     descendant, convexity, common ancestor, and reflection properties.
     We show that every organism inhabits some atomic species.
     \item
+    In Section \ref{objectionssectn} we address some anticipated objections.
+    \item
     In Section \ref{summarysection} we summarize and make concluding remarks.
 \end{itemize}
 
@@ -177,19 +179,20 @@ $S$ a \emph{subset} of $G$) if $S$ is a subset of the set of vertices of $G$.
     a birthdate function $t$
     assigning a birthdate $t(v)\in \mathbb R$ to every vertex $v$ of $G$,
     such that:
-    \begin{itemize}
+    \begin{enumerate}
         \item Whenever $v$ is a parent of $w$, then $t(v)<t(w)$.
         \item For every $r\in\mathbb R$, at most finitely many $v\in G$
             have $t(v)<r$.
         \item Every vertex has at most finitely many children.
         \item $G$ is infinite.
-    \end{itemize}
+    \end{enumerate}
 \end{definition}
 
-We will frequently make use of the following lemma, or of reasoning similar
-to the proof thereof.
+We will not directly use the following lemma, but we will frequently use
+reasoning similar to its proof.
 
 \begin{lemma}
+\label{koniglemma}
     (K\"onig's Lemma)
     If $G$ is an infinite biosphere and $v\in G$ has infinitely many descendants,
     then there is an infinite directed path in $G$ starting at $v$.
@@ -275,8 +278,8 @@ of Daedalus (and thus allegedly Zeus) in response to Alcibiades claiming
 to be a descendant of Eurysaces (and thus allegedly Zeus).
 But if all Zeus's minimal-birthdate human descendants predate the
 500 BCE \emph{homo sapiens} identical ancestor point,
-and if anyone in Socrates' time was a descendant of Zeus,
-then \emph{everyone} in Socrates' time was a descendant of Zeus.
+and if at least one human in Socrates' time was a descendant of Zeus,
+then \emph{every} human in Socrates' time was a descendant of Zeus.
 Perhaps Socrates was trying to hint at the idea of the identical ancestor point.
 That would certainly be more in character for a philosopher known for his
 humility, not known for bragging about his pedigree.
@@ -385,9 +388,9 @@ $2^m$ is astronomically larger than the size of the
 whole generation $n$. Now, if a dartboard has $X$ regions, and we throw
 $Y$ darts at it where $Y$ is astronomically larger than $X$, we should expect
 every single region to get hit, except possibly some regions which are
-unhittable. The regions of the dartboard are metaphors for the members of
-generation $n$, the dart-throws are metaphors for the $2^m$ paths,
-and unhittable regions are metaphors for members of generation $n$ who have
+unhittable. The regions of the dartboard are a metaphor for the members of
+generation $n$, the dart-throws are a metaphor for the $2^m$ paths,
+and unhittable regions are a metaphor for members of generation $n$ who have
 no living descendants in generation $n+m$. So either $v$ is unhittable,
 in which case it has no descendants by generation $n+m$, or else $v$ is hittable,
 in which case one of the $2^m$ paths hits it, so $w$ is $v$'s descendant. By
@@ -412,8 +415,9 @@ One of those, \emph{Adineta vaga}, might not be asexual after all,
 according to a recent paper \cite{vakhrusheva2020genomic}, although the
 data is still insufficient to distinguish between meiosis and horizontal
 gene transfer. And if it is just horizontal gene transfer, we could still
-follow Dress et al, who consider horizontal gene transfer to qualify as
-a parent-child relationship in their version of $G$ \cite{dress2010species}. 
+follow Dress et al \cite{dress2010species}, who consider
+horizontal gene transfer to qualify as
+a parent-child relationship in their version of $G$. 
 
 Finally, we emphasize that in the identical ancestor point axiom, we are
 talking about genealogical ancestorhood, not genetic ancestorhood.
@@ -466,11 +470,11 @@ fruit of the naive versions.
     if $w\not=v$ then $v$ is an ancestor of $w$.
 \end{definition}
 
-The common ancestor axiom is biologically plausible on the basis that mutations
-are infrequent. If a random mutation makes an organism more viable, it is
-plausible that said organism will reproduce in order to saturate its environment
-long before a second organism
-would undergo said mutation by random chance.
+The common ancestor axiom is certainly biologically plausible;
+in fact, many authors simply take it as a given. We will say no more
+to justify it here. We leave it as an exercise to
+prove that if a set satisfies the common ancestor axiom, then its
+common ancestor is unique (Hint: use Definition \ref{infinitebiospheredefn} part 1).
 
 \subsection{The reflection axiom}
 
@@ -713,6 +717,8 @@ linear order $(X,<)$.
         If $T$ is downward generic
         then $T$ contains a minimal element
         (a $G$-subset which is not a proper superset of any member of $T$).
+        Furthermore, for any $S\in T$, such a minimal element can be
+        found which is a subset of $S$.
     \end{enumerate}
 \end{theorem}
 
@@ -723,7 +729,7 @@ linear order $(X,<)$.
 \subsection{Positive genericity results}
 
 \begin{definition}
-    We introduce the following abbreviations.
+    We assign names to the following sets of $G$-subsets.
     \begin{itemize}
         \item $\mathrm{IAP}$ is the set of $G$-subsets which
             satisfy the identical ancestor point axiom
@@ -809,7 +815,8 @@ linear order $(X,<)$.
 
     Claim: There is an infinite path $Q=w_1,w_2,\ldots$ in $C$ of
     non-descendants of $v$ starting at $w_1$. The proof is like that
-    of K\"onig's lemma. Since $w_1$ has only finitely many children
+    of K\"onig's lemma (Lemma \ref{koniglemma}).
+    Since $w_1$ has only finitely many children
     (Definition \ref{infinitebiospheredefn}) and $w_1$ has infinitely
     many descendants in $C$ which are non-descendants of $v$, some child
     $w_2$ of $w_1$ must have infinitely many descendants in $C$ which
@@ -955,7 +962,7 @@ and \ref{downwardgenericityresultslemma} are as strong as possible.
     but $S=\cup S_\alpha\not\in\mathrm{IAP}$.
 
     Case 3: $X$ fails to contain $\mathrm{CONV}$.
-    Let $G$ consist (see Figure \ref{negativefigure})
+    Let $G$ consist (see Figure \ref{negativefigure} part c)
     of two infinite directed paths $v_1,v_2,\ldots$ and
     $w_1,w_2,\ldots$ such that $v_1=w_1$, along with distinct additional
     vertices $u_2,u_3,\ldots$, such that:
@@ -1020,7 +1027,7 @@ in the sense that if any two species have infinite overlap
 of members that are not higher-order mules, then those two species
 are the same modulo $\sim$.
 It remains to choose particular $\sim$-equivalence classes, and we
-will do by choosing them as large as possible, but in order to prove such
+will do so by choosing them as large as possible, but in order to prove such
 maximal equivalence classes exist, we need to further require
 the common ancestor axiom and the reflection axiom.
 We will show that the species thus obtained satisfy the desideratum that
@@ -1061,7 +1068,7 @@ every organism inhabits some such species.
     then it is easy to show that $\{v\}\in\mathcal T$.
     But assume $v$ has infinitely many descendants.
 
-    Let $v^*$ be the set of those organism-sets $S$ such that
+    Let $v^*$ be the set of those $G$-subsets $S$ such that
     $v$ is the common ancestor of $S$ (in other words,
     $S\in v^*$ if and only if $v\in S$ and for every $w\in S$
     with $w\not=v$, $w$ is a descendant of $v$).
@@ -1131,10 +1138,11 @@ every organism inhabits some such species.
     the convexity axiom for $S$.
 
     Claims 3--5, and the fact that $S$ contains infinitely many
-    non-descendants of $v'$, together contradict the minimality of $S$. Absurd.
+    descendants of $v'$, together contradict the minimality of $S$. Absurd.
 \end{proof}
 
 \section{Replies to Anticipated Objections}
+\label{objectionssectn}
 
 \subsection{The assumption of infinity is inappropriate}
 
