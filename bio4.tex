@@ -1,10 +1,20 @@
-\documentclass{article}
-\usepackage{amssymb}
-\usepackage{amsthm}
-\usepackage{amsmath}
+\documentclass[referee]{sn-jnl}
+\usepackage{amssymb,amsthm,amsmath,amsfonts}
 \usepackage{cite}
 \usepackage{mathrsfs}
 \usepackage{graphicx}
+\usepackage{multirow}%
+\usepackage[title]{appendix}%
+\usepackage{xcolor}%
+\usepackage{textcomp}%
+\usepackage{manyfoot}%
+\usepackage{booktabs}%
+\usepackage{algorithm}%
+\usepackage{algorithmicx}%
+\usepackage{algpseudocode}%
+\usepackage{listings}%
+\usepackage{natbib}
+
 \theoremstyle{definition}
 \newtheorem{theorem}{Theorem}
 \newtheorem{lemma}[theorem]{Lemma}
@@ -18,39 +28,39 @@
 
 \begin{document}
 
-\title{Atomic Species: A species notion based on identical ancestor points}
+\title[Atomic Species]{Atomic Species: A species notion based on identical ancestor points}
 
-\author{Samuel Alexander\thanks{The U.S.\ Securities and Exchange Commission.
+\author{Samuel Alexander\thanks{U.S.\ Securities and Exchange Commission.
 samuelallenalexander@gmail.com. ORCID: 0000-0002-7930-110X}}
 
 \maketitle
 
 \begin{abstract}
-    We introduce several axioms which may or may not hold for any given
+    WWe introduce several axioms which may or may not hold for any given
     subgraph of the directed graph of all organisms (past, present and
     future) where edges represent biological parenthood, with the simplifying
-    background assumption that life continues forever. We argue that
+    background assumption that life does not go extinct. We argue
     these axioms are plausible for species: if one were to define species
-    based purely on phylogenetic relationships with no regard for
-    morphology, it might be reasonble to define them in such a way as to
+    based purely on phylogenetic relationships, it would be reasonble to
+    define them in such a way as to
     satisfy these axioms. The main axiom we introduce, which we call the
-    identical ancestor point axiom, is a generalization of the identical
-    ancestor point of Chang (1999). This axiom states that for any organism
+    identical ancestor point axiom, states that for any organism
     in any species, either the species contains at most finitely many
     descendants of that organism, or else the species contains at most
     finitely many non-descendants of that organism. We show that this
-    (together with another less controversial axiom) reduces the subjectiveness
+    (together with another less controversial axiom) reduces the subjectivity
     of species, in a technical sense. We define atomic species as maximal
     subgraphs subject to the identical ancestor point axiom and three other
     less controversal axioms. We prove that every organism inhabits some
-    atomic species (this claim is mathematically nontrivial).
+    atomic species (this is mathematically nontrivial).
 \end{abstract}
+
 
 \section{Introduction}
 
 Studying a two-parent analog of the Wright-Fisher population model
 with constant population size $n\gg 1$,
-Chang observed \cite{chang1999recent} that with high probability,
+Chang observed \citep{chang1999recent} that with high probability,
 everyone alive at least $1.77\log_2(n)$ generations ago was either a
 common ancestor of all present-day individuals or a common non-ancestor of
 all present-day individuals. More realistic simulations confirmed that
@@ -65,12 +75,12 @@ and \cite{changreply}, that this identical ancestor point could
 help us better understand species trees ``with a reality that is not tied to
 or derived from gene trees'' but purely from genealogy.
 From the idea of identical ancestor points, we derive a certain
-axiom (which we call the \emph{identical ancestor point axiom} or \emph{IAP axiom})
+axiom (which we call the \emph{identical ancestor point axiom})
 that can be imposed upon
 sets of organisms: some organism-sets satisfy the axiom
 and some do not. We argue that species should be defined so as to satisfy it.
 
-We show that the IAP axiom plus a certain weak
+We show that the identical ancestor point axiom plus a certain weak
 convexity axiom already uniquely determine species up to a certain
 equivalence relation. And if a certain two other reasonable axioms are
 imposed on species,
@@ -154,8 +164,9 @@ The layout of the paper is as follows.
     subject to species axioms.
     \item
     In Section \ref{inclusivespeciessectn} we introduce what we call
-    atomic species. These are maximal organism-sets satisfying the universal
-    descendant, convexity, common ancestor, and reflection properties.
+    atomic species. These are maximal organism-sets satisfying the identical
+    ancestor point axiom,
+    convexity axiom, common ancestor axiom, and reflection axiom.
     We show that every organism inhabits some atomic species.
     \item
     In Section \ref{objectionssectn} we address some anticipated objections.
@@ -549,8 +560,8 @@ The reflection axiom is motivated by reflection properties from mathematical
 logic \cite{carlson2001elementary}. It is
 biologically plausible as a species axiom because if an organism
 has many descendants in species $A$ and few (or no) descendants in species
-$B$, then $A$ would seem like a better choice for that organism itself, rather
-than $B$.
+$B$, then $A$ would seem like a better choice for classifying
+that organism itself, rather than $B$.
 
 
 \section{Objective Species}
@@ -1241,8 +1252,8 @@ kings and slaves, Greeks and foreigners, by the thousand.''
 
 A similar objection is that it seems inconceivable that someday all living
 humans will visibly resemble one particular individual alive today
-(for example, the author). But the IAP property is about genealogical
-ancestry, and implies nothing about genetics.
+(for example, the author). But the identical ancestor point axiom
+is about genealogical ancestry, and implies nothing about genetics.
 
 
 \subsection{Against IAP: The growth rate argument}
@@ -1321,16 +1332,16 @@ since it is common knowledge that a passenger pigeon species exists
 This objection does indeed prove that atomic species do not perfectly
 capture the everyday intuitive notion of species. But neither does any
 other formal species notion. Furthermore, this particular objection
-exposes a vagueness problem inherent in species. Imagine an alternate timeline
+exposes a vagueness problem inherent in species. Imagine an alternate universe
 where passenger pigeons
-went extinct 1 second earlier. Clearly, passenger pigeon species would
+went extinct 1 second earlier. Clearly, the passenger pigeon species would
 still exist. What about if they went extinct 2 seconds earlier?
 Clearly, the
 species would still exist. The same goes for 3 seconds. But we cannot continue
 this process indefinitely. For some number $n$, if passenger pigeons went extinct
 $n$ seconds earlier, then there would only ever have been one passenger pigeon,
 in which case the species
-presumably would not exist, if childless mutants do not cause speciation.
+presumably would not exist, if childless mutants do not induce speciation.
 
 Atomic species are a species notion based solely on the graph theoretical
 structure of $G$. Without resorting to arbitrary cutoff points, and without
