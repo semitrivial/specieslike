@@ -6,6 +6,13 @@ Re: Relationship to previous work of the author:
     attached to this sentence, with the definition of infinitary species. Much
     more could be said, but I wanted to avoid distracting the reader too much.
 
+Re: Why IAP?
+
+    I have inserted a paragraph before the definition of the identical ancestor
+    point axiom, pointing out that the axiom can be considered to be a strong
+    formalization of Hennig's "no permanent splits" criterion, exactly as you
+    suggested.
+
 Other changes:
 
     Fixed a mis-spelling in the abstract.
