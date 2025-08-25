@@ -6,3 +6,7 @@ Re: Relationship to previous work of the author:
     attached to this sentence, with the definition of infinitary species. Much
     more could be said, but I wanted to avoid distracting the reader too much.
 
+Other changes:
+
+    Fixed a mis-spelling in the abstract.
+
