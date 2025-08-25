@@ -1,0 +1,8 @@
+Re: Relationship to previous work of the author:
+
+    Thank you. I have added a sentence at the end of Section 6, after the proof
+    that every organisms inhabits an atomic species, mentioning that said theorem
+    represents a major improvement over the previous attempt; and a footnote is
+    attached to this sentence, with the definition of infinitary species. Much
+    more could be said, but I wanted to avoid distracting the reader too much.
+
