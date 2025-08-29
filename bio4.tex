@@ -537,9 +537,10 @@ fruit of the naive versions.
 
 The common ancestor axiom is certainly biologically plausible;
 in fact, many authors simply take it as a given. We will say no more
-to justify it here. We leave it as an exercise to
-prove that if a set satisfies the common ancestor axiom, then its
-common ancestor is unique (Hint: use Definition \ref{infinitebiospheredefn} part 1).
+to justify it here.
+\red{It follows from Definition \ref{infinitebiospheredefn} (part 1) that
+if a set satisfies the common ancestor axiom, then its common ancestor
+is unique.}
 
 \subsection{The reflection axiom}
 
@@ -1213,6 +1214,35 @@ over our earlier attempt, in \cite{alexander2013infinite}, to apply infinitary c
 a set of organisms which is (i) infinite, (ii) ancestrally closed (i.e., it contains
 every ancestor of every member of itself), and (iii) minimal with respect to
 (i) and (ii).}}.}
+
+\begin{example}
+    \red{Here are a few examples of atomic species.}
+    \begin{enumerate}
+        \item
+        \red{(The purely asexual case) If $G$ is a forest, in other words, if
+        no organism has $>1$ parents, it can be shown the atomic species are
+        exactly the maximal directed paths in $G$.}
+        \item
+        \red{(No splits) Suppose (see Figure ...) that $G$ is partitioned
+        into sets $G_1,G_2,\ldots$ (thought of as \emph{generations}),
+        each $G_i$ consisting of organisms $v_{i,1},\ldots,v_{i,k}$ (where
+        $k$ is fixed), with an edge directed from $v_{i,p}$ to $v_{j,q}$ iff
+        $j=i+1$ and $|p-q|=1$. Then $G$ contains exactly $k$ atomic species,
+        each consisting of $v_{1,\ell}$ and all descendants of $v_{1,\ell}$
+        (for $\ell\in\{1,\ldots,k\}$). These $k$ atomic species are all
+        mutually equivalent modulo the equivalence relation $\sim$ of
+        Section \ref{objectivespeciessection}.}
+        \item
+        \red{(A more interesting example)
+        Figure ... shows an infinite biosphere $G$ with both one- and two-way
+        permanent splits, and corresponding atomic species. Note that one-way
+        permanent splits induce atomic species with common ancestors contemporary
+        with said split, whereas two-way permanent splits induce atomic species
+        with common ancestors contemporary with the previous one-way permanent
+        split (or parentless common ancestors if there is no previous one-way
+        permanent split).}
+    \end{enumerate}
+\end{example}
 
 \section{Replies to Anticipated Objections}
 \label{objectionssectn}

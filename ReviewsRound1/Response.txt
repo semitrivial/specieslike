@@ -1,6 +1,6 @@
 Re: Relationship to previous work of the author:
 
-    Thank you. I have added a sentence at the end of Section 6, after the proof
+    Thank you. I have added a sentence in Section 6, after the proof
     that every organisms inhabits an atomic species, mentioning that said theorem
     represents a major improvement over the previous attempt; and a footnote is
     attached to this sentence, with the definition of infinitary species. Much
@@ -12,6 +12,22 @@ Re: Why IAP?
     point axiom, pointing out that the axiom can be considered to be a strong
     formalization of Hennig's "no permanent splits" criterion, exactly as you
     suggested.
+
+Re: Examples and "exercises":
+
+    Re: "it would be helpful for the paper to include such examples":
+
+    Thanks for the suggestion. I've added some examples
+    at the end of Section 6. I think your examples would be ideal if I were
+    limited to not include figures, but since I'm not so limited, I opted to
+    prefer a figure, which I think has a better return on investment for the
+    reader since it removes the need to spell out the formal definitions in
+    plain English.
+
+    Re: Not calling the uniqueness of common ancestors an exercise because it's
+    too easy:
+
+    Good point. I've modified the text as suggested.
 
 Other changes:
 
