@@ -29,6 +29,15 @@ Re: Examples and "exercises":
 
     Good point. I've modified the text as suggested.
 
+Re: Uncountably many atomic species?
+
+    I've added a note after the above-mentioned examples that one of the examples
+    shows that, depending on the infinite biosphere G, the number of atomic
+    species (or ~-equivalence classes thereof) can be any positive integer,
+    or can be countably or uncountably infinite.
+
+
+
 Other changes:
 
     Fixed a mis-spelling in the abstract.
