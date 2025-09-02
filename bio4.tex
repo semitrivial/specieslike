@@ -630,6 +630,7 @@ resulting species-overlap from being too scandalous.
 \end{proof}
 
 \begin{definition}
+\label{simequivalencerelndefn}
     Suppose $S_1,S_2\subseteq G$ are infinite.
     We say $S_1\sim S_2$ if the symmetric difference
     $\mathrm{gen}(S_1)\triangle \mathrm{gen}(S_2)$ is finite.
@@ -1224,7 +1225,8 @@ every ancestor of every member of itself), and (iii) minimal with respect to
         no organism has $>1$ parents, it can be shown the atomic species are
         exactly the maximal directed paths in $G$.}
         \item
-        \red{(No splits) Suppose (see Figure ...) that $G$ is partitioned
+        \red{(No splits) Suppose (see Figure \ref{example1figure})
+        that $G$ is partitioned
         into sets $G_1,G_2,\ldots$ (thought of as \emph{generations}),
         each $G_i$ consisting of organisms $v_{i,1},\ldots,v_{i,k}$ (where
         $k$ is fixed), with an edge directed from $v_{i,p}$ to $v_{j,q}$ iff
@@ -1244,6 +1246,16 @@ every ancestor of every member of itself), and (iii) minimal with respect to
         permanent split).}
     \end{enumerate}
 \end{example}
+
+\begin{figure}
+    \begin{center}
+        \includegraphics[scale=0.5]{example1.pdf}
+    \end{center}
+    \caption{Three atomic species, all equivalent (in the sense of
+    Definition \ref{simequivalencerelndefn}), in the simple infinite biosphere of
+    Example \ref{atomicspeciesexample} part 2 with $k=3$.}
+    \label{example1figure}
+\end{figure}
 
 \red{Note that by Example \ref{atomicspeciesexample} part 1, it follows that
 the set of atomic species in $G$ (and the set of $\sim$-equivalence classes)
