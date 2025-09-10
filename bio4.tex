@@ -1222,8 +1222,16 @@ every ancestor of every member of itself), and (iii) minimal with respect to
     \begin{enumerate}
         \item
         \red{(The purely asexual case) If $G$ is a forest, in other words, if
-        no organism has $>1$ parents, it can be shown the atomic species are
-        exactly the maximal directed paths in $G$.}
+        no organism has $>1$ parents, it can be shown that the atomic species
+        of $G$ are as follows. For every maximal directed path $P$ in $G$
+        (that is, a directed path whose first vertex has no parents, and which
+        either has no final vertex or, if it does have a final vertex, then its
+        final vertex has no children), let $S(P)$ consist of $P$ along with
+        every vertex $v$ such that there is a directed path $v_0,\ldots,v_n$
+        such that $v_0\in P$, $v_n=v$, and such that each $v_i$ has only
+        finitely many descendants. The atomic species of $G$ are precisely
+        these sets $S(P)$ (and if $P\not=Q$ are distinct maximal directed
+        paths, both infinite, then $S(P)\not=S(Q)$).
         \item
         \red{(No splits) Suppose (see Figure \ref{example1figure})
         that $G$ is partitioned
