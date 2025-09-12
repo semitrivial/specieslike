@@ -25,6 +25,7 @@
 \newtheorem{corollary}[theorem]{Corollary}
 \newtheorem{definition}{Definition}
 \def\path{\mathrm{path}}
+\newcommand{\red}[1]{\textcolor{red}{#1}}
 
 \begin{document}
 
@@ -1255,13 +1256,11 @@ every ancestor of every member of itself), and (iii) minimal with respect to
         from the opposite branch, which would violate the identical ancestor
         point axiom.}
         \red{(A more interesting example)
-        Figure ... shows an infinite biosphere $G$ with both one- and two-way
-        permanent splits, and corresponding atomic species. Note that one-way
-        permanent splits induce atomic species with common ancestors contemporary
-        with said split, whereas two-way permanent splits induce atomic species
-        with common ancestors contemporary with the previous one-way permanent
-        split (or parentless common ancestors if there is no previous one-way
-        permanent split).}
+        Figure \ref{example4figure} shows an infinite biosphere $G$ with
+        both one- and two-way
+        permanent splits---including splits nested inside the
+        branches of other splits---and
+        corresponding atomic species.}
     \end{enumerate}
 \end{example}
 
@@ -1284,6 +1283,15 @@ every ancestor of every member of itself), and (iii) minimal with respect to
     Right: an infinite biosphere consisting of a single one-way permanent
     split, and the corresponding atomic species.}
     \label{example2figure}
+\end{figure}
+
+\begin{figure}
+    \begin{center}
+        \includegraphics[scale=0.5]{example4.pdf}
+    \end{center}
+    \caption{An infinite biosphere with various permanent splits
+    (both one- and two-way), some of which are nested within others.}
+    \label{example4figure}
 \end{figure}
 
 \red{It can be shown that
