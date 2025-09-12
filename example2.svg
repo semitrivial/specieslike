@@ -25,11 +25,11 @@
      inkscape:document-units="mm"
      showgrid="false"
      inkscape:zoom="0.84096521"
-     inkscape:cx="145.66596"
+     inkscape:cx="149.23328"
      inkscape:cy="343.65274"
-     inkscape:window-width="1440"
+     inkscape:window-width="1256"
      inkscape:window-height="790"
-     inkscape:window-x="0"
+     inkscape:window-x="184"
      inkscape:window-y="25"
      inkscape:window-maximized="0"
      inkscape:current-layer="layer1" />
@@ -3037,5 +3037,53 @@
        d="m 137.80296,265.85275 c 0.52074,-125.1205 22.23948,-147.94439 24.85492,0.62923"
        id="path25548"
        sodipodi:nodetypes="cc" />
+    <text
+       xml:space="preserve"
+       style="font-size:9.87778px;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.264999"
+       x="255.78369"
+       y="-35.775433"
+       id="text45958-7-7"
+       transform="rotate(90)"><tspan
+         sodipodi:role="line"
+         id="tspan45956-7-2"
+         style="font-size:9.87778px;fill:#000000;fill-opacity:1;stroke-width:0.265"
+         x="255.78369"
+         y="-35.775433">...</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:9.87778px;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.264999"
+       x="256.09833"
+       y="-73.529671"
+       id="text45958-7-7-7"
+       transform="rotate(90)"><tspan
+         sodipodi:role="line"
+         id="tspan45956-7-2-4"
+         style="font-size:9.87778px;fill:#000000;fill-opacity:1;stroke-width:0.265"
+         x="256.09833"
+         y="-73.529671">...</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:9.87778px;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.264999"
+       x="255.78368"
+       y="-111.91315"
+       id="text45958-7-7-3"
+       transform="rotate(90)"><tspan
+         sodipodi:role="line"
+         id="tspan45956-7-2-48"
+         style="font-size:9.87778px;fill:#000000;fill-opacity:1;stroke-width:0.265"
+         x="255.78368"
+         y="-111.91315">...</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:9.87778px;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.264999"
+       x="256.09833"
+       y="-149.98199"
+       id="text45958-7-7-1"
+       transform="rotate(90)"><tspan
+         sodipodi:role="line"
+         id="tspan45956-7-2-2"
+         style="font-size:9.87778px;fill:#000000;fill-opacity:1;stroke-width:0.265"
+         x="256.09833"
+         y="-149.98199">...</tspan></text>
   </g>
 </svg>
