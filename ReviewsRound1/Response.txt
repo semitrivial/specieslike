@@ -36,6 +36,16 @@ Re: Uncountably many atomic species?
     species (or ~-equivalence classes thereof) can be any positive integer,
     or can be countably or uncountably infinite.
 
+Re: Demoting the common ancestor axiom to "convention":
+
+    Upon further thought (and another look at the literature), I've come to
+    agree with you completely. I have removed the previous language where I
+    had stated that many authors take this axiom for granted. I have replaced
+    it with language explaining that the axiom is more of a convention than
+    a fundamental property of species. I even borrowed your beautiful example
+    of declaring some day to be the first day of Summer. I also added similar
+    language for the reflection axiom, since that, too, is more of a convention
+    than a fundamental property of species.
 
 
 Other changes:
