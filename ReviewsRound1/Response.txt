@@ -47,6 +47,11 @@ Re: Demoting the common ancestor axiom to "convention":
     language for the reflection axiom, since that, too, is more of a convention
     than a fundamental property of species.
 
+    In the same subsection, I also added a new paragraph mentioning the
+    special care which the common ancestor axiom requires to be taken in
+    situations (like Tragoponon miscellus) where hybrid species produce
+    new members of a child species that already has living members in it.
+
 
 Other changes:
 
