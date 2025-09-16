@@ -17,7 +17,7 @@ Re: Examples and "exercises":
 
     Re: "it would be helpful for the paper to include such examples":
 
-    Thanks for the suggestion. I've added some examples
+    Thanks for the suggestion. I've added some examples (Example 11)
     at the end of Section 6. I think your examples would be ideal if I were
     limited to not include figures, but since I'm not so limited, I opted to
     prefer some figures, which I think has a better return on investment for
@@ -51,6 +51,17 @@ Re: Demoting the common ancestor axiom to "convention":
     special care which the common ancestor axiom requires to be taken in
     situations (like Tragoponon miscellus) where hybrid species produce
     new members of a child species that already has living members in it.
+
+Re: one could ask whether maximal sets satisfying only the other three
+ axioms would necessarily exist for every organism, and providing a
+ proof or a counterexample would be insightful:
+
+    I have added examples (Example 12) at the end of Section 6, showing that
+    Theorem 10 fails if any of CONV, CA, or REF is dropped. I point out in
+    the preamble before Example 12 that Theorem 10 would be trivially true
+    but useless if IAP were dropped (then G itself would be a trivial atomic
+    species).
+
 
 
 Other changes:
