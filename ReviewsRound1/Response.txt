@@ -59,8 +59,8 @@ Re: one could ask whether maximal sets satisfying only the other three
     I have added examples (Example 12) at the end of Section 6, showing that
     Theorem 10 fails if any of CONV, CA, or REF is dropped. I point out in
     the preamble before Example 12 that Theorem 10 would be trivially true
-    but useless if IAP were dropped (then G itself would be a trivial atomic
-    species).
+    but useless if IAP were dropped (then atomic species would be exactly
+    the clades of parentless organisms).
 
 
 
