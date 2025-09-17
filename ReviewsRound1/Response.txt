@@ -62,7 +62,13 @@ Re: one could ask whether maximal sets satisfying only the other three
     but useless if IAP were dropped (then atomic species would be exactly
     the clades of parentless organisms).
 
+Re: This ("a finite set of organisms is an atomic species if and only if it
+ is a connected component of G") did not seem right to me:
 
+    Thanks for catching that, you're right, that was a dumb mistake on my
+    part. I modified that subsection and weakened the claim to:
+    "It can be shown that if an atomic species is finite, then
+    it is contained in a finite connected component of G".
 
 Other changes:
 
