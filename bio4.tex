@@ -617,44 +617,21 @@ if we constrain species to satisfy the identical ancestor point axiom
 and the convexity axiom, then in a technical
 sense, this subjectivity is reduced.
 
-% If we consider mules to be simultaneously horses and donkeys, then the
-% horse species and the donkey species, despite being distinct, nevertheless
-% overlap. This is less scandalous than it initially sounds,
-% because mules are sterile. The overlap between horse species and donkey
-% species only contains sterile members.
-
-% We could also imagine higher-order
-% mules. For example, a 2nd-order mule would be a hybrid which
-% can only produce sterile offspring.
-% Certain strains of rice are known to have this property
-% \cite{reece2014campbell}.
-% Likewise, a 3rd-order mule would be a hybrid which can only
-% produce 2nd-order mule offspring. A 2nd-order mule is not directly sterile,
-% but because it can only produce sterile offspring, it is sterile in an
-% indirect sense. Likewise, a 3rd-order mule, only being able to produce
-% offspring that are sterile in said indirect sense, is sterile in an even
-% more indirect sense. Even if mules of all finite orders existed,
-% their indirect sterility would still prevent the
-% resulting species-overlap from being too scandalous.
-
 \begin{definition}
     Suppose $S\subseteq G$, $v\in S$.
-    \begin{itemize}
-        \item
-        $v$ is a \emph{higher-order mule} of $S$ if $S$ contains at most
-        finitely many descendants of $v$.
-        \item
-        $v$ is a \emph{generator} of $S$ if $S$ contains at most
-        finitely many non-descendants of $v$.
-    \end{itemize}
+    \red{An organism $v\in S$ is a \emph{generator} of $S$ if $S$
+    contains at most finitely many non-descendants of $v$.}
     We will write $\mathrm{gen}(S)$ for the set of generators of $S$.
 \end{definition}
 
 \begin{lemma}
 \label{generatorisequivalenttonotmule}
     If $S\subseteq G$ satisfies the identical ancestor point axiom,
-    then for every $v\in S$, either $v$ is a generator of $S$,
-    or $v$ is a higher-order mule of $S$.
+    then for every $v\in S$,
+    \red{if $v$ has infinitely many descendants in $S$,
+    then $v$ is a generator of $S$.}
+    % either $v$ is a generator of $S$,
+    % or $v$ is a higher-order mule of $S$.
 \end{lemma}
 
 \begin{proof}
@@ -669,6 +646,7 @@ sense, this subjectivity is reduced.
 \end{definition}
 
 \begin{theorem}
+\label{objspeciesthm}
     (Objective Species Theorem)
     Suppose $S_1,S_2\subseteq G$ are infinite and
     satisfy the identical ancestor point axiom
@@ -700,7 +678,7 @@ sense, this subjectivity is reduced.
     is an ancestor of infinitely many members of
     $\mathrm{gen}(S_1)\cap\mathrm{gen}(S_2)$,
     all of whom are members of $S_2$.
-    Thus $v_i$ is not a higher-order mule of $S_2$.
+    % Thus $v_i$ is not a higher-order mule of $S_2$.
     By Lemma \ref{generatorisequivalenttonotmule},
     $v_i\in \mathrm{gen}(S_2)$.
     Absurd: $v_1,v_2,\ldots$ are the members of
@@ -714,8 +692,24 @@ If we only care about species up to $\sim$-equivalence classes,
 and if we consider these two axioms
 as reasonable assumptions for species,
 then no two distinct species (modulo $\sim$)
-can have significant overlap, except possibly (as in the case of
-horses and donkeys) for (possibly higher-order) mules.
+can have significant overlap, except possibly
+\red{for non-generators.}
+% (as in the case of
+% horses and donkeys) for (possibly higher-order) mules.
+
+\red{Non-generators play a role analogous to the sterile offspring
+of horses and donkeys, namely \emph{mules}. In some biological contexts,
+it is convenient,
+as simplifying assumption, to assume hybrid species do not
+exist. In such contexts, the question inevitably arises: what
+about mules? The standard answer is that mules can be ignored because they are
+sterile. Lemma \ref{generatorisequivalenttonotmule} suggests that
+non-generators are ``sterile'' in a weaker sense, and thus
+``can be ignored'' in an analogous way. When we ignore them and focus
+solely on generators, Theorem \ref{objspeciesthm} becomes a strong statement
+about objective species: if we demand species satisfy the identical ancestor
+point axiom and convexity, then any two species will have almost no overlap
+or almost total overlap.}
 
 But if we care about the species itself and not just its $\sim$-equivalence
 class, then it remains to choose some representative of
@@ -1124,7 +1118,7 @@ require species to satisfy the identical ancestor point axiom and the
 convexity axiom
 then this determines species,
 in the sense that if any two species have infinite overlap
-of members that are not higher-order mules, then those two species
+of \red{generators}, then those two species
 are the same modulo $\sim$.
 It remains to choose particular $\sim$-equivalence classes, and we
 will do so by choosing them as large as possible, but in order to prove such
