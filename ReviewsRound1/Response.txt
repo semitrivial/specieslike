@@ -76,7 +76,7 @@ Re: "higher-order mules" distracting:
     I have added a new paragraph shoftly after the objective species theorem
     (Theorem 3) mentioning the relationship between that theorem and mules, but
     I have greatly de-emphasized this, speaking only of plain mules and using
-    the word "analogously" to make implicit what was previously explicit, which
+    the word "analogous" to make implicit what was previously explicit, which
     does indeed reduce distraction. Thanks!
 
 Other changes:
