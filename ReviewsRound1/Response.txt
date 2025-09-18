@@ -70,6 +70,15 @@ Re: This ("a finite set of organisms is an atomic species if and only if it
     "It can be shown that if an atomic species is finite, then
     it is contained in a finite connected component of G".
 
+Re: "higher-order mules" distracting:
+
+    Based on your advice, I have removed all discussion of higher-order mules.
+    I have added a new paragraph shoftly after the objective species theorem
+    (Theorem 3) mentioning the relationship between that theorem and mules, but
+    I have greatly de-emphasized this, speaking only of plain mules and using
+    the word "analogously" to make implicit what was previously explicit, which
+    does indeed reduce distraction. Thanks!
+
 Other changes:
 
     Fixed a mis-spelling in the abstract.
