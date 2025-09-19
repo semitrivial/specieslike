@@ -121,8 +121,9 @@ Re: "The author claims that these sets are species but that seems to be debatabl
 
     We have added the following text in the Introduction:
 
-        Possibly \emph{species} might not be right word to use; we use the word here
-        in the sense of an intrinsically minimal taxon (as opposed to higher taxa
+        Possibly \emph{species} might not be the right word to use; we use the
+        word here in the sense of an intrinsically minimal taxon
+        (as opposed to higher taxa
         like \emph{genus} or \emph{family}); any relation which our notion bears to
         morphological species would be coincidental, or in some cases perhaps
         due to morphology's tendency to reflect underlying combinatorial structure
