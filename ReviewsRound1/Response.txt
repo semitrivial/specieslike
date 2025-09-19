@@ -1,3 +1,5 @@
+==== Response to JOMB-review ====
+
 Re: Relationship to previous work of the author:
 
     Thank you. I have added a sentence in Section 6, after the proof
@@ -111,7 +113,23 @@ Re: Conceptual framing of the paper:
     at the very end of the paper. To address that, I've added a note in the
     introduction referring to the new "practical limitations" section.
 
-Other changes:
+==== Response to Refrep author ====
+
+Re: "The author claims that these sets are species but that seems to be debatable.
+ They are more like chains in which each link constitutes a species in the
+ traditional sense. The author should comment on that or leave out this claim."
+
+    We have added the following text in the Introduction:
+
+        Possibly \emph{species} might not be right word to use; we use the word here
+        in the sense of an intrinsically minimal taxon (as opposed to higher taxa
+        like \emph{genus} or \emph{family}); any relation which our notion bears to
+        morphological species would be coincidental, or in some cases perhaps
+        due to morphology's tendency to reflect underlying combinatorial structure
+
+
+
+==== Other changes ====
 
     Fixed a mis-spelling in the abstract.
 
