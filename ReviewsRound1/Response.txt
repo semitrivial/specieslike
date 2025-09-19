@@ -79,12 +79,26 @@ Re: "higher-order mules" distracting:
     the word "analogous" to make implicit what was previously explicit, which
     does indeed reduce distraction. Thanks!
 
+Re: Improvements to the "growth rate argument" objection:
+
 Re: ring-species should actually be rings:
 
     Thanks, I modified the condition for when members of S_i and S_j can
     procreate in order to make the species be an actual ring species.
     I also added a reference to Rohde et al, as per your suggestion: thank
     you for that.
+
+Re: Conceptual framing of the paper:
+
+    I have added a blurb in the introduction, immediately after the name-drop of
+    "atomic species", saying:
+
+        We do not pretend that our species notion is like any species notion used
+        by everyday biologists; it would be useless in the field, and we
+        have no intention of suggesting it as a replacement for the practical
+        species notions.
+
+    
 
 Other changes:
 
