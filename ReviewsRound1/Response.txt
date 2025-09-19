@@ -107,6 +107,10 @@ Re: Conceptual framing of the paper:
     two discussions to be more of an acknowledgment of the limitations and less
     of an attempt to defend against such objections.
 
+    You pointed out that the discussion of these technical limitations comes almost
+    at the very end of the paper. To address that, I've added a note in the
+    introduction referring to the new "practical limitations" section.
+
 Other changes:
 
     Fixed a mis-spelling in the abstract.
