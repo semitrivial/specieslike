@@ -98,7 +98,14 @@ Re: Conceptual framing of the paper:
         have no intention of suggesting it as a replacement for the practical
         species notions.
 
-    
+    Furthermore, in response to your advice, I have split the "Replies to
+    Anticipated Objections" section into two sections, one of which is
+    called "Replies to Anticipated Objections" and the other of which is
+    called "Practical Limitations". In the latter, I have placed the
+    discussions of the exclusion of finite species (such as passenger pigeons)
+    and computational difficulty. And I have modified the contents of those
+    two discussions to be more of an acknowledgment of the limitations and less
+    of an attempt to defend against such objections.
 
 Other changes:
 
