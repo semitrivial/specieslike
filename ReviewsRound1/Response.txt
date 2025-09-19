@@ -83,6 +83,19 @@ Re: "higher-order mules" distracting:
 
 Re: Improvements to the "growth rate argument" objection:
 
+    Believe it or not, all the objections (except the ones moved to "Practical
+    Limitations", see below) are objections people have brought up to me in
+    personal conversations. The "growth rate argument" objection was brought
+    up by a friend who is an architect at a big New York architecture firm.
+
+    Your answer to the argument is *vastly* superior to my original answer,
+    simultaneously serves as yet another informal argument for the IAP axiom,
+    and also has the benefit that it can be made crystal clear even to complete
+    laymen simply by appealing (as an analogy) to the universally well-known
+    fact that 2 children per person are required to maintain population levels
+    in a sexual population. I've removed my previous clumsy answer and replaced
+    it with yours. Thank you.
+
 Re: ring-species should actually be rings:
 
     Thanks, I modified the condition for when members of S_i and S_j can
