@@ -1491,12 +1491,10 @@ isolated from each other and so would diverge into different species.
 \subsection{Against IAP: The ring species argument}
 
 Certain species known as \emph{ring species} are partitioned into
-subsets, sequentially ordered, with the property that organisms
-in any particular subset can only cross with organisms in the same
-subset or an adjacent subset. For example, one of these species
-might be partitioned into the disjoint union $S_1\sqcup\cdots\sqcup S_n$
-in which an oganism in $S_i$ can only cross with individuals in $S_j$
-when $|i-j|\leq 1$. It seems plausible that the descendants of some
+subsets \red{$S_1,\ldots,S_n$}, with the property that
+an oganism in $S_i$ can only cross with individuals in $S_j$
+when
+\red{$|i-j|\leq1$ or $\{i,j\}=\{1,n\}$}. It seems plausible that the descendants of some
 member $x$ of $S_i$ might continue to proliferate indefinitely, and yet it
 seems implausible for all the members of $S_j$ to eventually be
 descendants of $x$, if $|i-j|$ is large. And this would seem to invalidate
@@ -1513,6 +1511,9 @@ $S_{i\pm 1}$ is descended from $x$.
 Since $|(i\pm 1)-j|<|i-j|$
 for suitable choice of $\pm$, we can repeat this argument inductively
 to reduce the problem to the case where $i=j\pm 1$.
+\red{See also \cite{rohde2004modelling} for more discussion of how
+geographic structure (such as rings) slows, but does not prevent,
+reaching an identical ancestor point.}
 
 
 \subsection{The finite species problem}

@@ -79,6 +79,13 @@ Re: "higher-order mules" distracting:
     the word "analogous" to make implicit what was previously explicit, which
     does indeed reduce distraction. Thanks!
 
+Re: ring-species should actually be rings:
+
+    Thanks, I modified the condition for when members of S_i and S_j can
+    procreate in order to make the species be an actual ring species.
+    I also added a reference to Rohde et al, as per your suggestion: thank
+    you for that.
+
 Other changes:
 
     Fixed a mis-spelling in the abstract.
