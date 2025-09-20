@@ -201,6 +201,22 @@ Re: Presentation issue 2 side-remark: The possibility of constructing contrived
     slicker argument which avoids that whole issue, thanks to a suggestion
     from the other reviewer.
 
+Re: Presentation issue 3: Importance of not hiding away the idea that the IAP
+ axiom is actually a *definition* of "no permanent splits":
+
+    This is a very interesting observation. It actually didn't even occur to me
+    that the IAP axiom actually serves as a definition of "no permanent splits",
+    but when I think about it, you're quite right. But of course, this is not
+    mathematically rigorous, since a priori we don't know what "no permanent splits"
+    means to begin with. I have added the following footnote:
+
+        Hennig does not give a rigorous mathematical definition of what it
+        means for a network to have or not have a permanent split. One could
+        propose the identical ancestor point axiom as a rigorous definition of
+        what it means for $S$ to not have a permanent split.
+
+
+
 ==== Other changes ====
 
     Fixed a mis-spelling in the abstract.
