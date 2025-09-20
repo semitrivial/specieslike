@@ -154,6 +154,7 @@ Re: Presentation issue 1: request to merge 7.1-7.3 with earlier discussion:
         all the objections contained in it are against the IAP axiom. As
         such, I have renamed the section "Replies to Anticipated
         Objections against the Identical Ancestor Point Axiom".
+        Thanks!
 
     As for 7.2-7.3 (now 7.1-7.2), I have added a note at the end of
     section 3.1 ("The identical ancestor point axiom") to let the reader
@@ -164,6 +165,39 @@ Re: Presentation issue 1: request to merge 7.1-7.3 with earlier discussion:
     I don't like delaying the actual mathematics even as long as I already do.
     Second: Section 3.1 is already very long.
 
+Re: Presentation issue 2: Making it clearer that the informal arguments are handwavy:
+
+    Thank you. I have changed the headers, e.g., "First argument" was changed to
+    "First informal argument", "Second argument" was changed to "Second informal
+    argument", etc.
+
+Re: Presentation issue 2 side-remark: The possibility of constructing contrived
+ genealogical networks where these arguments fail:
+
+    I had implicitly suggested this in the "Second informal argument" but you
+    are right that it needs to be made more explicit. I have added the following
+    blurb at the end of the "Second informal argument":
+
+        In this way, we have an interesting interaction between biology and
+        mathematics: attempts to construct contrived species to invalidate
+        the identical ancestor point axiom are thwarted by evolution
+        inevitably breaking those species apart.
+
+    Re: the lim(k-1.77log(n))=infty argument being refuted by the argument
+    about very large populations eventually growing so fast that the speed of
+    light reproductively isolates opposite poles: This is a very interesting
+    point which really goes back to Chang's original paper. If the Wright-Fisher
+    population in question is in fact two separate isolated subpopulations then
+    obviously Chang's result about 1.77log(n) generations fails badly. Why does
+    this not disprove Chang's paper? I guess it is because that scenario violates
+    the underlying premise of random mating: in the 2-isolated-subpopulations
+    scenario, the mating is not truly "random", since we have constrained
+    which matings are allowed. I'm torn about whether to add a note to my
+    submission about this nuance; at least for this round of feedback, I've
+    decided not to add it, since it really seems to be more of a note about
+    Chang's paper than about mine. Incidentally, the speed-of-light argument
+    in 7.3 (now 7.2) has been replaced by a much slicker argument which avoids
+    that whole issue, thanks to a suggestion from the other reviewer.
 
 ==== Other changes ====
 
