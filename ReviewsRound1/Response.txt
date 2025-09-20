@@ -148,13 +148,20 @@ Re: Presentation issue 1: request to merge 7.1-7.3 with earlier discussion:
     quote) to earlier in the paper where, as you pointed out, this objection was
     already discussed.
 
+        In fact, with the removal of this section, plus the moving of
+        7.5-7.6 to a new "Practical Limitations" section (in response to
+        the other reviewer), Section 7 now has the unifying property that
+        all the objections contained in it are against the IAP axiom. As
+        such, I have renamed the section "Replies to Anticipated
+        Objections against the Identical Ancestor Point Axiom".
+
     As for 7.2-7.3 (now 7.1-7.2), I have added a note at the end of
     section 3.1 ("The identical ancestor point axiom") to let the reader
     know that if they want, they can read ahead about these objections.
     The reasons why I prefer to keep the objections at the end of the paper
     is twofold. First: the paper already has quite a long delay before the
     reader reaches the actual mathematical theorems and for a math journal,
-    I don't like delaying the actual mathematics even as much as I already do.
+    I don't like delaying the actual mathematics even as long as I already do.
     Second: Section 3.1 is already very long.
 
 
