@@ -132,14 +132,7 @@ Re: "The author claims that these sets are species but that seems to be debatabl
  They are more like chains in which each link constitutes a species in the
  traditional sense. The author should comment on that or leave out this claim."
 
-    We have added the following text in the Introduction:
-
-        Possibly \emph{species} might not be the right word to use; we use the
-        word here in the sense of an intrinsically minimal taxon
-        (as opposed to higher taxa
-        like \emph{genus} or \emph{family}); any relation which our notion bears to
-        morphological species would be coincidental, or in some cases perhaps
-        due to morphology's tendency to reflect underlying combinatorial structure
+    See response to "Presentation issue 4" below.
 
 Re: Presentation issue 1: request to merge 7.1-7.3 with earlier discussion:
 
@@ -215,7 +208,42 @@ Re: Presentation issue 3: Importance of not hiding away the idea that the IAP
         propose the identical ancestor point axiom as a rigorous definition of
         what it means for $S$ to not have a permanent split.
 
+Re: Presentation issue 4: 'species' as misnomer:
 
+    We have added the following text in the Introduction:
+
+        Possibly \emph{species} might not be the right word to use; we use the
+        word here in the sense of an intrinsically minimal taxon
+        (as opposed to higher taxa
+        like \emph{genus} or \emph{family}); any relation which our notion bears to
+        morphological species would be coincidental, or in some cases perhaps
+        due to morphology's tendency to reflect underlying combinatorial structure
+
+    And we have added the following text immediately after the definition of
+    atomic species (Definition 10):
+
+        We will shortly prove that every organism inhabits an atomic species.
+        First, a note about the terminology. As we mentioned above, ``species'' might
+        not be the best word; we use it in its sense of minimum taxon (as opposed to
+        ``genus'', ``family'', etc.), and any relation to morphological species is
+        coincidental. In fact, if a population exists indefinitely without ever
+        splitting, then over millions of years its members might change
+        so drastically as to exhibit multiple distinct morphological
+        species^{footnote}, whereas
+        according to Definition 10, they exhibit only one atomic species. This
+        highlights once more the strictly genealogical nature of $G$: morphology
+        is not represented in a mathematical graph, so if the population never
+        splits apart, there seems to be no hope of delineating morphological
+        speciation within it, without departing from the language of $G$.
+
+        Footnote: Each of these morphological species, except
+        the final one (if any), would, presumably, be finite, and thus, in a
+        sense, negligible. Without appealing to arbitrary cutoffs, the act
+        of pointing to two separate moments in time and saying, ``these
+        organisms look different, we must have different species,'' seems just
+        as arbitrary as pointing to two separate organisms (each of which might
+        itself be a population of individual X-chromosomes) and saying the
+        same thing.
 
 ==== Other changes ====
 
