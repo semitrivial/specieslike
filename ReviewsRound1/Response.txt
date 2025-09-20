@@ -192,12 +192,14 @@ Re: Presentation issue 2 side-remark: The possibility of constructing contrived
     this not disprove Chang's paper? I guess it is because that scenario violates
     the underlying premise of random mating: in the 2-isolated-subpopulations
     scenario, the mating is not truly "random", since we have constrained
-    which matings are allowed. I'm torn about whether to add a note to my
-    submission about this nuance; at least for this round of feedback, I've
-    decided not to add it, since it really seems to be more of a note about
-    Chang's paper than about mine. Incidentally, the speed-of-light argument
-    in 7.3 (now 7.2) has been replaced by a much slicker argument which avoids
-    that whole issue, thanks to a suggestion from the other reviewer.
+    which matings are allowed. Likewise if we forbid mating that would break the
+    speed of light in very large populations. I'm torn about whether to add a
+    note to my submission about this nuance; at least for this round of
+    feedback, I've decided not to add it, since it really seems to be more of
+    a note about Chang's paper than about mine. Incidentally, the
+    speed-of-light argument in 7.3 (now 7.2) has been replaced by a much
+    slicker argument which avoids that whole issue, thanks to a suggestion
+    from the other reviewer.
 
 ==== Other changes ====
 
