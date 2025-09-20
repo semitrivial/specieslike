@@ -141,6 +141,21 @@ Re: "The author claims that these sets are species but that seems to be debatabl
         morphological species would be coincidental, or in some cases perhaps
         due to morphology's tendency to reflect underlying combinatorial structure
 
+Re: Presentation issue 1: request to merge 7.1-7.3 with earlier discussion:
+
+    I have removed section 7.1 ("The assumption of infinity is inappropriate")
+    and moved the non-redundant new material there (namely Voyage of the Beagle
+    quote) to earlier in the paper where, as you pointed out, this objection was
+    already discussed.
+
+    As for 7.2-7.3 (now 7.1-7.2), I have added a note at the end of
+    section 3.1 ("The identical ancestor point axiom") to let the reader
+    know that if they want, they can read ahead about these objections.
+    The reasons why I prefer to keep the objections at the end of the paper
+    is twofold. First: the paper already has quite a long delay before the
+    reader reaches the actual mathematical theorems and for a math journal,
+    I don't like delaying the actual mathematics even as much as I already do.
+    Second: Section 3.1 is already very long.
 
 
 ==== Other changes ====
