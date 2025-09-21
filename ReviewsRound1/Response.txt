@@ -272,6 +272,11 @@ Re: Specific remark 4: Or vs. Xor:
     I have changed ``one of the following'' to ``at least one of the following''
     in order to make it clear that the disjunction is non-exclusive. Thank you.
 
+Re: Specific remark 5: tricky edge-cases in the space-colony example:
+
+    I added a parenthetical remark to specify that the space colonists
+    have no children on earth at launch-time. Thank you.
+
 
 
 ==== Other changes ====
