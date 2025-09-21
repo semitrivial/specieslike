@@ -292,6 +292,23 @@ Re: Specific remark 7: Figures upside down:
     actually have read Hennig. So, I have redrawn Figure 1 top-to-bottom for
     the sake of consistency. Thanks!
 
+Re: Specific remark 8: A better definition of ~:
+
+    FILL THIS IN
+
+Re: Specific remark 9: On the existence of a certain alpha:
+
+    Since v and w_1 are already fixed, there is no need to use the implicit
+    corollary you mentioned. Rather, it is enough that C is an increasing union
+    (as opposed to an arbitrary union) of the C_alpha's. But of course, you are
+    right that I should have made that more explicit. So, I have changed the
+    language
+        "Now let alpha in X be such that v,w_1 in C_alpha"
+    to:
+        "Since C is the increasing union of the C_alpha, there is some
+        alpha in X such that v,w_1 in C_alpha"
+
+
 ==== Other changes ====
 
     Fixed a mis-spelling in the abstract.
