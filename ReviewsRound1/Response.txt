@@ -277,6 +277,11 @@ Re: Specific remark 5: tricky edge-cases in the space-colony example:
     I added a parenthetical remark to specify that the space colonists
     have no children on earth at launch-time. Thank you.
 
+Re: Specific remark 6: Hennig left permanency of splits implicit, Kornet made
+ that explicit:
+
+    I have revised the language as you (correctly) requested. Thank you.
+
 
 
 ==== Other changes ====
