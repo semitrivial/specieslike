@@ -245,6 +245,16 @@ Re: Presentation issue 4: 'species' as misnomer:
         itself be a population of individual X-chromosomes) and saying the
         same thing.
 
+Re: Specific remark 1: So "collapse" into what?
+
+    I have revised the paragraph, removing the reference to Velasco and
+    the language about "collapsing". You're right, that wasn't very clear.
+    I've replaced it with text that makes it more clear in what sense
+    the paper's species are "atomic". I've also inserted a disclaimer that
+    "species" might not be the best word, and that more accurate phrases
+    might be "atomic species-chain" or "atomic tree-of-life branch",
+    and referred to Section 6 for more discussion (see above).
+
 ==== Other changes ====
 
     Fixed a mis-spelling in the abstract.
