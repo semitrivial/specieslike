@@ -282,7 +282,15 @@ Re: Specific remark 6: Hennig left permanency of splits implicit, Kornet made
 
     I have revised the language as you (correctly) requested. Thank you.
 
+Re: Specific remark 7: Figures upside down:
 
+    I had sketched networks top-to-bottom because the venue is a mathematics
+    journal (note that this convention is also consistent with how "family trees"
+    are typically drawn), except I had drawn Figure 1 bottom-to-top because
+    it was intended to recall Hennig's figures, which are drawn bottom-to-top.
+    But on further reflection, I realize probably most readers of JOMB will not
+    actually have read Hennig. So, I have redrawn Figure 1 top-to-bottom for
+    the sake of consistency. Thanks!
 
 ==== Other changes ====
 
