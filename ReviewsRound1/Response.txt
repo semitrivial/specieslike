@@ -314,6 +314,11 @@ Re: Specific remark 10: Need for greater care in proving Theorem 7 (part 2):
     and it really brings out the fact that there's a lot of interesting mathematics
     here which I had originally swept under the rug. Thank you.
 
+Re: Specific remark 11: T_i stabilizes for i>1:
+
+    Nice! How did I not notice that? This nicely simplifies part of the proof
+    of Theorem 10, thank you very much.
+
 ==== Other changes ====
 
     Fixed a mis-spelling in the abstract.

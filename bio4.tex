@@ -1312,27 +1312,22 @@ every organism inhabits some such species.
     $v,v_1,v_2,\ldots$. Since $S$ satisfies the convexity axiom,
     each $v_i\in S$. This proves the claim.
 
-    Let $T_0=Q$, and inductively, for every $n$,
-    let $T_{n+1}$ consist of $T_n$ along with all organisms that
-    have both an ancestor and a descendant in $T_n$.
-    Let $T=\cup_n T_n$.
+    \red{Let $T$ consist of $Q$ along with all organisms that have both
+    an ancestor and a descendant in $Q$.}
 
     Claim 3: $T$ contains no descendant of $v'$.
     
-    We prove by induction that $T_n$ contains no descendant of $v'$.
-    The base case is true by construction of $Q$.
-    Assume $T_n$ contains no descendants of $v'$.
-    If $T_{n+1}$ contained a descendant $w$ of $v'$, then by definition of
-    $T_{n+1}$, $w$ would have an ancestor $w'\in T_n$ and a descendant $w''\in T_n$.
-    But then $w''$ would be a descendant
-    of $v'$, absurd.
+    \red{By construction, $Q$ contains no descendant of $v'$, so any
+    descendant $w$ of $v'$ in $T$ would have to have both an ancestor
+    $w'$ and a descendant $w''$ in $Q$.
+    But then $w''\in Q$ would be a descendant of $v'$, absurd.}
 
     Claim 4: $T\in\mathrm{CONV}\cap\mathrm{REF}\cap v^*$.
 
     The convexity axiom and the inclusion of $v$ as common ancestor
     are straightforward.
-    For the reflection axiom, it is easy to prove by induction on $n$ that
-    every vertex in $T_n$ has infinitely many descendants in $T$.
+    For the reflection axiom, it is easy \red{to prove} that
+    every vertex in $T$ has infinitely many descendants in \red{$Q$}.
 
     Claim 5: $T\subseteq S$. This follows by the definition of $T$ and
     the convexity axiom for $S$.
