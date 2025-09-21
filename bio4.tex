@@ -1043,13 +1043,45 @@ linear order $(X,<)$.
     By (1), $C$ satisfies the convexity axiom.
     To show $C$ satisfies the reflection axiom, suppose $v\in C$ has
     infinitely many descendants.
-    For each $\alpha\in X$, the reflection axiom for $C_\alpha$
+    \red{Since $v\in C$, $v$ is in $C_\alpha$ for every
+    $\alpha\in X$.}
+    For each \red{$\alpha\in X$,}
+    the reflection axiom for $C_\alpha$
     ensures $v$ has infinitely many descendants in $C_\alpha$.
-    It follows by a K\"onig's lemma-style argument
-    that $v$ has some child $v_1$ who has infinitely
-    many descendants in every $C_\alpha$, and that $v_1$ has some child
-    $v_2$ who has infinitely many descendants in every $C_\alpha$, and
-    so on. For each $\alpha$, the convexity axiom for $C_\alpha$ forces
+    \red{Now we will embark on a somewhat involved argument in the style of
+    K\"onig's Lemma.}
+
+    \red{\textbf{Claim:} $v$ has a child $v_1$ such that for each $\alpha\in X$,
+    $v_1$ has infinitely many descendants in $C_\alpha$.}
+
+    \red{We prove the claim as follows. For each $\alpha\in X$,
+    since $v$ has infinitely many descendants in $C_\alpha$,
+    and $v$ has only finitely many children,
+    some child $v_{1\alpha}$ of $v$ must have infinitely many descendants
+    in $C_\alpha$. Now, since $\mathscr C$ is a descending chain,
+    for each $\beta\in X$, we have $C_\beta\subseteq C_\alpha$ for all
+    $\alpha\leq\beta$; thus $v_{1\beta}$ has infinitely many descendants in
+    $C_\alpha$ for all $\alpha\leq\beta$. If $X$ has a maximum element
+    $\gamma$, it follows that $v_1=v_{1\gamma}$ witnesses the claim.
+    But assume $X$ has no maximum. Since $v$ has only finitely many children,
+    some child $v_1^{cof}$ of $v$ must equal $v_{1\beta}$ for cofinally many
+    $\beta$ (by which we mean that for all $\alpha\in X$, there is
+    some $\beta>\alpha$ in $X$ such that $v_1^{cof}=v_{1\beta}$)---if none
+    of the children $w_1,\ldots,w_k$ of $v$ equals $v_{1\beta}$ for cofinally
+    many $\beta$ then for each $i=1,\ldots,k$ there must be some
+    $\alpha_i\in X$ such that there is no $\beta>\alpha_i$ with
+    $v_{1\beta}=w_i$, but then since $X$ has no maximum,
+    there would be some $\gamma\in X$ with $\gamma>\alpha_i$ for
+    all $i=1,\ldots,k$, and then $v_{1\gamma}$ could not be any child
+    $w_1,\ldots,w_k$ of $v$, a contradiction. $v_1^{cof}$ witnesses the claim.}
+
+    \red{By identical reasoning,
+    $v_1$ has a child $v_2$ such that for each $\alpha\in X$,
+    $v_2$ has infinitely many descendants in $C_\alpha$.
+    And so on forever, defining a path $v,v_1,v_2,\ldots$
+    such that for each $i$, for each $\alpha\in X$,
+    $v_i$ has infinitely many descendants in $C_\alpha$.}
+    For each $\alpha$, the convexity axiom for $C_\alpha$ forces
     each $v_i\in C_\alpha$. So each $v_i\in C$, so $v$ has infinitely
     many descendants in $C$.
 

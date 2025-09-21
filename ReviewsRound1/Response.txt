@@ -308,6 +308,11 @@ Re: Specific remark 9: On the existence of a certain alpha:
         "Since C is the increasing union of the C_alpha, there is some
         alpha in X such that v,w_1 in C_alpha"
 
+Re: Specific remark 10: Need for greater care in proving Theorem 7 (part 2):
+
+    Nice catch. I've rewritten this part of the proof in much greater detail,
+    and it really brings out the fact that there's a lot of interesting mathematics
+    here which I had originally swept under the rug. Thank you.
 
 ==== Other changes ====
 
