@@ -267,6 +267,11 @@ Re: Specific remark 3: Redundant bullet:
     changed "...is an infinite directed graph..." to "...is a directed graph..."
     so as to avoid the redundancy. Thanks!
 
+Re: Specific remark 4: Or vs. Xor:
+
+    I have changed ``one of the following'' to ``at least one of the following''
+    in order to make it clear that the disjunction is non-exclusive. Thank you.
+
 
 
 ==== Other changes ====
