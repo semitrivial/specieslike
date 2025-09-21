@@ -255,6 +255,20 @@ Re: Specific remark 1: So "collapse" into what?
     might be "atomic species-chain" or "atomic tree-of-life branch",
     and referred to Section 6 for more discussion (see above).
 
+Re: Specific remark 2: specifying that S subset G means S has all the edges
+ that G has:
+
+    Done.
+
+Re: Specific remark 3: Redundant bullet:
+
+    I wanted to keep the 4th bullet point ("G is infinite") so as to emphasize
+    it as a significant assumption; so in the beginning of the definition I have
+    changed "...is an infinite directed graph..." to "...is a directed graph..."
+    so as to avoid the redundancy. Thanks!
+
+
+
 ==== Other changes ====
 
     Fixed a mis-spelling in the abstract.
