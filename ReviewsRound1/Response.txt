@@ -329,6 +329,12 @@ Re: Specific remark 13: A question about wording in the "finite species" objecti
     The section in question has been removed as it is no longer relevant
     after the switch from "species" to "specieslike clusters".
 
+Re: Specific remark 14: Suggestion to add a figure displaying a finite
+ (i.e. non-permanent) split.
+
+    I have added a finite (i.e. non-permanent) split in the new Figure 7.
+
+
 
 ==== Other changes ====
 
