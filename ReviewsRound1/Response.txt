@@ -324,6 +324,10 @@ Re: Specific remark 12: A nuance about ring species
     Good point. I've changed "S_i can only cross with individuals in S_j"
     to "S_i can only have children in S_j". Thanks.
 
+Re: Specific remark 13: A question about wording in the "finite species" objection
+
+    The section in question has been removed as it is no longer relevant
+    after the switch from "species" to "specieslike clusters".
 
 
 ==== Other changes ====
