@@ -319,6 +319,13 @@ Re: Specific remark 11: T_i stabilizes for i>1:
     Nice! How did I not notice that? This nicely simplifies part of the proof
     of Theorem 10, thank you very much.
 
+Re: Specific remark 12: A nuance about ring species
+
+    Good point. I've changed "S_i can only cross with individuals in S_j"
+    to "S_i can only have children in S_j". Thanks.
+
+
+
 ==== Other changes ====
 
     Fixed a mis-spelling in the abstract.
