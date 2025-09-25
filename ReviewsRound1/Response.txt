@@ -339,6 +339,11 @@ Re: Specific remark 15: Terminology change suggestion
     The section in question has been removed as it is no longer relevant
     after the switch from "species" to "specieslike clusters".
 
+Re: Specific remark 16: Some nuances about extinct species
+
+    The section in question has been removed as it is no longer relevant
+    after the switch from "species" to "specieslike clusters".
+
 
 
 ==== Other changes ====
