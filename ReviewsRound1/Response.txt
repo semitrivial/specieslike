@@ -334,9 +334,9 @@ Re: Specific remark 14: Suggestion to add a figure displaying a finite
 
     I have added a finite (i.e. non-permanent) split in the new Figure 7.
 
-Re: Specific remarks 15-17: Some remarks on now-deleted sections
+Re: Specific remarks 15-18: Some remarks on now-deleted sections
 
-    The sections in question has been removed as it is no longer relevant
+    The sections in question have been removed as they are no longer relevant
     after the switch from "species" to "specieslike clusters".
 
 
