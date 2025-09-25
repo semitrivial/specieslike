@@ -294,12 +294,12 @@ Re: Specific remark 7: Figures upside down:
 
 Re: Specific remark 8: A better definition of ~:
 
-    The alternate formulation of ~ you suggest is indeed very nice, but
-    unfortunately it is not necessarily equivalent. There exist infinite
-    biospheres where every organism's birthdate lies in the interval [0,1].
-    For such biospheres, all sets are identical (namely empty) after t=2.
-    This could be avoided by, e.g., requiring birthdates to be integers,
-    but I think that would be a little artificial.
+    The suggested alternate definition is very nice, I've added a note
+    after the definition to mention it, however I prefer the definition
+    in terms of symmetric differences because it doesn't refer to
+    birthdates, and I think it is a good property to have the definitions
+    be as independent of birthdates as possible (you yourself allude to
+    this in the "Overview" of your review).
 
 Re: Specific remark 9: On the existence of a certain alpha:
 
