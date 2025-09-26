@@ -349,3 +349,6 @@ Re: Specific remarks 15-18: Some remarks on now-deleted sections
 
     Fixed a mis-spelling in the abstract.
 
+    In the abstract: changed "another less controversial axiom" to "a convexity axiom".
+
+    
