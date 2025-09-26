@@ -210,6 +210,33 @@ Re: Presentation issue 3: Importance of not hiding away the idea that the IAP
 
 Re: Presentation issue 4: 'species' as misnomer:
 
+    We have switched from using the terminology "species" to using the terminology
+    "specieslike clusters". This is a pretty substantial change, and we have
+    made numerous changes throughout the whole paper to accomodate it, including
+    in the abstract and in the title (the new title is "Specieslike clusters
+    based on identical ancestor points"). The basic structure of the paper has
+    also been changed as a result of this:
+    * We now define a 'specieslike cluster' to be a set of organisms that
+        satisfies the IAP axiom and the convexity axiom.
+    * We point out that singletons are trivially specieslike clusters, but
+        that that is inevitable since G could, a priori, include individual
+        organisms completely isolated from the rest of the graph. Thus we
+        define "nontrivial" specieslike clusters to be specieslike clusters
+        which are either (i) infinite, or (ii) connected components of G.
+    * We no longer define maximal sets satisfying IAP+CONV+CA+REF to be
+        atomic species. Rather, we prove that every organism inhabits a
+        nontrivial specieslike cluster, and the proof uses IAP+CONV+CA+REF.
+        (So CA and REF are "demoted" to being mere utility properties, and are
+        not assigned value for their own sake, instead being tools used to
+        prove a theorem.)
+    * As such, we move the definition of CA and of REF to later in the paper.
+    * We delete the sections replying to anticipated objections about the
+        impractical computational aspects or finiteness problem, since
+        they are no longer relevant now that we are no longer explicitly
+        introducing a new species concept.
+
+    *** Rewrite the following...
+
     We have added the following text in the Introduction:
 
         Possibly \emph{species} might not be the right word to use; we use the
@@ -351,4 +378,3 @@ Re: Specific remarks 15-18: Some remarks on now-deleted sections
 
     In the abstract: changed "another less controversial axiom" to "a convexity axiom".
 
-    
