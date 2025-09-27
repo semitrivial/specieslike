@@ -41,18 +41,10 @@ Re: Uncountably many atomic species?
 Re: Demoting the common ancestor axiom to "convention":
 
     Upon further thought (and another look at the literature), I've come to
-    agree with you completely. I have removed the previous language where I
-    had stated that many authors take this axiom for granted. I have replaced
-    it with language explaining that the axiom is more of a convention than
-    a fundamental property of species. I even borrowed your beautiful example
-    of declaring some day to be the first day of Summer. I also added similar
-    language for the reflection axiom, since that, too, is more of a convention
-    than a fundamental property of species.
-
-    In the same subsection, I also added a new paragraph mentioning the
-    special care which the common ancestor axiom requires to be taken in
-    situations (like Tragoponon miscellus) where hybrid species produce
-    new members of a child species that already has living members in it.
+    agree with you completely. I have demoted the CA axiom to a "property",
+    no longer implied to be an inherent property of species nor to be
+    desirable for its own sake: it is nothing but a tool needed to prove
+    that every organism inhabits a nontrivial specieslike cluster.
 
 Re: one could ask whether maximal sets satisfying only the other three
  axioms would necessarily exist for every organism, and providing a

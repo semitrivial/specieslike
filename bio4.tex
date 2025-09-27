@@ -240,12 +240,13 @@ reasoning similar to its proof.
     defining an infinite directed path $v_1,v_2,v_3,\ldots$ in $G$ starting at $v$.
 \end{proof}
 
-\section{Four Species Axioms}
+\section{\red{Two} Species Axioms}
 \label{speciesaxiomssection}
 
-In this section we will introduce four axioms, each of which may or may not
-apply to any particular set of organisms. We propose that species should be
-defined so as to satisfy these four axioms. The most important, and perhaps
+In this section we will introduce \red{two} axioms, each of which may or may not
+apply to any particular set of organisms.
+\red{We propose that it is plausible that species satisfy these axioms.}
+The most important, and perhaps
 most controversial, which we call the identical ancestor point axiom, is an
 axiom derived from the idea of identical ancestor points.
 
@@ -352,8 +353,10 @@ beneficial for one tribe to remain alone, in isolation and unmixed.''
 of strictly enforcing such isolation
 for eternity).
 \red{In this way, we have an interesting interaction between biology and
-to invalidate the identical ancestor point axiom are
-thwarted by evolution inevitably breaking those species apart.}
+mathematics:
+attempts to invalidate the identical ancestor point axiom by contriving
+mathematical counterexamples are
+thwarted by evolution inevitably breaking the species in question apart.}
 \qed
 
 \textit{Third informal argument.}
@@ -374,11 +377,12 @@ pointed out that these splits should be permanent)}.
 But it is absurd for speciation to occur in $S$, since $S$ itself
 is a species. To be sure, it is a little unclear whether Hennig would include
 ``one-way'' permanent splits as permanent splits; the example graphs he depicts
-all involve two-way splits\footnote{Hennig does not give a rigorous mathematical
+all involve two-way splits\footnote{\red{Hennig
+does not give a rigorous mathematical
 definition of what it means for a network to have or not have a permanent
 split. One could
 propose the identical ancestor point axiom as a rigorous
-definition of what it means for $S$ to not have a permanent split.}.
+definition of what it means for $S$ to not have a permanent split.}}.
 The closest we can find is on p.\ 67, where he says:
 ``In principle, verification [of a species hypothesis] is possible only by proving
 that unimpaired reproductive relations are actually possible between all
@@ -497,7 +501,8 @@ ahead to that section if they so desire.}
     then $v\in S$.
 \end{definition}
 
-Convexity seems biologically plausible. If $v_1$ is an ancestor of $v_2$ and
+Convexity seems biologically plausible
+\red{for species}. If $v_1$ is an ancestor of $v_2$ and
 $v_1$ is in a species $S$, this might not necessarily imply $v_2\in S$,
 because maybe $v_2$ (or an intermediate organism between $v_1$ and $v_2$)
 mutated into a new species. But if additionally $v_2$ is an ancestor of $v_3\in S$,
@@ -521,86 +526,6 @@ unintended consequence of implying that all organisms are the same species
 (assuming all are descended from a single original organism). The convexity
 axiom avoids this unintended consequence while salvaging much of the combinatorial
 fruit of the naive versions.
-
-\red{The identical ancestor point axiom and the convexity axiom
-are (we argue) fundamental properties of species. On the other hand, the
-next two axioms we introduce might not be so fundamental, but rather
-play more the role of conventions about where to delineate the periphery of
-species. These next two axioms are less desirable as ends in themselves,
-but rather they facilitate mathematics, as we will see in Sections
-\ref{genericitysection} and \ref{inclusivespeciessectn}.}
-
-\subsection{The common ancestor axiom}
-
-\begin{definition}
-\label{CAdefn}
-    A set $S\subseteq G$ of organisms satisfies the
-    \emph{common ancestor axiom} if there exists some $v\in S$ (called
-    the \emph{common ancestor} of $S$) such that for all $w\in S$,
-    if $w\not=v$ then $v$ is an ancestor of $w$.
-\end{definition}
-
-\red{As a species axiom, the common ancestor axiom has a cladistical
-flavor. Combined with convexity, it says that $S$ is monophyletic or
-at least paraphyletic.
-In reality the boundary of a species may be vague, with
-speciation being a gradual process. The common ancestor axiom is better
-understood as a convention, a commitment to draw the line somewhere
-(like declaring some day the first day of Summer,
-even though not particularly distinct from the last day of
-Spring). Of our four species axioms, the common
-ancestor axiom is the one we would most eagerly discard, if we could
-discover a better alternative while salvaging our later theorems.
-We have yet to find such an alternative.}
-
-\red{If, as in the case of \emph{Tragopogon miscellus} mentioned above,
-species $C$ is a hybrid species of parent species $A$ and $B$, then
-the common ancestor axiom may require some special care.
-If, after $C$ has already been initially populated, parents
-from $A$ and $B$ (not descended from the common ancestor of $C$)
-co-parent a new child $v$ capable of procreating
-with organisms in $C$, then the convention requires that we
-\emph{not} consider $v$ to be a member of $C$. Instead, we should wait
-until $v$ co-parents children with members of $C$, and then maybe admit
-said children as new members of $C$. We will revisit this later in
-Example \ref{atomicspeciesexample} part 5.}
-
-\red{It follows from Definition \ref{infinitebiospheredefn} (part 1) that
-if a set satisfies the common ancestor axiom, then its common ancestor
-is unique.}
-
-\subsection{The reflection axiom}
-
-\begin{definition}
-\label{reflectiondefn}
-    (See Figure \ref{reflectionaxiomfigure})
-    A set $S\subseteq G$ of organisms satisfies the \emph{reflection axiom}
-    if the following statement is true. For every organism $v\in S$, if
-    $v$ has infinitely many descendants, then $v$ has infinitely many
-    descendants in $S$.
-\end{definition}
- 
-\begin{figure}
-    \begin{center}
-        \includegraphics[scale=0.5]{reflection.pdf}
-    \end{center}
-    \caption{The reflection axiom. If an organism $v$ inhabits a species
-    $S$ and $v$ has infinitely many descendants, then $v$ has infinitely
-    many descendants in $S$. We draw the latter as a mirror reflection of the
-    former in order to emphasize the informal relationship between them,
-    but of course the physical layout of vertices and edges is not formally
-    part of a mathematical graph.}
-    \label{reflectionaxiomfigure}
-\end{figure}
-
-The reflection axiom is motivated by reflection properties from mathematical
-logic \cite{carlson2001elementary}.
-\red{Like the previous axiom, this axiom is more of a convention than a
-fundamental property of species. The intuition is that} if an organism
-has many descendants in species $A$ and few (or no) descendants in species
-$B$, then $A$ would seem like a better choice for classifying
-that organism itself, rather than $B$.
-
 
 \section{Objective Species}
 \label{objectivespeciessection}
@@ -728,8 +653,6 @@ machinery for proving it.
 \section{Generic Properties of Organism-Sets}
 \label{genericitysection}
 
-In this section, we fix an infinite biosphere $G$.
-
 We will develop a general framework for
 guaranteeing maxima or minima of $\sim$-equivalence classes.
 We will define notions of \emph{upward genericity} and \emph{downward genericity}
@@ -823,6 +746,39 @@ linear order $(X,<)$.
 \subsection{Positive genericity results}
 
 \begin{definition}
+\label{CAdefn}
+    A set $S\subseteq G$ of organisms \red{has} the
+    \emph{common ancestor \red{property}} if there exists some $v\in S$ (called
+    the \emph{common ancestor} of $S$) such that for all $w\in S$,
+    if $w\not=v$ then $v$ is an ancestor of $w$.
+\end{definition}
+
+\red{The common ancestor property has a cladistical
+flavor. Combined with convexity, it says that $S$ is monophyletic or
+paraphyletic. It follows from Definition \ref{infinitebiospheredefn} (part 1) that
+if a set satisfies the common ancestor axiom, then its common ancestor
+is unique.}
+
+\subsection{The reflection axiom}
+
+\begin{definition}
+\label{reflectiondefn}
+    A set $S\subseteq G$ of organisms \red{has} the \emph{reflection \red{property}}
+    if the following statement is true. For every organism $v\in S$, if
+    $v$ has infinitely many descendants, then $v$ has infinitely many
+    descendants in $S$.
+\end{definition}
+
+The reflection axiom is motivated by reflection properties from mathematical
+logic \cite{carlson2001elementary}.
+\red{Species would have the reflection property provided that in delineating
+them, we enforced the following convention: whenever}
+an organism
+has many descendants in species $A$ and few (or no) descendants in species
+$B$, then $A$ \red{is the} better choice for classifying
+that organism itself, rather than $B$.
+
+\begin{definition}
     We assign names to the following sets of $G$-subsets.
     \begin{itemize}
         \item $\mathrm{IAP}$ is the set of $G$-subsets which
@@ -832,10 +788,10 @@ linear order $(X,<)$.
             satisfy the convexity axiom
             (Definition \ref{convexitydefn}).
         \item $\mathrm{CA}$ is the set of $G$-subsets which
-            satisfy the common ancestor axiom
+            \red{have} the common ancestor \red{property}
             (Definition \ref{CAdefn}).
         \item $\mathrm{REF}$ is the set of $G$-subsets which
-            satisfy the reflection axiom
+            \red{have} the reflection \red{property}
             (Definition \ref{reflectiondefn}).
     \end{itemize}
 \end{definition}
