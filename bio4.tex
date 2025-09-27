@@ -527,6 +527,41 @@ unintended consequence of implying that all organisms are the same species
 axiom avoids this unintended consequence while salvaging much of the combinatorial
 fruit of the naive versions.
 
+\subsection{Specieslike clusters}
+
+\begin{definition}
+\label{specieslikeclusterdefn}
+    A set $S\subseteq G$ is an \emph{IAP/convex-specieslike cluster} (or
+    simply a \emph{specieslike cluster}) if the following conditions hold:
+    \begin{enumerate}
+        \item $S$ is nonempty.
+        \item $S$ is connected.
+        \item $S$ satisfies the identical ancestor point axiom.
+        \item $S$ satisfies the convexity axiom.
+    \end{enumerate}
+\end{definition}
+
+In the next section, we will show that specieslike clusters reduce the
+subjectivity of species definition in a certain technical sense.
+But first: the reader will notice that there are certain degenerate examples
+of specieslike clusters. For any organism $v$, it is easy to check that
+the singleton $\{v\}$ is a specieslike cluster. This is usually undesirable,
+but it \emph{could} be desirable, if in fact $v$ is isolated from the rest
+of $G$ (picture: a novel organism arising from spontaneous biogenesis and
+then immediately dying). This motivates the following definition.
+
+\begin{definition}
+    A specieslike cluster $S$ is \emph{nontrivial} if at least one of the following
+    conditions holds:
+    \begin{enumerate}
+        \item $S$ is infinite.
+        \item $S$ is a connected component of $G$.
+    \end{enumerate}
+\end{definition}
+
+In Section \ref{atomicspeciesexistencethm}, we will prove
+that every organism inhabits some nontrivial specieslike cluster.
+
 \section{Objective Species}
 \label{objectivespeciessection}
 
@@ -534,8 +569,8 @@ The question of how to classify organisms into species seems inherently
 subjective. One could contrive edge-cases where the same organism might get
 classified into very different species depending on certain arbitrary
 choices in the definition of species. In this section, we will show that
-if we constrain species to satisfy the identical ancestor point axiom
-and the convexity axiom, then in a technical
+if we constrain species to \red{be specieslike clusters (as defined in
+Definition \ref{specieslikeclusterdefn})}, then in a technical
 sense, this subjectivity is reduced.
 
 \begin{definition}
@@ -566,6 +601,13 @@ sense, this subjectivity is reduced.
     $\mathrm{gen}(S_1)\triangle \mathrm{gen}(S_2)$ is finite.
 \end{definition}
 
+\red{The statement that their the generator-sets of
+$S_1$ and $S_2$ have finite
+symmetric difference can be informally glossed as
+``$S_1$ and $S_2$ have almost the exact same generator-set''.
+This makes it intuitively clear that $\sim$ is an equivalence
+relation (we leave the formal details to the reader).}
+
 \red{It can be shown that $S_1\sim S_2$ iff there exists some $r\in\mathbb R$
 such that $S_1$ and $S_2$ contain exactly the same organisms born after
 time $r$.}
@@ -573,9 +615,7 @@ time $r$.}
 \begin{theorem}
 \label{objspeciesthm}
     (Objective Species Theorem)
-    Suppose $S_1,S_2\subseteq G$ are infinite and
-    satisfy the identical ancestor point axiom
-    and the convexity axiom.
+    Suppose $S_1,S_2\subseteq G$ are infinite \red{specieslike clusters}.
     If $\mathrm{gen}(S_1)\cap\mathrm{gen}(S_2)$ is infinite
     then $S_1\sim S_2$.
 \end{theorem}
@@ -612,9 +652,10 @@ time $r$.}
 
 Thus, in a sense, the arbitrariness of species classification is
 reduced as long as we require
-species satisfy the identical ancestor point axiom and the convexity axiom.
+species \red{be specieslike clusters (Definition \ref{specieslikeclusterdefn})}.
 If we only care about species up to $\sim$-equivalence classes,
-and if we consider these two axioms
+and if we consider \red{the identical ancestor point axiom and the convexity
+axiom}
 as reasonable assumptions for species,
 then no two distinct species (modulo $\sim$)
 can have significant overlap, except possibly
@@ -624,30 +665,19 @@ can have significant overlap, except possibly
 
 \red{Non-generators play a role analogous to the joint offspring
 of horses and donkeys, namely \emph{mules}. In some biological contexts,
-it is convenient,
-as simplifying assumption, to assume hybrids do not
+it is convenient to assume hybrids do not
 exist. In such contexts, the question inevitably arises: what
 about mules? The standard answer is that mules can be ignored because they are
 sterile. Lemma \ref{generatorisequivalenttonotmule} suggests that
 non-generators are ``sterile'' in a weaker sense, and thus
 ``can be ignored'' in an analogous way. When we ignore them and focus
 solely on generators, Theorem \ref{objspeciesthm} becomes a strong statement
-about objective species: if we demand species satisfy the identical ancestor
-point axiom and convexity, then any two species will have almost no overlap
-or almost total overlap.}
+about objective species: any two nontrivial specieslike clusters have
+almost no overlap or almost total overlap.}
 
-But if we care about the species itself and not just its $\sim$-equivalence
-class, then it remains to choose some representative of
-each $\sim$-equivalence
-class. One natural way to do this would be to choose a maximal or a minimal
-representative of each equivalence class. Unfortunately, one can contrive
-infinite biospheres such that there are $\sim$-equivalence classes without
-maximal elements, or without minimal elements.
-In Section \ref{inclusivespeciessectn}, we will show that if we further
-require that species satisfy
-the common ancestor axiom and the reflection axiom,
-then the resulting $\sim$-equivalence classes always have maximal elements.
-This is not trivial to prove; in the next section, we will develop
+\red{We will show that every organism is a member of some nontrivial
+specieslike cluster.} This is not trivial to prove;
+in the next section, we will develop
 machinery for proving it.
 
 \section{Generic Properties of Organism-Sets}

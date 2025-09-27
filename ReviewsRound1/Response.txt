@@ -320,6 +320,10 @@ Re: Specific remark 8: A better definition of ~:
     be as independent of birthdates as possible (you yourself allude to
     this in the "Overview" of your review).
 
+    I added a paragraph explaining *intuitively* why it's clear that ~ is
+    an equivalence relation (while still explicitly leaving the formal details
+    to the reader).
+
 Re: Specific remark 9: On the existence of a certain alpha:
 
     Since v and w_1 are already fixed, there is no need to use the implicit
