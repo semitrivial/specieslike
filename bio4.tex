@@ -1130,27 +1130,36 @@ and \ref{downwardgenericityresultslemma} are as strong as possible.
     but $S=\cap_\alpha S_\alpha=\{v_1\}\not\in\mathrm{REF}$.
 \end{proof}
 
-\section{Atomic species}
+\section{Every organism inhabits a nontrivial specieslike cluster}
 \label{inclusivespeciessectn}
 
-One important desideratum of species is that every organism should belong to
-a species. From Section \ref{objectivespeciessection} we know that if we
-require species to satisfy the identical ancestor point axiom and the
-convexity axiom
-then this determines species,
-in the sense that if any two species have infinite overlap
-of \red{generators}, then those two species
-are the same modulo $\sim$.
-It remains to choose particular $\sim$-equivalence classes, and we
-will do so by choosing them as large as possible, but in order to prove such
-maximal equivalence classes exist, we need to further require
-the common ancestor axiom and the reflection axiom.
-We will show that the species thus obtained satisfy the desideratum that
-every organism inhabits some such species.
+\red{To prove that nontrivial specieslike clusters
+exhaust all of $G$, we will actually prove what is essentially a stronger
+result: that every organism inhabits a maximal set in
+$\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{CA}\cap\mathrm{REF}$.
+The promised result will follow from this as a corollary.}
+
+% One important desideratum of species is that every organism should belong to
+% a species. From Section \ref{objectivespeciessection} we know that if we
+% require species to satisfy the identical ancestor point axiom and the
+% convexity axiom
+% then this determines species,
+% in the sense that if any two species have infinite overlap
+% of \red{generators}, then those two species
+% are the same modulo $\sim$.
+% It remains to choose particular $\sim$-equivalence classes, and we
+% will do so by choosing them as large as possible, but in order to prove such
+% maximal equivalence classes exist, we need to further require
+% the common ancestor axiom and the reflection axiom.
+% We will show that the species thus obtained satisfy the desideratum that
+% every organism inhabits some such species.
 
 \begin{definition}
 \label{atomicspeciesdefn}
-    By an \emph{atomic species} we mean a nonempty subset $S$ of $G$
+    By a
+    \red{$\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{CA}\cap\mathrm{REF}$-maximal
+    set}
+    we mean a nonempty subset $S$ of $G$
     such that:
     \begin{enumerate}
         \item
@@ -1166,30 +1175,12 @@ every organism inhabits some such species.
     \end{enumerate}
 \end{definition}
 
-\red{We will shortly prove that every organism inhabits an atomic species.
-        First, a note about the terminology. As we mentioned above, ``species'' might
-        not be the best word; we use it in its sense of minimum taxon (as opposed to
-        ``genus'', ``family'', etc.), and any relation to morphological species is
-        coincidental. In fact, if a population exists indefinitely without ever
-        splitting, then over millions of years its members might change
-        so drastically as to exhibit multiple distinct morphological
-        species\footnote{\red{Each of these morphological species, except
-        the final one (if any), would, presumably, be finite, and thus, in a
-        sense, negligible. Without appealing to arbitrary cutoffs, the act
-        of pointing to two separate moments in time and saying, ``these
-        organisms look different, we must have different species,'' seems just
-        as arbitrary as pointing to two separate organisms (each of which might
-        itself be a population of individual X-chromosomes) and saying the
-        same thing.}}, whereas
-        according to Definition 10, they exhibit only one atomic species. This
-        highlights once more the strictly genealogical nature of $G$: morphology
-        is not represented in a mathematical graph, so if the population never
-        splits apart, there seems to be no hope of delineating morphological
-        speciation within it, without departing from the language of $G$.}
-
 \begin{theorem}
 \label{atomicspeciesexistencethm}
-    For every $v\in G$, there is an atomic species containing $v$.
+    For every $v\in G$, there is a
+    \red{$\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{CA}\cap\mathrm{REF}$-maximal
+    set}
+    containing $v$.
 \end{theorem}
 
 \begin{proof}
@@ -1202,9 +1193,6 @@ every organism inhabits some such species.
     then the theorem is immediate by
     Theorem \ref{abstractspeciesexistencetheorem} (part 1).
     Exhibiting such an $S$ is surprisingly nontrivial in general.
-    If $v$ has only finitely many descendants,
-    then it is easy to show that $\{v\}\in\mathcal T$.
-    But assume $v$ has infinitely many descendants.
 
     Let $v^*$ be the set of those $G$-subsets $S$ such that
     $v$ is the common ancestor of $S$ (in other words,
@@ -1264,7 +1252,7 @@ every organism inhabits some such species.
 
     The convexity axiom and the inclusion of $v$ as common ancestor
     are straightforward.
-    For the reflection axiom, it is easy \red{to prove} that
+    For the reflection \red{property}, it is easy \red{to prove} that
     every vertex in $T$ has infinitely many descendants in \red{$Q$}.
 
     Claim 5: $T\subseteq S$. This follows by the definition of $T$ and
