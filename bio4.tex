@@ -675,10 +675,21 @@ solely on generators, Theorem \ref{objspeciesthm} becomes a strong statement
 about objective species: any two nontrivial specieslike clusters have
 almost no overlap or almost total overlap.}
 
-\red{We will show that every organism is a member of some nontrivial
-specieslike cluster.} This is not trivial to prove;
-in the next section, we will develop
-machinery for proving it.
+In Section \ref{bookmark}, we will prove the following theorem, which shows
+states that every organism inhabits a nontrivial specieslike cluster, except
+possibly some organisms who are prevented from doing so by virtue of inhabiting
+a particularly sterile part of the genealogical network.
+
+\begin{theorem}
+\label{revisedmainthm}
+    Let $v$ be any organism. Assume at least one of the following
+    conditions holds:
+    \begin{enumerate}
+        \item $v$ has infinitely many descendants.
+        \item $v$ has some ancestor who has infinitely many descendants.
+    \end{enumerate}
+    Then there exists an infinite specieslike cluster $S$ such that $v\in S$.
+\end{theorem}
 
 \section{Generic Properties of Organism-Sets}
 \label{genericitysection}
@@ -1268,9 +1279,51 @@ a set of organisms which is (i) infinite, (ii) ancestrally closed (i.e., it cont
 every ancestor of every member of itself), and (iii) minimal with respect to
 (i) and (ii).}}.}
 
+We are finally ready to prove Theorem \ref{revisedmainthm}.
+Recall that the theorem says that if an organism $v$ either has infinitely
+many descendants, or has some ancestor who has infinitely many descendants,
+or both, then $v$ inhabits some infinite specieslike cluster.
+
+\begin{proof}[Proof of Theorem \ref{revisedmainthm}]
+    Let $v$ be an organism satisfying at least one of the two conditions
+    of the theorem.
+
+    Case 1: $v$ has infinitely many descendants.
+    By Theorem \ref{atomicspeciesexistencethm}, $v\in S$ for some
+    \red{$\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{CA}\cap\mathrm{REF}$-maximal
+    set $S$. By the reflection property of $S$, $v$ has infinitely many
+    descendants in $S$. Thus $S$ is infinite, proving the theorem.
+
+    Case 2: $v$ has some ancestor $w$ who has infinitely many descendants.
+    Then there is a sequence $v_1,v_2,\ldots,v_n$ such that $v_1=v$, $v_n=w$,
+    and each $v_{i+1}$ is a parent of $v_i$. Let $k\leq n$ be minimum such
+    that $v_k$ has infinitely many descendants (so $k>1$).
+    As in Case 1, $v_k$ inhabits some infinite specieslike cluster $S_0$.
+    If $v\in S_0$ then we are done; assume not.
+
+    Let $S$ consist of $S_0\cup\{v\}$ along with all organisms $u$
+    such that $u$ is an ancestor of $v$ and $u$ has an ancestor in $S_0$.
+    It is straightforward to show $S$ satisfies the convexity axiom.
+    Since $v$ has only finitely many ancestors, $S\backslash S_0$ is
+    finite. To see $S$ satisfies the IAP axiom, assume otherwise. Then there
+    is some $u\in S$ such that $u$ has infinitely many descendants in $S$ and
+    infinitely many non-descendants in $S$. If $u\in S\backslash S_0$ then
+    $u$ can have no descendants in $S_0$ (because that would force $u\in S_0$
+    by the convexity of $S_0$), so $u$ would have to have infinitely many
+    descendants in the finite set $S\backslash S_0$, absurd. So $u\in S_0$.
+    Since $S_0$ satisfies the IAP axiom, either the infinitely many
+    descendants of $u$ in $S$ are in $S\backslash S_0$, or the infinitely many
+    non-descendants of $u$ in $S$ are in $S\backslash S_0$ (or both); but again,
+    either possibility is absurd since $S\backslash S_0$ is finite.
+    Thus $S$ satisfies the IAP property, $S$ is an infinite specieslike
+    cluster containing $v$, and the theorem is proved.
+\end{proof}
+
 \begin{example}
 \label{atomicspeciesexample}
-    \red{Here are a few examples of atomic species.}
+    \red{Here are a few examples of
+    $\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{CA}\cap\mathrm{REF}$-maximal
+    sets.}
     \begin{enumerate}
         \item
         \red{(No splits; see Figure \ref{example1figure})
@@ -1278,9 +1331,11 @@ every ancestor of every member of itself), and (iii) minimal with respect to
         into sets $G_1,G_2,\ldots$ (thought of as \emph{generations}),
         each $G_i$ consisting of organisms $v_{i,1},\ldots,v_{i,k}$ (where
         $k$ is fixed), with an edge directed from $v_{i,p}$ to $v_{j,q}$ iff
-        $j=i+1$ and $|p-q|\leq1$. Then $G$ contains exactly $k$ atomic species,
+        $j=i+1$ and $|p-q|\leq1$. Then $G$ contains exactly $k$
+        $\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{CA}\cap\mathrm{REF}$-maximal
+        sets,
         each consisting of $v_{1,\ell}$ and all descendants of $v_{1,\ell}$
-        (for $\ell\in\{1,\ldots,k\}$). These $k$ atomic species are all
+        (for $\ell\in\{1,\ldots,k\}$). These $k$ sets are all
         mutually equivalent modulo the equivalence relation $\sim$ of
         Section \ref{objectivespeciessection}.}
         \item
@@ -1289,19 +1344,24 @@ every ancestor of every member of itself), and (iii) minimal with respect to
         Suppose $G$ has a common ancestor, and, after a certain time,
         permanently splits in two (with a two-way permanent split),
         and each sub-branch has its own common ancestor. Assuming no
-        further splitting occurs, then $G$ will contain one atomic species
-        for each branch. Both of these atomic species will also contain the
-        biosphere pre-split. The fact that the pre-split organisms inhabit
+        further splitting occurs, then $G$ will contain
+        $\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{CA}\cap\mathrm{REF}$-maximal
+        set
+        for each branch. Both of these sets will also contain
+        all organisms born before the split.
+        The fact that the pre-split organisms inhabit
         both species simultaneously does not violate the Objective Species
         Theorem, because there are only finitely many such organisms.}
         \item
         \red{(A single one-way permanent split;
         see Figure \ref{example2figure}, right)
         Let $G$ be as in the previous example, except that the split in
-        question is one-way instead of two-way. Then the atomic species will
+        question is one-way instead of two-way. Then the
+        $\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{CA}\cap\mathrm{REF}$-maximal
+        sets will
         be as in the previous example, except for the species corresponding
         to the branch receiving incoming arrows from the opposite branch.
-        This species does \emph{not} contain pre-split organisms, because
+        This set does \emph{not} contain pre-split organisms, because
         if it did, the convexity axiom would force it to also include vertices
         from the opposite branch, which would violate the identical ancestor
         point axiom.}
@@ -1311,7 +1371,9 @@ every ancestor of every member of itself), and (iii) minimal with respect to
         both one- and two-way
         permanent splits---including splits nested inside the
         branches of other splits---and
-        corresponding atomic species.}
+        corresponding
+        $\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{CA}\cap\mathrm{REF}$-maximal
+        sets.}
         \item
         \red{(Another type of one-way permanent split)
         Figure \ref{example5figure} shows an infinite biosphere $G$ with
@@ -1320,14 +1382,18 @@ every ancestor of every member of itself), and (iii) minimal with respect to
         inner population, which children do not initially have any parents
         from the middle population, but proceed to reproduce with their
         middle-population contemporaries. The figure also shows seven of
-        the infinitely many resulting atomic species. Each child contributed to
+        the infinitely many resulting
+        $\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{CA}\cap\mathrm{REF}$-maximal
+        sets. Each child contributed to
         the middle population by the two outer populations is necessarily
-        the common ancestor of its own atomic species (it cannot share
-        an atomic species with either of its parents, lest that species
+        the common ancestor of its own such set (it cannot share
+        such a set with either of its parents, lest that set
         would include infinitely many members from all three
-        populations---by the convexity and reflection axioms---which would
+        populations---by the convexity axiom and reflection property---which would
         violate the identical ancestor point axiom). Modulo $\sim$, there
-        are only three equivalence classes of atomic species.}
+        are only three equivalence classes of
+        $\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{CA}\cap\mathrm{REF}$-maximal
+        sets.}
     \end{enumerate}
 \end{example}
 
@@ -1335,7 +1401,9 @@ every ancestor of every member of itself), and (iii) minimal with respect to
     \begin{center}
         \includegraphics[scale=0.5]{example1.pdf}
     \end{center}
-    \caption{Three atomic species, all equivalent (in the sense of
+    \caption{Three
+    $\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{CA}\cap\mathrm{REF}$-maximal
+    sets, all equivalent (in the sense of
     Definition \ref{simequivalencerelndefn}), in the simple infinite biosphere of
     Example \ref{atomicspeciesexample} part 2 with $k=3$.}
     \label{example1figure}
@@ -1346,9 +1414,11 @@ every ancestor of every member of itself), and (iii) minimal with respect to
         \includegraphics[scale=0.5]{example2.pdf}
     \end{center}
     \caption{Left: an infinite biosphere consisting of a single two-way
-    permanent split, and the two corresponding atomic species.
+    permanent split, and the two corresponding
+    $\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{CA}\cap\mathrm{REF}$-maximal sets.
     Right: an infinite biosphere consisting of a single one-way permanent
-    split, and the two corresponding atomic species.}
+    split, and the two corresponding
+    $\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{CA}\cap\mathrm{REF}$-maximal sets.}
     \label{example2figure}
 \end{figure}
 
@@ -1358,7 +1428,9 @@ every ancestor of every member of itself), and (iii) minimal with respect to
     \end{center}
     \caption{An infinite biosphere with various permanent splits
     (both one- and two-way), some of which are nested within others;
-    and the five corresponding atomic species.}
+    and the five corresponding
+    $\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{CA}\cap\mathrm{REF}$-maximal
+    sets.}
     \label{example4figure}
 \end{figure}
 
@@ -1371,48 +1443,45 @@ every ancestor of every member of itself), and (iii) minimal with respect to
     populations periodically contribute children to the inner
     population, which children have no parents from the inner
     population. Right: Seven of the infinitely many resulting
-    atomic species (but modulo $\sim$, there are only three
-    equivalence classes of species).}
+    $\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{CA}\cap\mathrm{REF}$-maximal
+    sets (but modulo $\sim$, there are only three
+    equivalence classes thereof).}
     \label{example5figure}
 \end{figure}
 
 \red{It can be shown that
-the set of atomic species in $G$ (and the set of $\sim$-equivalence classes)
+the set of specieslike clusters in $G$ (and the set of $\sim$-equivalence classes
+thereof)
 can be any positive integer
 or can be countably or uncountably infinite.}
 
 \red{Finally, we give examples to show that Theorem \ref{atomicspeciesexistencethm}
 would fail if any one of $\mathrm{REF}$, $\mathrm{CA}$, or $\mathrm{CONV}$
-were removed from the definition of atomic species.
+were removed from Definition \ref{atomicspeciesdefn}.
 The theorem would be trivially true but useless
 if $\mathrm{IAP}$ were removed
-(for then the atomic species would be precisely the clades of
-parentless organisms).
-It is possible that
-a version of Theorem \ref{atomicspeciesexistencethm} is true with some different
-set of axioms, but we have not yet managed to prove a version of the theorem
-with a set of axioms fundamentally different
-than $\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{CA}\cap\mathrm{REF}$.}
+(for then the maximal sets would be precisely the clades of
+parentless organisms).}
 
 \begin{example}
     \red{(Necessity of the axioms)}
     \begin{itemize}
         \item
         \red{Call a set $S\subseteq G$ an
-        \emph{$\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{CA}$-species}
+        \emph{$\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{CA}$-maximal set}
         if $S$ is a maximal element of
         $\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{CA}$.
         If $G$ is as in Figure \ref{negativefigure} part a,
         then $v_1$ is not a member of
-        any $\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{CA}$-species.}
+        any $\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{CA}$-maximal set.}
         \item
         \red{Call a set $S\subseteq G$ an
-        \emph{$\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{REF}$-species}
+        \emph{$\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{REF}$-maximal set}
         if $S$ is a maximal element of
         $\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{REF}$.
         If $G$ is as in Figure \ref{negativefigure} part b,
         then $v_1$ is not a member of any
-        $\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{REF}$-species.
+        $\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{REF}$-maximal set.
         Alternatively, for a slightly more biologically plausible
         infinite biosphere (not involving infinitely many parentless
         organisms),
@@ -1420,12 +1489,12 @@ than $\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{CA}\cap\mathrm{REF}$.}
         Figure \ref{example5figure}.}
         \item
         \red{Call a set $S\subseteq G$ an
-        \emph{$\mathrm{IAP}\cap\mathrm{CA}\cap\mathrm{REF}$-species}
+        \emph{$\mathrm{IAP}\cap\mathrm{CA}\cap\mathrm{REF}$-maximal set}
         if $S$ is a maximal element of
         $\mathrm{IAP}\cap\mathrm{CA}\cap\mathrm{REF}$.
         If $G$ is as in Figure \ref{negativefigure} part c,
         then $v_2$ is not a member of any
-        $\mathrm{IAP}\cap\mathrm{CA}\cap\mathrm{REF}$-species.}
+        $\mathrm{IAP}\cap\mathrm{CA}\cap\mathrm{REF}$-maximal set.}
     \end{itemize}
 \end{example}
 
