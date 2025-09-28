@@ -124,8 +124,8 @@ The layout of the paper is as follows.
     the \emph{identical ancestor point axiom}
     (motivated by identical ancestor points) \red{and}
     the \emph{convexity axiom}\red{.}
-    \red{We define \emph{specieslike clusters} to be sets of organisms satisfying
-    both axioms.}
+    \red{We define \emph{specieslike clusters} to be connected
+    sets of organisms satisfying both axioms.}
     % \item
     % In Section \ref{iapsection} we discuss the identical ancestor point property.
     %We also discuss its relationship to the so-called Knight-Darwin Law.
@@ -534,7 +534,6 @@ fruit of the naive versions.
     A set $S\subseteq G$ is an \emph{IAP/convex-specieslike cluster} (or
     simply a \emph{specieslike cluster}) if the following conditions hold:
     \begin{enumerate}
-        \item $S$ is nonempty.
         \item $S$ is connected.
         \item $S$ satisfies the identical ancestor point axiom.
         \item $S$ satisfies the convexity axiom.
@@ -1613,16 +1612,22 @@ as a law which species should satisfy (the mathematical results in the
 paper are true whether or not species really do satisfy this axiom, or even
 whether or not species exist at all).
 
-After reducing subjectivity modulo equivalence relation, there still remains
-the question of how to select a representative from each equivalence class.
-One systematic solution would be to take representatives as large as possible,
-but a priori there is no guarantee such maximal representatives exist.
-We establish a general framework for proving existence of maximal
-representatives (Section \ref{genericitysection}) subject to various
+\red{By a \emph{specieslike cluster} we mean a connected
+set of organisms satisfying
+the identical ancestor point axiom and the convexity axiom.
+Some specieslike clusters are trivial (for example, singletons), and some
+organisms, by the nature of their position in the genealogical network,
+can only inhabit trivial specieslike clusters (for example, organisms that
+arise spontaneously from biogenesis and immediately die). But in
+Theorem \ref{revisedmainthm}, we provide weak sufficient conditions for
+an organism to inhabit a nontrivial specieslike cluster.
+In order to prove this, w}e
+establish a general framework for proving existence of maximal
+\red{specieslike clusters} (Section \ref{genericitysection}) subject to various
 constraints. Finally, we show that one particular choice of constraints
-not only guarantees existence of maximal representatives, but has the
+not only guarantees existence of maximal \red{specieslike clusters}, but has the
 additional desirable property that every organism inhabits some such
-representative (Section \ref{inclusivespeciessectn}).
+\red{specieslike cluster} (\red{Theorem \ref{atomicspeciesexistencethm}}).
 
 \section*{Data availability statement}
 
