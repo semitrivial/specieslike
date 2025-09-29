@@ -374,3 +374,10 @@ Re: Specific remarks 15-18: Some remarks on now-deleted sections
 
     In the abstract: changed "another less controversial axiom" to "a convexity axiom".
 
+    Changed "homo sapiens" to "Homo sapiens".
+
+    Changed one instance of "Wright-Fisher population" to "two-parent variation
+    of the Wright-Fisher population".
+
+    Slight rewording of the Socrates-Alcibiades-Zeus remark to make a confusing
+    nuance there less confusing.

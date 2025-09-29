@@ -29,7 +29,7 @@
 
 \begin{document}
 
-\title[Specieslike Clusters]{Specieslike clusters based on the identical ancestor point}
+\title[Specieslike clusters]{Specieslike clusters based on the identical ancestor point}
 
 \author{Samuel Alexander\thanks{U.S.\ Securities and Exchange Commission.
 samuelallenalexander@gmail.com. ORCID: 0000-0002-7930-110X}}
@@ -69,7 +69,7 @@ probably within the past ten thousand years, there was a point at which
 every living human was either a common ancestor or a common non-ancestor
 of all humans alive today; the most recent such time is called the
 identical ancestor point \cite{rohde2004modelling} (implicitly: for
-\emph{homo sapiens} as of the date of that paper's publication).
+\emph{\red{H}omo sapiens} as of the date of that paper's publication).
 
 Chang suggested, in \cite{chang1999recent}
 and \cite{changreply}, that this identical ancestor point could
@@ -86,9 +86,11 @@ We show that the identical ancestor point axiom plus a certain weak
 convexity axiom already uniquely determine species up to a certain
 equivalence relation. \red{Connected sets which satisfy these two axioms,
 we call \emph{specieslike clusters}. We call a specieslike cluster
-\emph{nontrivial} if it is infinite or it is a connected
-component of the genealogical network. We show that every organism is
-a member of a nontrivial specieslike cluster.}
+\emph{nontrivial} if it is infinite. In Theorem \ref{revisedmainthm}, we
+give weak sufficient conditions for an organism to inhabit some
+nontrivial specieslike cluster. Namely: if an organism has infinitely
+many descendants, or if it has some ancestor who has infinitely many
+descendants, then it belongs to some nontrivial specieslike cluster.}
 
 Given only the birthdates and parent-child relationships of a set of organisms
 (a directed graph where edges are directed from parents to children and every
@@ -204,7 +206,7 @@ such that each $v_i$
 is a parent of $v_{i+1}$. By abuse of notation, we will write $v\in G$ to
 indicate that $v$ is a vertex of $G$, and we will write $S\subseteq G$ (and call
 $S$ a \emph{subset} of $G$) if $S$ is a subset of the set of vertices of $G$
-\red{(we consider such an $S$ also as a graph, with the same edges between its
+\red{(we consider such an $S$ to also be a graph, with the same edges between its
 vertices as in $G$)}.
 
 \begin{definition}
@@ -254,7 +256,10 @@ axiom derived from the idea of identical ancestor points.
 
 \red{One key aspect of a species, identified by
 Hennig \cite{hennig1999phylogenetic}, is that a species should not
-permanently split. But Hennig did not attempt to formally explain
+\red{split} \red{(Kornet later pointed out \cite{kornet1993permanent}
+that a species can
+temporarily split, and presumably Hennig was talking about
+permanent splits)}. But Hennig did not attempt to formally explain
 what is meant by this. The following axiom serves as a strong
 formalization of lack of permanent splits (for if a species permanently
 split into two pieces, an organism could inhabit one of the two pieces
@@ -288,7 +293,8 @@ might satisfy the axiom.
 \textit{First informal argument.}
 This first argument, based on identical ancestor points, is what originally
 motivated us to formulate the axiom.
-Assuming a Wright-Fisher population model with population size
+Assuming a \red{two-parent variation of the}
+Wright-Fisher population model with population size
 $n\gg 1$, Chang showed \cite{chang1999recent} that probably
 every individual at least $1.77\log_2(n)$ generations before the current
 generation is either a common ancestor of the current generation or a common
@@ -320,8 +326,8 @@ it has some amusing implications. For example,
 Plato reports \cite{alcibiades} that Socrates claimed to be a descendant
 of Daedalus (and thus allegedly Zeus) in response to Alcibiades claiming
 to be a descendant of Eurysaces (and thus allegedly Zeus).
-But if all Zeus's minimal-birthdate human descendants predate the
-500 BCE \emph{homo sapiens} identical ancestor point,
+But \red{if Zeus stopped fathering new human children before} the
+500 BCE \emph{\red{H}omo sapiens} identical ancestor point,
 and if at least one human in Socrates' time was a descendant of Zeus,
 then \emph{every} human in Socrates' time was a descendant of Zeus.
 Perhaps Socrates was trying to hint at the idea of the identical ancestor point.
@@ -376,10 +382,10 @@ According to Hennig, \red{splits} induce speciation
 pointed out that these splits should be permanent)}.
 But it is absurd for speciation to occur in $S$, since $S$ itself
 is a species. To be sure, it is a little unclear whether Hennig would include
-``one-way'' permanent splits as permanent splits; the example graphs he depicts
+``one-way'' permanent splits as \red{splits}; the example graphs he depicts
 all involve two-way splits\footnote{\red{Hennig
 does not give a rigorous mathematical
-definition of what it means for a network to have or not have a permanent
+definition of what it means for a network to have or not have a
 split. One could
 propose the identical ancestor point axiom as a rigorous
 definition of what it means for $S$ to not have a permanent split.}}.
@@ -540,22 +546,19 @@ fruit of the naive versions.
     \end{enumerate}
 \end{definition}
 
-In the next section, we will show that specieslike clusters reduce the
+\red{In the next section, we will show that specieslike clusters reduce the
 subjectivity of species definition in a certain technical sense.
 But first: the reader will notice that there are certain degenerate examples
 of specieslike clusters. For any organism $v$, it is easy to check that
 the singleton $\{v\}$ is a specieslike cluster. This is usually undesirable,
 but it \emph{could} be desirable, if in fact $v$ is isolated from the rest
 of $G$ (picture: a novel organism arising from spontaneous biogenesis and
-then immediately dying). This motivates the following definition.
+then immediately dying). This motivates the following definition.}
 
 \begin{definition}
-    A specieslike cluster $S$ is \emph{nontrivial} if at least one of the following
-    conditions holds:
-    \begin{enumerate}
-        \item $S$ is infinite.
-        \item $S$ is a connected component of $G$.
-    \end{enumerate}
+    \red{
+    A specieslike cluster $S$ is \emph{trivial} if it is finite. Otherwise,
+    it is \emph{nontrivial}.}
 \end{definition}
 
 In Section \ref{atomicspeciesexistencethm}, we will prove
@@ -600,7 +603,7 @@ sense, this subjectivity is reduced.
     $\mathrm{gen}(S_1)\triangle \mathrm{gen}(S_2)$ is finite.
 \end{definition}
 
-\red{The statement that their the generator-sets of
+\red{The statement that the generator-sets of
 $S_1$ and $S_2$ have finite
 symmetric difference can be informally glossed as
 ``$S_1$ and $S_2$ have almost the exact same generator-set''.
@@ -614,7 +617,7 @@ time $r$.}
 \begin{theorem}
 \label{objspeciesthm}
     (Objective Species Theorem)
-    Suppose $S_1,S_2\subseteq G$ are infinite \red{specieslike clusters}.
+    Suppose $S_1,S_2\subseteq G$ are \red{nontrivial specieslike clusters}.
     If $\mathrm{gen}(S_1)\cap\mathrm{gen}(S_2)$ is infinite
     then $S_1\sim S_2$.
 \end{theorem}
@@ -656,7 +659,7 @@ If we only care about species up to $\sim$-equivalence classes,
 and if we consider \red{the identical ancestor point axiom and the convexity
 axiom}
 as reasonable assumptions for species,
-then no two distinct species (modulo $\sim$)
+then no two distinct \red{nontrivial} species (modulo $\sim$)
 can have significant overlap, except possibly
 \red{for non-generators.}
 % (as in the case of
@@ -674,28 +677,28 @@ solely on generators, Theorem \ref{objspeciesthm} becomes a strong statement
 about objective species: any two nontrivial specieslike clusters have
 almost no overlap or almost total overlap.}
 
-In Section \ref{inclusivespeciessectn},
-we will prove the following theorem, which shows
+\red{In Section \ref{inclusivespeciessectn},
+we will prove the following theorem, which
 states that every organism inhabits a nontrivial specieslike cluster, except
 possibly some organisms who are prevented from doing so by virtue of inhabiting
-a particularly sterile part of the genealogical network.
+a particularly sterile part of the genealogical network.}
 
 \begin{theorem}
 \label{revisedmainthm}
-    Let $v$ be any organism. Assume at least one of the following
+    \red{Let $v$ be any organism. Assume at least one of the following
     conditions holds:
     \begin{enumerate}
         \item $v$ has infinitely many descendants.
         \item $v$ has some ancestor who has infinitely many descendants.
     \end{enumerate}
-    Then there exists an infinite specieslike cluster $S$ such that $v\in S$.
+    Then there exists a nontrivial specieslike cluster $S$ such that $v\in S$.}
 \end{theorem}
 
 \section{Generic Properties of Organism-Sets}
 \label{genericitysection}
 
-\red{Toward the goal of showing that every organism inhabits a
-nontrivial specieslike cluster, w}e will develop a general framework for
+\red{Toward the goal of proving Theorem \ref{revisedmainthm},
+w}e will develop a general framework for
 guaranteeing maxima or minima of $\sim$-equivalence classes.
 We will define notions of \emph{upward genericity} and \emph{downward genericity}
 of sets of $G$-subsets.
@@ -1141,14 +1144,13 @@ and \ref{downwardgenericityresultslemma} are as strong as possible.
     but $S=\cap_\alpha S_\alpha=\{v_1\}\not\in\mathrm{REF}$.
 \end{proof}
 
-\section{Every organism inhabits a nontrivial specieslike cluster}
+\section{Proof of Theorem \ref{revisedmainthm}}
 \label{inclusivespeciessectn}
 
-\red{To prove that nontrivial specieslike clusters
-exhaust all of $G$, we will actually prove what is essentially a stronger
+\red{To prove Theorem \ref{revisedmainthm},
+we will first prove a different
 result: that every organism inhabits a maximal set in
-$\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{CA}\cap\mathrm{REF}$.
-The promised result will follow from this as a corollary.}
+$\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{CA}\cap\mathrm{REF}$.}
 
 % One important desideratum of species is that every organism should belong to
 % a species. From Section \ref{objectivespeciessection} we know that if we
@@ -1167,7 +1169,7 @@ The promised result will follow from this as a corollary.}
 
 \begin{definition}
 \label{atomicspeciesdefn}
-    By a
+    By an
     \red{$\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{CA}\cap\mathrm{REF}$-maximal
     set}
     we mean a nonempty subset $S$ of $G$
@@ -1186,9 +1188,29 @@ The promised result will follow from this as a corollary.}
     \end{enumerate}
 \end{definition}
 
+\red{One could in fact consider
+    $\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{CA}\cap\mathrm{REF}$-maximal
+    sets to be species, thereby obtaining an abstract, formal species
+    notion. In fact by the following theorem, this would
+    be a major improvement
+over our earlier attempt, in \cite{alexander2013infinite}, to apply infinitary combinatorics to species definition\footnote{\red{There, we defined an \emph{infinitary species} to be
+a set of organisms which is (i) infinite, (ii) ancestrally closed (i.e., it contains
+every ancestor of every member of itself), and (iii) minimal with respect to
+(i) and (ii).}}.
+If we did this, we would suffer the following unintended consequence:
+all of our nonhuman ancestors would be included in the human species.
+Mathematically, this flaw is negligible, since the set
+of our nonhuman ancestors is finite. Nevertheless, biologists might
+still consider this flaw fatal. Thus, it might be more appropriate
+to consider
+$\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{CA}\cap\mathrm{REF}$-maximal
+sets to be chains of species.
+For now, we choose to avoid such controversies, focusing instead on
+specieslike clusters.}
+
 \begin{theorem}
 \label{atomicspeciesexistencethm}
-    For every $v\in G$, there is a
+    For every $v\in G$, there is an
     \red{$\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{CA}\cap\mathrm{REF}$-maximal
     set}
     containing $v$.
@@ -1273,19 +1295,13 @@ The promised result will follow from this as a corollary.}
     descendants of $v'$, together contradict the minimality of $S$. Absurd.
 \end{proof}
 
-\red{Theorem \ref{atomicspeciesexistencethm} represents a major improvement
-over our earlier attempt, in \cite{alexander2013infinite}, to apply infinitary combinatorics to species definition\footnote{\red{There, we defined an \emph{infinitary species} to be
-a set of organisms which is (i) infinite, (ii) ancestrally closed (i.e., it contains
-every ancestor of every member of itself), and (iii) minimal with respect to
-(i) and (ii).}}.}
-
-We are finally ready to prove Theorem \ref{revisedmainthm}.
+\red{We are finally ready to prove Theorem \ref{revisedmainthm}.
 Recall that the theorem says that if an organism $v$ either has infinitely
 many descendants, or has some ancestor who has infinitely many descendants,
-or both, then $v$ inhabits some infinite specieslike cluster.
+or both, then $v$ inhabits some nontrivial specieslike cluster.}
 
 \begin{proof}[Proof of Theorem \ref{revisedmainthm}]
-    Let $v$ be an organism satisfying at least one of the two conditions
+    \red{Let $v$ be an organism satisfying at least one of the two conditions
     of the theorem.
 
     Case 1: $v$ has infinitely many descendants.
@@ -1316,7 +1332,7 @@ or both, then $v$ inhabits some infinite specieslike cluster.
     non-descendants of $u$ in $S$ are in $S\backslash S_0$ (or both); but again,
     either possibility is absurd since $S\backslash S_0$ is finite.
     Thus $S$ satisfies the IAP property, $S$ is an infinite specieslike
-    cluster containing $v$, and the theorem is proved.
+    cluster containing $v$, and the theorem is proved.}
 \end{proof}
 
 \begin{example}
