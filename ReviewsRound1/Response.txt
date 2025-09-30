@@ -1,18 +1,30 @@
+Because reviewers objected to the usage of the term "species", I have opted to
+focus instead on what I call "specieslike clusters", namely, connected sets of
+organisms satisfying the IAP and CONV axioms. The paper has thus been retitled
+to "Specieslike clusters based on identical ancestor points". The main theorem
+of the original submission is now demoted to a utility theorem used to prove
+the new main theorem, namely: sufficient conditions to ensure an organism inhabits
+a nontrivial specieslike cluster (where "nontrivial" means "infinite"). The CA
+and REF "axioms" have been demoted to "properties", no longer considered desirable
+for their own sake but rather tools used to prove the aforementioned theorem.
+Despite these large narrative changes, the actual mathematics has changed
+very little.
+
 ==== Response to JOMB-review ====
 
 Re: Relationship to previous work of the author:
 
-    Thank you. I have added a sentence in Section 6, after the proof
-    that every organisms inhabits an atomic species, mentioning that said theorem
-    represents a major improvement over the previous attempt; and a footnote is
-    attached to this sentence, with the definition of infinitary species. Much
-    more could be said, but I wanted to avoid distracting the reader too much.
+    Thank you. I have added a sentence in Section 6, after the definition of
+    IAP-CONV-CA-REF-maximal sets (previously called atomic species),
+    mentioning that these
+    represent a major improvement over the previous attempt; and a footnote is
+    attached to this sentence, with the definition of infinitary species.
 
 Re: Why IAP?
 
     I have inserted a paragraph before the definition of the identical ancestor
     point axiom, pointing out that the axiom can be considered to be a strong
-    formalization of Hennig's "no permanent splits" criterion, exactly as you
+    formalization of Hennig's "no splits" criterion, exactly as you
     suggested.
 
 Re: Examples and "exercises":
@@ -33,9 +45,9 @@ Re: Examples and "exercises":
 
 Re: Uncountably many atomic species?
 
-    I've added a note after the above-mentioned examples that one of the examples
-    shows that, depending on the infinite biosphere G, the number of atomic
-    species (or ~-equivalence classes thereof) can be any positive integer,
+    I've added a note after the above-mentioned examples that, depending on
+    the infinite biosphere G, the number of specieslike clusters
+    (or ~-equivalence classes thereof) can be any positive integer,
     or can be countably or uncountably infinite.
 
 Re: Demoting the common ancestor axiom to "convention":
@@ -43,8 +55,7 @@ Re: Demoting the common ancestor axiom to "convention":
     Upon further thought (and another look at the literature), I've come to
     agree with you completely. I have demoted the CA axiom to a "property",
     no longer implied to be an inherent property of species nor to be
-    desirable for its own sake: it is nothing but a tool needed to prove
-    that every organism inhabits a nontrivial specieslike cluster.
+    desirable for its own sake.
 
 Re: one could ask whether maximal sets satisfying only the other three
  axioms would necessarily exist for every organism, and providing a
@@ -53,21 +64,20 @@ Re: one could ask whether maximal sets satisfying only the other three
     I have added examples (Example 12) at the end of Section 6, showing that
     Theorem 10 fails if any of CONV, CA, or REF is dropped. I point out in
     the preamble before Example 12 that Theorem 10 would be trivially true
-    but useless if IAP were dropped (then atomic species would be exactly
-    the clades of parentless organisms).
+    but useless if IAP were dropped (then the maximal sets in question would
+    be exactly the clades of parentless organisms).
 
 Re: This ("a finite set of organisms is an atomic species if and only if it
  is a connected component of G") did not seem right to me:
 
     Thanks for catching that, you're right, that was a dumb mistake on my
-    part. I modified that subsection and weakened the claim to:
-    "It can be shown that if an atomic species is finite, then
-    it is contained in a finite connected component of G".
+    part. The section in question has been deleted since the paper no longer
+    claims to introduce a new species concept.
 
 Re: "higher-order mules" distracting:
 
     Based on your advice, I have removed all discussion of higher-order mules.
-    I have added a new paragraph shoftly after the objective species theorem
+    I have added a new paragraph shortly after the objective species theorem
     (Theorem 3) mentioning the relationship between that theorem and mules, but
     I have greatly de-emphasized this, speaking only of plain mules and using
     the word "analogous" to make implicit what was previously explicit, which
@@ -75,10 +85,9 @@ Re: "higher-order mules" distracting:
 
 Re: Improvements to the "growth rate argument" objection:
 
-    Believe it or not, all the objections (except the ones moved to "Practical
-    Limitations", see below) have come up in person or in emails. The "growth
-    rate argument" objection was brought up in person by a skeptical architect
-    at a big New York architecture firm.
+    Believe it or not, all the objections against the IAP axiom have come up
+    in person or in emails. The "growth rate argument" objection was brought
+    up in person by a skeptical architect at a big New York architecture firm.
 
     Your answer to the argument is *vastly* superior to my original answer,
     simultaneously serves as yet another informal argument for the IAP axiom,
@@ -97,26 +106,8 @@ Re: ring-species should actually be rings:
 
 Re: Conceptual framing of the paper:
 
-    I have added a blurb in the introduction, immediately after the name-drop of
-    "atomic species", saying:
-
-        We do not pretend that our species notion is like any species notion used
-        by everyday biologists; it would be useless in the field, and we
-        have no intention of suggesting it as a replacement for the practical
-        species notions.
-
-    Furthermore, in response to your advice, I have split the "Replies to
-    Anticipated Objections" section into two sections, one of which is
-    called "Replies to Anticipated Objections" and the other of which is
-    called "Practical Limitations". In the latter, I have placed the
-    discussions of the exclusion of finite species (such as passenger pigeons)
-    and computational difficulty. And I have modified the contents of those
-    two discussions to be more of an acknowledgment of the limitations and less
-    of an attempt to defend against such objections.
-
-    You pointed out that the discussion of these technical limitations comes almost
-    at the very end of the paper. To address that, I've added a note in the
-    introduction referring to the new "practical limitations" section.
+    In response to you as well as the other reviewers, I have revised the submission
+    to no longer claim to introduce a new species notion.
 
 ==== Response to Refrep author ====
 
@@ -133,22 +124,14 @@ Re: Presentation issue 1: request to merge 7.1-7.3 with earlier discussion:
     quote) to earlier in the paper where, as you pointed out, this objection was
     already discussed.
 
-        In fact, with the removal of this section, plus the moving of
-        7.5-7.6 to a new "Practical Limitations" section (in response to
-        the other reviewer), Section 7 now has the unifying property that
-        all the objections contained in it are against the IAP axiom. As
-        such, I have renamed the section "Replies to Anticipated
-        Objections against the Identical Ancestor Point Axiom".
-        Thanks!
-
     As for 7.2-7.3 (now 7.1-7.2), I have added a note at the end of
     section 3.1 ("The identical ancestor point axiom") to let the reader
     know that if they want, they can read ahead about these objections.
     The reasons why I prefer to keep the objections at the end of the paper
-    is twofold. First: the paper already has quite a long delay before the
+    is twofold. First: the paper already has quite a delay before the
     reader reaches the actual mathematical theorems and for a math journal,
-    I don't like delaying the actual mathematics even as long as I already do.
-    Second: Section 3.1 is already very long.
+    I don't like delaying the actual mathematics. Second: Section 3.1 is
+    already very long.
 
 Re: Presentation issue 2: Making it clearer that the informal arguments are handwavy:
 
@@ -196,7 +179,7 @@ Re: Presentation issue 3: Importance of not hiding away the idea that the IAP
     means to begin with. I have added the following footnote:
 
         Hennig does not give a rigorous mathematical definition of what it
-        means for a network to have or not have a permanent split. One could
+        means for a network to have or not have a split. One could
         propose the identical ancestor point axiom as a rigorous definition of
         what it means for $S$ to not have a permanent split.
 
@@ -208,13 +191,13 @@ Re: Presentation issue 4: 'species' as misnomer:
     in the abstract and in the title (the new title is "Specieslike clusters
     based on identical ancestor points"). The basic structure of the paper has
     also been changed as a result of this:
-    * We now define a 'specieslike cluster' to be a set of organisms that
-        satisfies the IAP axiom and the convexity axiom.
+    * We now define a 'specieslike cluster' to be a connected set of organisms
+        that satisfies the IAP axiom and the convexity axiom.
     * We point out that singletons are trivially specieslike clusters, but
         that that is inevitable since G could, a priori, include individual
         organisms completely isolated from the rest of the graph. Thus we
         define "nontrivial" specieslike clusters to be specieslike clusters
-        which are either (i) infinite, or (ii) connected components of G.
+        which are infinite.
     * We no longer define maximal sets satisfying IAP+CONV+CA+REF to be
         atomic species. Rather, we prove that every organism inhabits a
         nontrivial specieslike cluster, and the proof uses IAP+CONV+CA+REF.
@@ -226,53 +209,16 @@ Re: Presentation issue 4: 'species' as misnomer:
         impractical computational aspects or finiteness problem, since
         they are no longer relevant now that we are no longer explicitly
         introducing a new species concept.
-
-    *** Rewrite the following...
-
-    We have added the following text in the Introduction:
-
-        Possibly \emph{species} might not be the right word to use; we use the
-        word here in the sense of an intrinsically minimal taxon
-        (as opposed to higher taxa
-        like \emph{genus} or \emph{family}); any relation which our notion bears to
-        morphological species would be coincidental, or in some cases perhaps
-        due to morphology's tendency to reflect underlying combinatorial structure
-
-    And we have added the following text immediately after the definition of
-    atomic species (Definition 10):
-
-        We will shortly prove that every organism inhabits an atomic species.
-        First, a note about the terminology. As we mentioned above, ``species'' might
-        not be the best word; we use it in its sense of minimum taxon (as opposed to
-        ``genus'', ``family'', etc.), and any relation to morphological species is
-        coincidental. In fact, if a population exists indefinitely without ever
-        splitting, then over millions of years its members might change
-        so drastically as to exhibit multiple distinct morphological
-        species^{footnote}, whereas
-        according to Definition 10, they exhibit only one atomic species. This
-        highlights once more the strictly genealogical nature of $G$: morphology
-        is not represented in a mathematical graph, so if the population never
-        splits apart, there seems to be no hope of delineating morphological
-        speciation within it, without departing from the language of $G$.
-
-        Footnote: Each of these morphological species, except
-        the final one (if any), would, presumably, be finite, and thus, in a
-        sense, negligible. Without appealing to arbitrary cutoffs, the act
-        of pointing to two separate moments in time and saying, ``these
-        organisms look different, we must have different species,'' seems just
-        as arbitrary as pointing to two separate organisms (each of which might
-        itself be a population of individual X-chromosomes) and saying the
-        same thing.
+    * We have added some text in various places hinting at the possibility
+        of IAP-CONV-CA-REF-maximal sets being considered species, but also
+        pointing out the drawbacks of doing so, and pointing out that perhaps
+        they would be better considered as chains of species.
 
 Re: Specific remark 1: So "collapse" into what?
 
     I have revised the paragraph, removing the reference to Velasco and
-    the language about "collapsing". You're right, that wasn't very clear.
-    I've replaced it with text that makes it more clear in what sense
-    the paper's species are "atomic". I've also inserted a disclaimer that
-    "species" might not be the best word, and that more accurate phrases
-    might be "atomic species-chain" or "atomic tree-of-life branch",
-    and referred to Section 6 for more discussion (see above).
+    the language about "collapsing". It is no longer relevant since the
+    paper no longer claims to introduce a new species concept.
 
 Re: Specific remark 2: specifying that S subset G means S has all the edges
  that G has:
@@ -317,11 +263,11 @@ Re: Specific remark 8: A better definition of ~:
     after the definition to mention it, however I prefer the definition
     in terms of symmetric differences because it doesn't refer to
     birthdates, and I think it is a good property to have the definitions
-    be as independent of birthdates as possible (you yourself allude to
-    this in the "Overview" of your review).
+    be as independent of birthdates as possible (you allude to this in
+    the "Overview" of your review).
 
     I added a paragraph explaining *intuitively* why it's clear that ~ is
-    an equivalence relation (while still explicitly leaving the formal details
+    an equivalence relation (while still leaving the formal details
     to the reader).
 
 Re: Specific remark 9: On the existence of a certain alpha:
