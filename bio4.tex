@@ -24,6 +24,8 @@
 \newtheorem{proposition}[theorem]{Proposition}
 \newtheorem{corollary}[theorem]{Corollary}
 \newtheorem{definition}{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{informalquestion}[theorem]{Informal Question}
 \def\path{\mathrm{path}}
 \newcommand{\red}[1]{\textcolor{red}{#1}}
 
@@ -553,29 +555,51 @@ fruit of the naive versions.
 
 \red{In the next section, we will show that specieslike clusters reduce the
 subjectivity of species definition in a certain technical sense.
-But first: the reader will notice that there are certain degenerate examples
-of specieslike clusters. For any organism $v$, it is easy to check that
-the singleton $\{v\}$ is a specieslike cluster. This is usually undesirable,
-but it \emph{could} be desirable, if in fact $v$ is isolated from the rest
-of $G$ (picture: a novel organism arising from spontaneous biogenesis and
-then immediately dying). This motivates the following definition.}
+But first, we want to make a few remarks about small and large specieslike
+clusters.}
 
-\begin{definition}
-    \red{
-    A specieslike cluster $S$ is \emph{trivial} if it is finite. Otherwise,
-    it is \emph{nontrivial}.}
-\end{definition}
+\begin{remark}
+\label{smallclustersrmk}
+    \red{(Small specieslike clusters)
+    The reader will notice there are certain degenerate examples of
+    specieslike clusters. For any organism $v$, it is easy to check that
+    the singleton $\{v\}$ is a specieslike cluster. This is usually
+    undesirable, but it \emph{could} be desirable, if in fact $v$ is
+    isolated from the rest of $G$ (picture: a novel organism arising
+    from spontaneous biogenesis and then immediately dying).}
+\end{remark}
 
-\red{In Section \ref{atomicspeciesexistencethm}, we will prove
-that every organism inhabits some nontrivial specieslike cluster.
-Another way to avoid the problem of overly small clusters would be
-to consider clusters which are maximal. Unfortunately, there exist
-infinite biosphere $G$ and organisms $v\in G$ such that there
-is no maximal specieslike cluster containing $v$. Is it possible to
-further limit the clusters under consideration so as to force the
-existence of such maxima? The answer is yes, and in fact, we will
-do exactly that in Section \ref{atomicspeciesexistencethm}, as a step
-toward proving the promised result.}
+\begin{remark}
+\label{largeclustersrmk}
+    \red{(Large specieslike clusters)
+    In order to solve the problem of small specieslike clusters, the
+    most natural thing to do would be to consider specieslike clusters
+    which are maximal (that is, sets which are specieslike clusters,
+    but which have no specieslike cluster proper supersets).
+    Unfortunately, depending on $G$, there may be some vertices which
+    do not inhabit any maximal specieslike cluster
+    (see Example \ref{necessityexample} below). This would make
+    maximal specieslike clusters undesirable as a species notion if
+    we assume that every organism should inhabit some species.}
+\end{remark}
+
+\red{Remark \ref{largeclustersrmk} naturally leads to the following question.}
+
+\begin{informalquestion}
+\label{mainqstn}
+    \red{(To be answered in Section \ref{inclusivespeciessectn})
+    Are there some additional constraints (not too implausible with species in
+    mind) that can be imposed on
+    specieslike clusters in order to ensure that every organism
+    necessarily inhabits some maximal specieslike cluster satisfying
+    said additional constraints? Of course this question is informal since
+    the notion of ``not too implausible with species in mind'' is informal.
+    In Section \ref{genericitysection} we will introduce two additional
+    constraints, which we call the \emph{common ancestor property} and the
+    \emph{reflection property}, and in Section \ref{inclusivespeciessectn}
+    we will prove that every organism inhabits a maximal specieslike
+    cluster satisfying these two additional properties.}
+\end{informalquestion}
 
 \section{Objective Species}
 \label{objectivespeciessection}
@@ -690,27 +714,10 @@ solely on generators, Theorem \ref{objspeciesthm} becomes a strong statement
 about objective species: any two nontrivial specieslike clusters have
 almost no overlap or almost total overlap.}
 
-\red{In Section \ref{inclusivespeciessectn},
-we will prove the following theorem, which
-states that every organism inhabits a nontrivial specieslike cluster, except
-possibly some organisms who are prevented from doing so by virtue of inhabiting
-a particularly sterile part of the genealogical network.}
-
-\begin{theorem}
-\label{revisedmainthm}
-    \red{Let $v$ be any organism. Assume at least one of the following
-    conditions holds:
-    \begin{enumerate}
-        \item $v$ has infinitely many descendants.
-        \item $v$ has some ancestor who has infinitely many descendants.
-    \end{enumerate}
-    Then there exists a nontrivial specieslike cluster $S$ such that $v\in S$.}
-\end{theorem}
-
 \section{Generic Properties of Organism-Sets}
 \label{genericitysection}
 
-\red{Toward the goal of proving Theorem \ref{revisedmainthm},
+\red{Toward the goal of answering Informal Question \ref{mainqstn},
 w}e will develop a general framework for
 guaranteeing maxima or minima of $\sim$-equivalence classes.
 We will define notions of \emph{upward genericity} and \emph{downward genericity}
@@ -1157,13 +1164,8 @@ and \ref{downwardgenericityresultslemma} are as strong as possible.
     but $S=\cap_\alpha S_\alpha=\{v_1\}\not\in\mathrm{REF}$.
 \end{proof}
 
-\section{Proof of Theorem \ref{revisedmainthm}}
+\section{An Answer to Informal Question \ref{mainqstn}}
 \label{inclusivespeciessectn}
-
-\red{To prove Theorem \ref{revisedmainthm},
-we will first prove a different
-result: that every organism inhabits a maximal set in
-$\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{CA}\cap\mathrm{REF}$.}
 
 % One important desideratum of species is that every organism should belong to
 % a species. From Section \ref{objectivespeciessection} we know that if we
@@ -1193,13 +1195,18 @@ $\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{CA}\cap\mathrm{REF}$.}
         \item
         $S$ satisfies the convexity axiom.
         \item
-        $S$ satisfies the common ancestor axiom.
+        $S$ satisfies \red{has} the common ancestor \red{property}.
         \item
-        $S$ satisfies the reflection axiom.
+        $S$ satisfies \red{has} the reflection \red{property}.
         \item
         $S$ is maximal: no strict superset of $S$ satisfies 1--4.
     \end{enumerate}
 \end{definition}
+
+\red{Note that the common ancestor property implies connectivity,
+thus every
+$\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{CA}\cap\mathrm{REF}$-maximal
+set is a specieslike cluster.}
 
 \red{One could in fact consider
     $\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{CA}\cap\mathrm{REF}$-maximal
@@ -1218,11 +1225,11 @@ still consider this flaw fatal. Thus, it might be more appropriate
 to consider
 $\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{CA}\cap\mathrm{REF}$-maximal
 sets to be chains of species.
-For now, we choose to avoid such controversies, focusing instead on
-specieslike clusters.}
+For now, we choose to avoid such controversies.}
 
 \begin{theorem}
 \label{atomicspeciesexistencethm}
+    \red{(A positive answer to Informal Question \ref{mainqstn})}
     For every $v\in G$, there is an
     \red{$\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{CA}\cap\mathrm{REF}$-maximal
     set}
@@ -1306,46 +1313,6 @@ specieslike clusters.}
 
     Claims 3--5, and the fact that $S$ contains infinitely many
     descendants of $v'$, together contradict the minimality of $S$. Absurd.
-\end{proof}
-
-\red{We are finally ready to prove Theorem \ref{revisedmainthm}.
-Recall that the theorem says that if an organism $v$ either has infinitely
-many descendants, or has some ancestor who has infinitely many descendants,
-or both, then $v$ inhabits some nontrivial specieslike cluster.}
-
-\begin{proof}[Proof of Theorem \ref{revisedmainthm}]
-    Let $v$ be an organism satisfying at least one of the two conditions
-    of the theorem.
-
-    Case 1: $v$ has infinitely many descendants.
-    By Theorem \ref{atomicspeciesexistencethm}, $v\in S$ for some
-    $\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{CA}\cap\mathrm{REF}$-maximal
-    set $S$. By the reflection property of $S$, $v$ has infinitely many
-    descendants in $S$. Thus $S$ is infinite, proving the theorem.
-
-    Case 2: $v$ has some ancestor $w$ who has infinitely many descendants.
-    Then there is a sequence $v_1,v_2,\ldots,v_n$ such that $v_1=v$, $v_n=w$,
-    and each $v_{i+1}$ is a parent of $v_i$. Let $k\leq n$ be minimum such
-    that $v_k$ has infinitely many descendants (so $k>1$).
-    As in Case 1, $v_k$ inhabits some infinite specieslike cluster $S_0$.
-    If $v\in S_0$ then we are done; assume not.
-
-    Let $S$ consist of $S_0\cup\{v\}$ along with all organisms $u$
-    such that $u$ is an ancestor of $v$ and $u$ has an ancestor in $S_0$.
-    It is straightforward to show $S$ satisfies the convexity axiom.
-    Since $v$ has only finitely many ancestors, $S\backslash S_0$ is
-    finite. To see $S$ satisfies the IAP axiom, assume otherwise. Then there
-    is some $u\in S$ such that $u$ has infinitely many descendants in $S$ and
-    infinitely many non-descendants in $S$. If $u\in S\backslash S_0$ then
-    $u$ can have no descendants in $S_0$ (because that would force $u\in S_0$
-    by the convexity of $S_0$), so $u$ would have to have infinitely many
-    descendants in the finite set $S\backslash S_0$, absurd. So $u\in S_0$.
-    Since $S_0$ satisfies the IAP axiom, either the infinitely many
-    descendants of $u$ in $S$ are in $S\backslash S_0$, or the infinitely many
-    non-descendants of $u$ in $S$ are in $S\backslash S_0$ (or both); but again,
-    either possibility is absurd since $S\backslash S_0$ is finite.
-    Thus $S$ satisfies the IAP property, $S$ is an infinite specieslike
-    cluster containing $v$, and the theorem is proved.
 \end{proof}
 
 \begin{example}
@@ -1479,7 +1446,9 @@ or both, then $v$ inhabits some nontrivial specieslike cluster.}
 \end{figure}
 
 \red{It can be shown that
-the set of specieslike clusters in $G$ (and the set of $\sim$-equivalence classes
+the set of
+$\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{CA}\cap\mathrm{REF}$-maximal
+sets in $G$ (and the set of $\sim$-equivalence classes
 thereof)
 can be any positive integer
 or can be countably or uncountably infinite.}
@@ -1493,8 +1462,13 @@ if $\mathrm{IAP}$ were removed
 parentless organisms).}
 
 \begin{example}
-    \red{(Necessity of the axioms)}
+\label{necessityexample}
+    \red{(Necessity of $\mathrm{CONV}$,
+    $\mathrm{CA}$, and $\mathrm{REF}$)}
     \begin{itemize}
+        \item
+        If $G$ is as in Figure \ref{negativefigure} part a (or b),
+        then $v_1$ is not a member of any maximal specieslike cluster.
         \item
         \red{Call a set $S\subseteq G$ an
         \emph{$\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{CA}$-maximal set}
