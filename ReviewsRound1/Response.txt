@@ -2,11 +2,17 @@ Because reviewers objected to the usage of the term "species", I have opted to
 focus instead on what I call "specieslike clusters", namely, connected sets of
 organisms satisfying the IAP and CONV axioms. The paper has thus been retitled
 to "Specieslike clusters based on identical ancestor points". The main theorem
-of the original submission is now demoted to a utility theorem used to prove
-the new main theorem, namely: sufficient conditions to ensure an organism inhabits
-a nontrivial specieslike cluster (where "nontrivial" means "infinite"). The CA
-and REF "axioms" have been demoted to "properties", no longer considered desirable
-for their own sake but rather tools used to prove the aforementioned theorem.
+of the original submission is now recast as an answer to an informal question: after
+pointing out that specieslike clusters include overly small degenerate examples,
+we mention that it would be natural to thus consider maximal specieslike clusters,
+but unfortunately there is no guarantee that every organism inhabits a maximal
+specieslike cluster; thus we informally ask whether there are any additional
+properties, not too biologically implausible, which can be further imposed on
+specieslike clusters in order to guarantee that every organism inhabits a
+maximal such set. The main theorem proves that CA+REF are two such properties
+(if they are considered to be not too biologically implausible, which we do
+so consider them).
+
 Despite these large narrative changes, the actual mathematics has changed
 very little.
 
