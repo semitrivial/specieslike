@@ -52,12 +52,14 @@ samuelallenalexander@gmail.com. ORCID: 0000-0002-7930-110X}}
     descendants of that organism, or else the species contains at most
     finitely many non-descendants of that organism. We show that this
     (together with \red{a convexity axiom}) reduces the subjectivity
-    of species, in a technical sense.
-    \red{We show that every organism inhabits a maximal set satisfying
-    these two axioms plus two additional properties}
+    of species, in a technical sense. \red{We call connected sets satisfying
+    these two axioms ``specieslike clusters''. We consider the question of
+    which biologically plausible
+    constraints would guarantee that every organism inhabits
+    a maximal specieslike cluster subject to such constraints.
+    We provide one such constraint-set}
     (this is mathematically nontrivial).
 \end{abstract}
-
 
 \section{Introduction}
 
@@ -90,11 +92,11 @@ equivalence relation. \red{Connected sets which satisfy these two axioms,
 we call \emph{specieslike clusters}. These unfortunately include some very small
 sets (such as singletons), which would not usually make good species candidates
 (although they can, in some cases, for example if a parentless organism arises from
-spontaneous biogenesis and then immediately dies). Thus it is natural to consider
-maximal specieslike clusters. Unfortunately, depending on the layout of the
-genealogical network, some organisms might not inhabit any maximal specieslike
-cluster. This, in turn, leads us to ask whether any additional reasonable
-constraints can be imposed on specieslike clusters so as to guarantee every
+spontaneous biogenesis and immediately dies). Thus it is natural to consider
+maximal specieslike clusters. Unfortunately, there is no guarantee that every
+organism inhabits a maximal specieslike cluster.
+This, in turn, leads us to ask what additional reasonable
+constraints can be imposed so as to guarantee every
 organism inhabits a maximal such cluster. We give one affirmative answer to
 this question in Theorem \ref{revisedmainthm}.}
 
@@ -147,11 +149,12 @@ The layout of the paper is as follows.
     \item
     In Section \ref{genericitysection} we develop a general framework for ensuring
     existence of maximal or minimal organism-sets
-    subject to \red{various requirements}.
+    subject to \red{various constraints}.
     \item
     In Section \ref{inclusivespeciessectn} we
     \red{prove that every organism inhabits a maximal specieslike cluster
-    subject to two additional requirements.}
+    subject to two additional constraints which we call the \emph{common ancestor
+    property} and the \emph{reflection property}}.
     \item
     In Section \ref{objectionssectn} we address some anticipated objections
     \red{against the identical ancestor point axiom}.
@@ -1622,20 +1625,15 @@ whether or not species exist at all).
 \red{By a \emph{specieslike cluster} we mean a connected
 set of organisms satisfying
 the identical ancestor point axiom and the convexity axiom.
-Some specieslike clusters are trivial (for example, singletons), and some
-organisms, by the nature of their position in the genealogical network,
-can only inhabit trivial specieslike clusters (for example, parentless
-organisms that
-arise from spontaneous biogenesis and immediately die). But in
-Theorem \ref{revisedmainthm}, we provide weak sufficient conditions for
-an organism to inhabit a nontrivial specieslike cluster.
-In order to prove this, w}e
-establish a general framework for proving existence of maximal
-\red{specieslike clusters} (Section \ref{genericitysection}) subject to various
-constraints. Finally, we show that one particular choice of constraints
-not only guarantees existence of maximal \red{specieslike clusters}, but has the
-additional desirable property that every organism inhabits some such
-\red{specieslike cluster} (\red{Theorem \ref{atomicspeciesexistencethm}}).
+Some specieslike clusters are too small to be realistic species
+candidates, so this motivates us to consider maximal specieslike
+clusters. Unfortunately, there is no guarantee that every organism
+inhabits a maximal specieslike cluster. This, in turn, motivates us
+to ask what additional constraints could be imposed, not too
+biologically implausible, in order to guarantee every organism
+inhabits at least one maximal specieslike cluster subject to those
+extra constraints. We give one example of such a constraint-set in
+Theorem \ref{mainthm}.}
 
 \section*{Data availability statement}
 
