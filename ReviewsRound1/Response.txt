@@ -52,7 +52,7 @@ Re: Examples and "exercises":
 Re: Uncountably many atomic species?
 
     I've added a note after the above-mentioned examples that, depending on
-    the infinite biosphere G, the number of specieslike clusters
+    the infinite biosphere G, the number of IAP-CONV-CA-REF-maximal sets
     (or ~-equivalence classes thereof) can be any positive integer,
     or can be countably or uncountably infinite.
 
@@ -113,7 +113,8 @@ Re: ring-species should actually be rings:
 Re: Conceptual framing of the paper:
 
     In response to you as well as the other reviewers, I have revised the submission
-    to no longer claim to introduce a new species notion.
+    to no longer claim to introduce a new species notion. See response to
+    "Presentation issue 4" in my response to the other reviewer below.
 
 ==== Response to Refrep author ====
 
@@ -130,7 +131,7 @@ Re: Presentation issue 1: request to merge 7.1-7.3 with earlier discussion:
     quote) to earlier in the paper where, as you pointed out, this objection was
     already discussed.
 
-    As for 7.2-7.3 (now 7.1-7.2), I have added a note at the end of
+    As for 7.2-7.3 [now 7.1-7.2], I have added a note at the end of
     section 3.1 ("The identical ancestor point axiom") to let the reader
     know that if they want, they can read ahead about these objections.
     The reasons why I prefer to keep the objections at the end of the paper
@@ -192,29 +193,32 @@ Re: Presentation issue 3: Importance of not hiding away the idea that the IAP
 Re: Presentation issue 4: 'species' as misnomer:
 
     We have switched from using the terminology "species" to using the terminology
-    "specieslike clusters". This is a pretty substantial change, and we have
+    "specieslike cluster". This is a pretty substantial narrative (though not
+    mathematical) change, and we have
     made numerous changes throughout the whole paper to accomodate it, including
     in the abstract and in the title (the new title is "Specieslike clusters
     based on identical ancestor points"). The basic structure of the paper has
     also been changed as a result of this:
     * We now define a 'specieslike cluster' to be a connected set of organisms
         that satisfies the IAP axiom and the convexity axiom.
-    * We point out that singletons are trivially specieslike clusters, but
-        that that is inevitable since G could, a priori, include individual
-        organisms completely isolated from the rest of the graph. Thus we
-        define "nontrivial" specieslike clusters to be specieslike clusters
-        which are infinite.
-    * We no longer define maximal sets satisfying IAP+CONV+CA+REF to be
-        atomic species. Rather, we prove that every organism inhabits a
-        nontrivial specieslike cluster, and the proof uses IAP+CONV+CA+REF.
-        (So CA and REF are "demoted" to being mere utility properties, and are
-        not assigned value for their own sake, instead being tools used to
-        prove a theorem.)
+    * We point out that some very small sets (including singletons) are
+        specieslike clusters, motivating consideration of maximal specieslike
+        clusters in order to avoid this problem. However, we also point out that
+        not every organism is guaranteed to inhabit a maximal specieslike cluster.
+        This motivates us to ask what additional constraints (not too biologically
+        implausible) can be added in order to guarantee every organism inhabits
+        a maximal such specieslike cluster.
+    * We demote the CA and REF axioms to "properties", which together give a
+        positive answer to the above-mentioned question, but a priori not
+        necessarily the only possible answer (I would love to find other
+        answers but I haven't yet).
     * As such, we move the definition of CA and of REF to later in the paper.
+    * We drop the vocabulary "atomic species" and replace it with
+        "IAP \cap CONV \cap CA \cap REF-maximal set".
     * We delete the sections replying to anticipated objections about the
         impractical computational aspects or finiteness problem, since
         they are no longer relevant now that we are no longer explicitly
-        introducing a new species concept.
+        claiming a new species concept.
     * We have added some text in various places hinting at the possibility
         of IAP-CONV-CA-REF-maximal sets being considered species, but also
         pointing out the drawbacks of doing so, and pointing out that perhaps
