@@ -1566,8 +1566,8 @@ become equal. This seems to disprove the IAP \red{axiom}.
 
 \red{The above argument is based on the same misunderstanding that sometimes
 makes laymen think that $1$ child per person is enough to sustain
-population levels. Of course, in a sexual population, $2$ children per
-person are required (ignoring childhood death and so on). Analogously,
+population levels. Of course, in a sexual population, at least $2$ children per
+person are required. Analogously,
 for a population to maintain growth proportional
 to $(1+r)^t$ at each generation $t$, if we assume that inbreeding is rare
 among close relatives, then individuals' descendants should have
@@ -1586,19 +1586,22 @@ when
 the descendants of some
 member $x$ of $S_i$ might continue to proliferate indefinitely, and yet it
 seems implausible for all the members of $S_j$ to eventually be
-descendants of $x$, if $|i-j|$ is large. And this would seem to invalidate
+descendants of $x$, if
+\red{$i$ and $j$ are far from each other modulo $n$}. And this would seem to invalidate
 the IAP axiom.
 
 We can address this objection using an inductive argument. The apparent
-implausibility hinges on $|i-j|$ being large. If $j=i\pm 1$ then the
+implausibility hinges on \red{$i$ being far from $j$ modulo $n$}.
+If $j=i\pm 1$
+then the
 likelihood of all of $S_j$ eventually being descended from $x$ is much
 greater. But once enough time has passed that every member of $S_{i\pm 1}$
 is descended from $x$, it is no longer necessary to prove all of $S_j$
 is eventually descended from $x$: it becomes sufficient to prove all of $S_j$ is
 eventually descended from some $y$ which inhabits $S_{i\pm 1}$ when all of
 $S_{i\pm 1}$ is descended from $x$.
-Since $|(i\pm 1)-j|<|i-j|$
-for suitable choice of $\pm$, we can repeat this argument inductively
+Since \red{$i\pm 1$ and $j$ are closer (modulo $n$) than $i$ and $j$ are
+(for suitable choice of $\pm$)}, we can repeat this argument inductively
 to reduce the problem to the case where $i=j\pm 1$.
 \red{See also \cite{rohde2004modelling} for more discussion of how
 geographic structure (such as rings) slows, but does not prevent,
