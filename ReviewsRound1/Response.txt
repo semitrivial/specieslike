@@ -10,11 +10,10 @@ specieslike cluster; thus we informally ask whether there are any additional
 properties, not too biologically implausible, which can be further imposed on
 specieslike clusters in order to guarantee that every organism inhabits a
 maximal such set. The main theorem proves that CA+REF are two such properties
-(if they are considered to be not too biologically implausible, which we do
-so consider them).
+(they are evidently biologically plausible).
 
 Despite these large narrative changes, the actual mathematics has changed
-very little.
+little.
 
 ==== Response to JOMB-review ====
 
