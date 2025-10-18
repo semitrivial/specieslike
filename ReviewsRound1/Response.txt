@@ -15,7 +15,7 @@ maximal such set. The main theorem proves that CA+REF are two such properties
 Despite these large narrative changes, the actual mathematics has changed
 little.
 
-==== Response to JOMB-review ====
+==== Response to Reviewer 1 ====
 
 Re: Relationship to previous work of the author:
 
@@ -117,7 +117,7 @@ Re: Conceptual framing of the paper:
     to no longer claim to introduce a new species notion. See response to
     "Presentation issue 4" in my response to the other reviewer below.
 
-==== Response to Refrep author ====
+==== Response to Reviewers 3 and 4 ====
 
 Re: "The author claims that these sets are species but that seems to be debatable.
  They are more like chains in which each link constitutes a species in the
