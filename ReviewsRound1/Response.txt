@@ -1,342 +1,441 @@
-Because reviewers objected to the usage of the term "species", I have opted to
-focus instead on what I call "specieslike clusters", namely, connected sets of
-organisms satisfying the IAP and CONV axioms. The paper has thus been retitled
-to "Specieslike clusters based on identical ancestor points". The main theorem
-of the original submission is now recast as an answer to an informal question: after
-pointing out that specieslike clusters include overly small degenerate examples,
-we mention that it would be natural to thus consider maximal specieslike clusters,
-but unfortunately there is no guarantee that every organism inhabits a maximal
-specieslike cluster; thus we informally ask whether there are any additional
-properties, not too biologically implausible, which can be further imposed on
-specieslike clusters in order to guarantee that every organism inhabits a
-maximal such set. The main theorem proves that CA+REF are two such properties
-(they are evidently biologically plausible).
+Because reviewers objected to the usage of the
+term "species", I have opted to focus instead on
+what I call "specieslike clusters", namely,
+connected sets of organisms satisfying the IAP
+and CONV axioms. The paper has thus been retitled
+to "Specieslike clusters based on identical
+ancestor points". The main theorem of the original
+submission is now recast as an answer to an
+informal question: after pointing out that
+specieslike clusters include overly small
+degenerate examples, we mention that it would be
+natural to thus consider maximal specieslike
+clusters, but unfortunately there is no guarantee
+that every organism inhabits a maximal
+specieslike cluster; thus we informally ask
+whether there are any additional properties, not
+too biologically implausible, which can be further
+imposed on specieslike clusters in order to
+guarantee that every organism inhabits a
+maximal such set. The main theorem proves that
+CA+REF are two such properties (they are evidently
+biologically plausible).
 
-Despite these large narrative changes, the actual mathematics has changed
-little.
+Despite these large narrative changes, the actual
+mathematics has changed little.
 
 ==== Response to Reviewer 1 ====
 
 Re: Relationship to previous work of the author:
 
-    Thank you. I have added a sentence in Section 6, after the definition of
-    IAP-CONV-CA-REF-maximal sets (previously called atomic species),
-    mentioning that these
-    represent a major improvement over the previous attempt; and a footnote is
-    attached to this sentence, with the definition of infinitary species.
+    Thank you. I have added a sentence in Section 6,
+    after the definition of IAP-CONV-CA-REF-maximal
+    sets (previously called atomic species),
+    mentioning that these represent a major
+    improvement over the previous attempt; and a
+    footnote is attached to this sentence, with the
+    definition of infinitary species.
 
 Re: Why IAP?
 
-    I have inserted a paragraph before the definition of the identical ancestor
-    point axiom, pointing out that the axiom can be considered to be a strong
-    formalization of Hennig's "no splits" criterion, exactly as you
-    suggested.
+    I have inserted a paragraph before the
+    definition of the identical ancestor point axiom,
+    pointing out that the axiom can be considered to
+    be a strong formalization of Hennig's "no splits"
+    criterion, exactly as you suggested.
 
 Re: Examples and "exercises":
 
-    Re: "it would be helpful for the paper to include such examples":
+    Re: "it would be helpful for the paper to include
+      such examples":
 
-    Thanks for the suggestion. I've added some examples (Example 14)
-    at the end of Section 6. I think your examples would be ideal if I were
-    limited to not include figures, but since I'm not so limited, I opted to
-    prefer some figures, which I think has a better return on investment for
-    the reader since it removes the need to spell out the formal definitions
+    Thanks for the suggestion. I've added some examples
+    (Example 14) at the end of Section 6. I think your
+    examples would be ideal if I were limited to not
+    include figures, but since I'm not so limited, I
+    opted to prefer some figures, which I think has a
+    better return on investment for the reader since it
+    removes the need to spell out the formal definitions
     in plain English.
 
-Re: Not calling the uniqueness of common ancestors an exercise because it's
-    too easy:
+Re: Not calling the uniqueness of common ancestors an
+  exercise because it's too easy:
 
     Good point. I've modified the text as suggested.
 
 Re: Uncountably many atomic species?
 
-    I've added a note after the above-mentioned examples that, depending on
-    the infinite biosphere G, the number of IAP-CONV-CA-REF-maximal sets
-    (or ~-equivalence classes thereof) can be any positive integer,
-    or can be countably or uncountably infinite.
+    I've added a note after the above-mentioned
+    examples that, depending on the infinite biosphere
+    G, the number of IAP-CONV-CA-REF-maximal sets (or
+    ~-equivalence classes thereof) can be any positive
+    integer, or can be countably or uncountably infinite.
 
 Re: Demoting the common ancestor axiom to "convention":
 
-    Upon further thought (and another look at the literature), I've come to
-    agree with you completely. I have demoted the CA axiom to a "property",
-    no longer implied to be an inherent aspect of species nor to be
-    desirable for its own sake.
+    Upon further thought (and another look at the
+    literature), I've come to agree with you completely.
+    I have demoted the CA axiom to a "property", no
+    longer implied to be an inherent aspect of species
+    nor to be desirable for its own sake.
 
-Re: one could ask whether maximal sets satisfying only the other three
- axioms would necessarily exist for every organism, and providing a
- proof or a counterexample would be insightful:
+Re: one could ask whether maximal sets satisfying only
+  the other three axioms would necessarily exist for
+  every organism, and providing a proof or a
+  counterexample would be insightful:
 
-    I have added examples (Example 15) at the end of Section 6, showing that
-    Theorem 10 [now Theorem 13] fails if any of CONV, CA, or REF is
-    dropped. I point out in
-    the preamble before Example 15 that Theorem 10 [now Theorem 13] would
-    be trivially true
-    but useless if IAP were dropped (then the maximal sets in question would
-    be exactly the clades of parentless organisms).
+    I have added examples (Example 15) at the end of
+    Section 6, showing that Theorem 10 [now Theorem 13]
+    fails if any of CONV, CA, or REF is dropped. I point
+    out in the preamble before Example 15 that
+    Theorem 10 [now Theorem 13] would be trivially true
+    but useless if IAP were dropped (then the maximal
+    sets in question would be exactly the clades of
+    parentless organisms).
 
-Re: This ("a finite set of organisms is an atomic species if and only if it
- is a connected component of G") did not seem right to me:
+Re: This ("a finite set of organisms is an atomic
+  species if and only if it is a connected component of
+  G") did not seem right to me:
 
-    Thanks for catching that, you're right, that was a dumb mistake on my
-    part. The section in question has been deleted since the paper no longer
-    claims to introduce a new species concept.
+    Thanks for catching that, you're right, that was a
+    dumb mistake on my part. The section in question has
+    been deleted since the paper no longer claims to
+    introduce a new species concept.
 
 Re: "higher-order mules" distracting:
 
-    Based on your advice, I have removed all discussion of higher-order mules.
-    I have added a new paragraph shortly after the objective species theorem
-    (now Theorem 6) mentioning the relationship between that theorem and mules,
-    but I have greatly de-emphasized this, speaking only of plain mules and using
-    the word "analogous" to make implicit what was previously explicit, which
-    does indeed reduce distraction. Thanks!
+    Based on your advice, I have removed all discussion
+    of higher-order mules. I have added a new paragraph
+    shortly after the objective species theorem (now
+    Theorem 6) mentioning the relationship between that
+    theorem and mules, but I have greatly de-emphasized
+    this, speaking only of plain mules and using the
+    word "analogous" to make implicit what was previously
+    explicit, which does indeed reduce distraction.
+    Thanks!
 
 Re: Improvements to the "growth rate argument" objection:
 
-    Believe it or not, all the objections against the IAP axiom have come up
-    in person or in emails. The "growth rate argument" objection was brought
-    up in person by a skeptical architect at a big New York architecture firm.
+    Believe it or not, all the objections against the IAP
+    axiom have come up in person or in emails. The
+    "growth rate argument" objection was brought up in
+    person by a skeptical architect at a big New York
+    architecture firm.
 
-    Your answer to the argument is *vastly* superior to my original answer,
-    simultaneously serves as yet another informal argument for the IAP axiom,
-    and also has the benefit that it can be made crystal clear even to complete
-    laymen simply by appealing (as an analogy) to the universally well-known
-    fact that 2 children per person are required to maintain population levels
-    in a sexual population. I've removed my previous clumsy answer and replaced
-    it with yours. Thank you.
+    Your answer to the argument is *vastly* superior to
+    my original answer, simultaneously serves as yet
+    another informal argument for the IAP axiom, and also
+    has the benefit that it can be made crystal clear
+    even to complete laymen simply by appealing (as an
+    analogy) to the universally well-known fact that 2
+    children per person are required to maintain
+    population levels in a sexual population. I've
+    removed my previous clumsy answer and replaced it
+    with yours. Thank you.
 
 Re: ring-species should actually be rings:
 
-    Thanks, I modified the condition for when members of S_i and S_j can
-    procreate in order to make the species be an actual ring species.
-    I also added a reference to Rohde et al, as per your suggestion: thank
-    you for that.
+    Thanks, I modified the condition for when members
+    of S_i and S_j can procreate in order to make the
+    species be an actual ring species. I also added a
+    reference to Rohde et al, as per your suggestion:
+    thank you for that.
 
 Re: Conceptual framing of the paper:
 
-    In response to you as well as the other reviewers, I have revised the submission
-    to no longer claim to introduce a new species notion. See response to
-    "Presentation issue 4" in my response to the other reviewer below.
+    In response to you as well as the other reviewers,
+    I have revised the submission to no longer claim
+    to introduce a new species notion. See response to
+    "Presentation issue 4" in my response to the other
+    reviewer below.
 
 ==== Response to Reviewers 3 and 4 ====
 
-Re: "The author claims that these sets are species but that seems to be debatable.
- They are more like chains in which each link constitutes a species in the
- traditional sense. The author should comment on that or leave out this claim."
+Re: "The author claims that these sets are species but
+  that seems to be debatable. They are more like chains
+  in which each link constitutes a species in the
+  traditional sense. The author should comment on that
+  or leave out this claim."
 
     See response to "Presentation issue 4" below.
 
-Re: Presentation issue 1: request to merge 7.1-7.3 with earlier discussion:
+Re: Presentation issue 1: request to merge 7.1-7.3 with
+  earlier discussion:
 
-    I have removed section 7.1 ("The assumption of infinity is inappropriate")
-    and moved the non-redundant new material there (namely Voyage of the Beagle
-    quote) to earlier in the paper where, as you pointed out, this objection was
-    already discussed.
+    I have removed section 7.1 ("The assumption of
+    infinity is inappropriate") and moved the
+    non-redundant new material there (namely Voyage of
+    the Beagle quote) to earlier in the paper where,
+    as you pointed out, this objection was already
+    discussed.
 
-    As for 7.2-7.3 [now 7.1-7.2], I have added a note at the end of
-    section 3.1 ("The identical ancestor point axiom") to let the reader
-    know that if they want, they can read ahead about these objections.
-    The reasons why I prefer to keep the objections at the end of the paper
-    is twofold. First: the paper already has quite a delay before the
-    reader reaches the actual mathematical theorems and for a math journal,
-    I don't like delaying the actual mathematics. Second: Section 3.1 is
-    already very long.
+    As for 7.2-7.3 [now 7.1-7.2], I have added a note
+    at the end of section 3.1 ("The identical ancestor
+    point axiom") to let the reader know that if they
+    want, they can read ahead about these objections.
+    The reasons why I prefer to keep the objections
+    at the end of the paper is twofold. First: the
+    paper already has quite a delay before the reader
+    reaches the actual mathematical theorems and for
+    a math journal, I don't like delaying the actual
+    mathematics. Second: Section 3.1 is already very
+    long.
 
-Re: Presentation issue 2: Making it clearer that the informal arguments are handwavy:
+Re: Presentation issue 2: Making it clearer that the
+  informal arguments are handwavy:
 
-    Thank you. I have changed the headers, e.g., "First argument" was changed to
-    "First informal argument", "Second argument" was changed to "Second informal
-    argument", etc.
+    Thank you. I have changed the headers, e.g.,
+    "First argument" was changed to "First informal
+    argument", "Second argument" was changed to
+    "Second informal argument", etc.
 
-Re: Presentation issue 2 side-remark: The possibility of constructing contrived
- genealogical networks where these arguments fail:
+Re: Presentation issue 2 side-remark: The
+  possibility of constructing contrived genealogical
+  networks where these arguments fail:
 
-    I had implicitly suggested this in the "Second informal argument" but you
-    are right that it needs to be made more explicit. I have added the following
+    I had implicitly suggested this in the "Second
+    informal argument" but you are right that it needs
+    to be made more explicit. I have added the following
     blurb at the end of the "Second informal argument":
 
-        In this way, we have an interesting interaction between biology and
-        mathematics: attempts to construct contrived species to invalidate
-        the identical ancestor point axiom are thwarted by evolution
-        inevitably breaking those species apart.
+        In this way, we have an interesting interaction
+        between biology and mathematics: attempts to
+        construct contrived species to invalidate the
+        identical ancestor point axiom are thwarted by
+        evolution inevitably breaking those species
+        apart.
 
-    Re: the lim(k-1.77log(n))=infty argument being refuted by the argument
-    about very large populations eventually growing so fast that the speed of
-    light reproductively isolates opposite poles: This is a very interesting
-    point which really goes back to Chang's original paper. If the Wright-Fisher
-    population in question is in fact two separate isolated subpopulations then
-    obviously Chang's result about 1.77log(n) generations fails badly. Why does
-    this not disprove Chang's paper? I guess it is because that scenario violates
-    the underlying premise of random mating: in the 2-isolated-subpopulations
-    scenario, the mating is not truly "random", since we have constrained
-    which matings are allowed. Likewise if we forbid mating that would break the
-    speed of light in very large populations. I'm torn about whether to add a
-    note to my submission about this nuance; at least for this round of
-    feedback, I've decided not to add it, since it really seems to be more of
-    a note about Chang's paper than about mine. Incidentally, the
-    speed-of-light argument in 7.3 [now 7.2] has been replaced by a much
-    slicker argument which avoids that whole issue, thanks to a suggestion
-    from the other reviewer.
+    Re: the lim(k-1.77log(n))=infty argument being
+    refuted by the argument about very large populations
+    eventually growing so fast that the speed of light
+    reproductively isolates opposite poles: This is a
+    very interesting point which really goes back to
+    Chang's original paper. If the Wright-Fisher
+    population in question is in fact two separate
+    isolated subpopulations then obviously Chang's
+    result about 1.77log(n) generations fails badly. Why
+    does this not disprove Chang's paper? I guess it is
+    because that scenario violates the underlying
+    premise of random mating: in the
+    2-isolated-subpopulations scenario, the mating is
+    not truly "random", since we have constrained which
+    matings are allowed. Likewise if we forbid mating
+    that would break the speed of light in very large
+    populations. I'm torn about whether to add a note to
+    my submission about this nuance; at least for this
+    round of feedback, I've decided not to add it, since
+    it really seems to be more of a note about Chang's
+    paper than about mine. Incidentally, the
+    speed-of-light argument in 7.3 [now 7.2] has been
+    replaced by a much slicker argument which avoids
+    that whole issue, thanks to a suggestion from the
+    other reviewer.
 
-Re: Presentation issue 3: Importance of not hiding away the idea that the IAP
- axiom is actually a *definition* of "no permanent splits":
+Re: Presentation issue 3: Importance of not hiding
+  away the idea that the IAP axiom is actually a
+  *definition* of "no permanent splits":
 
-    This is a very interesting observation. It actually didn't even occur to me
-    that the IAP axiom actually serves as a definition of "no permanent splits",
-    but when I think about it, you're quite right. But of course, this is not
-    mathematically rigorous, since a priori we don't know what "no permanent splits"
-    means to begin with. I have added the following footnote:
+    This is a very interesting observation. It
+    actually didn't even occur to me that the IAP
+    axiom actually serves as a definition of "no
+    permanent splits", but when I think about it,
+    you're quite right. But of course, this is not
+    mathematically rigorous, since a priori we don't
+    know what "no permanent splits" means to begin
+    with. I have added the following footnote:
 
-        Hennig does not give a rigorous mathematical definition of what it
-        means for a network to have or not have a split. One could
-        propose the identical ancestor point axiom as a rigorous definition of
-        what it means for $S$ to not have a permanent split.
+        Hennig does not give a rigorous mathematical
+        definition of what it means for a network to
+        have or not have a split. One could propose
+        the identical ancestor point axiom as a
+        rigorous definition of what it means for $S$
+        to not have a permanent split.
 
 Re: Presentation issue 4: 'species' as misnomer:
 
-    We have switched from using the terminology "species" to using the terminology
-    "specieslike cluster". This is a pretty substantial narrative change
-    (though not a mathematical change), and we have
-    made numerous changes throughout the whole paper to accomodate it, including
-    in the abstract and in the title (the new title is "Specieslike clusters
-    based on identical ancestor points"). The basic structure of the paper has
-    also been changed as a result of this:
-    * We now define a 'specieslike cluster' to be a connected set of organisms
-        that satisfies the IAP axiom and the convexity axiom.
-    * We point out that some very small sets (including singletons) are
-        specieslike clusters, motivating consideration of maximal specieslike
-        clusters in order to avoid this problem. However, we also point out that
-        not every organism is guaranteed to inhabit a maximal specieslike cluster.
-        This motivates us to ask what additional constraints (not too biologically
-        implausible) can be added in order to guarantee every organism inhabits
-        a maximal such specieslike cluster.
-    * We demote the CA and REF axioms to "properties", which together give a
-        positive answer to the above-mentioned question, but a priori not
-        necessarily the only possible answer (I would love to find other
-        answers but I haven't yet).
-    * As such, we move the definition of CA and of REF to later in the paper.
-    * We drop the vocabulary "atomic species" and replace it with
-        "IAP \cap CONV \cap CA \cap REF-maximal set".
-    * We delete the sections replying to anticipated objections about the
-        impractical computational aspects and the finiteness problem, since
-        they are no longer relevant now that we no longer explicitly
-        claim a species concept.
-    * We have added some text in various places hinting at the possibility
-        of IAP-CONV-CA-REF-maximal sets being considered species, but also
-        pointing out the drawbacks of doing so, and pointing out that perhaps
-        they would be better considered as chains of species.
+    We have switched from using the terminology
+    "species" to using the terminology "specieslike
+    cluster". This is a pretty substantial narrative
+    change (though not a mathematical change), and
+    we have made numerous changes throughout the
+    whole paper to accomodate it, including in the
+    abstract and in the title (the new title is
+    "Specieslike clusters based on identical
+    ancestor points"). The basic structure of the
+    paper has also been changed as a result of this:
+    * We now define a 'specieslike cluster' to be a
+      connected set of organisms that satisfies the IAP
+      axiom and the convexity axiom.
+    * We point out that some very small sets (including
+      singletons) are specieslike clusters, motivating
+      consideration of maximal specieslike clusters in
+      order to avoid this problem. However, we also point
+      out that not every organism is guaranteed to
+      inhabit a maximal specieslike cluster. This
+      motivates us to ask what additional constraints
+      (not too biologically implausible) can be added in
+      order to guarantee every organism inhabits a
+      maximal such specieslike cluster.
+    * We demote the CA and REF axioms to "properties",
+      which together give a positive answer to the
+      above-mentioned question, but a priori not
+      necessarily the only possible answer (I would love
+      to find other answers but I haven't yet).
+    * As such, we move the definition of CA and of REF to
+      later in the paper.
+    * We drop the vocabulary "atomic species" and replace
+      it with "IAP \cap CONV \cap CA \cap REF-maximal set".
+    * We delete the sections replying to anticipated
+      objections about the impractical computational
+      aspects and the finiteness problem, since they are
+      no longer relevant now that we no longer explicitly
+      claim a species concept.
+    * We have added some text in various places hinting
+      at the possibility of IAP-CONV-CA-REF-maximal sets
+      being considered species, but also pointing out the
+      drawbacks of doing so, and pointing out that perhaps
+      they would be better considered as chains of
+      species.
 
 Re: Specific remark 1: So "collapse" into what?
 
-    I have revised the paragraph, removing the reference to Velasco and
-    the language about "collapsing". It is no longer relevant since the
-    paper no longer claims to introduce a new species concept.
+    I have revised the paragraph, removing the reference
+    to Velasco and the language about "collapsing". It is
+    no longer relevant since the paper no longer claims
+    to introduce a new species concept.
 
-Re: Specific remark 2: specifying that S subset G means S has all the edges
- that G has:
+Re: Specific remark 2: specifying that S subset G means
+  S has all the edges that G has:
 
     Done.
 
 Re: Specific remark 3: Redundant bullet:
 
-    I wanted to keep the 4th bullet point ("G is infinite") so as to emphasize
-    it as a significant assumption; so in the beginning of the definition I have
-    changed "...is an infinite directed graph..." to "...is a directed graph..."
+    I wanted to keep the 4th bullet point ("G is
+    infinite") so as to emphasize it as a
+    significant assumption; so in the beginning of the
+    definition I have changed "...is an infinite
+    directed graph..." to "...is a directed graph..."
     so as to avoid the redundancy. Thanks!
 
 Re: Specific remark 4: Or vs. Xor:
 
-    I have changed ``one of the following'' to ``at least one of the following''
-    in order to make it clear that the disjunction is non-exclusive. Thank you.
+    I have changed ``one of the following'' to ``at least
+    one of the following'' in order to make it clear that
+    the disjunction is non-exclusive. Thank you.
 
-Re: Specific remark 5: tricky edge-cases in the space-colony example:
+Re: Specific remark 5: tricky edge-cases in the
+  space-colony example:
 
-    I added a parenthetical remark to specify that the space colonists
-    have no children on earth at launch-time. Thank you.
+    I added a parenthetical remark to specify that the
+    space colonists have no children on earth at
+    launch-time. Thank you.
 
-Re: Specific remark 6: Hennig left permanency of splits implicit, Kornet made
- that explicit:
+Re: Specific remark 6: Hennig left permanency of splits
+  implicit, Kornet made that explicit:
 
-    I have revised the language as you (correctly) requested. Thank you.
+    I have revised the language as you (correctly)
+    requested. Thank you.
 
 Re: Specific remark 7: Figures upside down:
 
-    I had sketched networks top-to-bottom because the venue is a mathematics
-    journal (note that this convention is also consistent with how "family trees"
-    are typically drawn), except I had drawn Figure 1 bottom-to-top because
-    it was intended to recall Hennig's figures, which are drawn bottom-to-top.
-    But on further reflection, I realize probably most readers of JOMB will not
-    actually have read Hennig. So, I have redrawn Figure 1 top-to-bottom for
-    the sake of consistency. Thanks!
+    I had sketched networks top-to-bottom because the
+    venue is a mathematics journal (note that this
+    convention is also consistent with how "family trees"
+    are typically drawn), except I had drawn Figure 1
+    bottom-to-top because it was intended to recall
+    Hennig's figures, which are drawn bottom-to-top. But
+    on further reflection, I realize probably most
+    readers of JOMB will not actually have read Hennig.
+    So, I have redrawn Figure 1 top-to-bottom for the
+    sake of consistency. Thanks!
 
 Re: Specific remark 8: A better definition of ~:
 
-    The suggested alternate definition is very nice, I've added a note
-    after the definition to mention it, however I prefer the definition
-    in terms of symmetric differences because it doesn't refer to
-    birthdates, and I think it is a good property to have the definitions
-    be as independent of birthdates as possible (you allude to this in
-    the "Overview" of your review).
+    The suggested alternate definition is very nice, I've
+    added a note after the definition to mention it,
+    however I prefer the definition in terms of symmetric
+    differences because it doesn't refer to birthdates,
+    and I think it is a good property to have the
+    definitions be as independent of birthdates as
+    possible (you allude to this in the "Overview" of
+    your review).
 
-    I added a paragraph explaining *intuitively* why it's clear that ~ is
-    an equivalence relation (while still leaving the formal details
-    to the reader).
+    I added a paragraph explaining *intuitively* why it's
+    clear that ~ is an equivalence relation (while still
+    leaving the formal details to the reader).
 
-Re: Specific remark 9: On the existence of a certain alpha:
+Re: Specific remark 9: On the existence of a certain
+  alpha:
 
-    Since v and w_1 are already fixed, there is no need to use the implicit
-    corollary you mentioned. Rather, it is enough that C is an increasing union
-    (as opposed to an arbitrary union) of the C_alpha's. But of course, you are
-    right that I should have made that more explicit. So, I have changed the
-    language
-        "Now let alpha in X be such that v,w_1 in C_alpha"
+    Since v and w_1 are already fixed, there is no need
+    to use the implicit corollary you mentioned. Rather,
+    it is enough that C is an increasing union (as
+    opposed to an arbitrary union) of the C_alpha's. But
+    of course, you are right that I should have made that
+    more explicit. So, I have changed the language
+        "Now let alpha in X be such that v,w_1 in
+        C_alpha"
     to:
-        "Since C is the increasing union of the C_alpha, there is some
-        alpha in X such that v,w_1 in C_alpha"
+        "Since C is the increasing union of the C_alpha,
+        there is some alpha in X such that v,w_1 in
+        C_alpha"
 
-Re: Specific remark 10: Need for greater care in proving Theorem 7 (part 2):
+Re: Specific remark 10: Need for greater care in proving
+  Theorem 7 (part 2):
 
-    Nice catch. I've rewritten this part of the proof in much greater detail,
-    and it really brings out some interesting mathematics
-    here which I had originally swept under the rug. Thank you.
+    Nice catch. I've rewritten this part of the proof in
+    much greater detail, and it really brings out some
+    interesting mathematics here which I had originally
+    swept under the rug. Thank you.
 
 Re: Specific remark 11: T_i stabilizes for i>1:
 
-    Nice! How did I not notice that? This nicely simplifies part of the proof
-    of Theorem 10 [now Theorem 13], thank you very much.
+    Nice! How did I not notice that? This nicely
+    simplifies part of the proof of Theorem 10 [now
+    Theorem 13], thank you very much.
 
 Re: Specific remark 12: A nuance about ring species
 
-    Good point. I've changed "S_i can only cross with individuals in S_j"
-    to "S_i can only have children in S_j". Thanks.
+    Good point. I've changed "S_i can only cross with
+    individuals in S_j" to "S_i can only have children
+    in S_j". Thanks.
 
-Re: Specific remark 13: A question about wording in the "finite species" objection
+Re: Specific remark 13: A question about wording in the
+  "finite species" objection
 
-    The section in question has been removed as it is no longer relevant
-    after the switch from "species" to "specieslike clusters".
+    The section in question has been removed as it is no
+    longer relevant after the switch from "species" to
+    "specieslike clusters".
 
-Re: Specific remark 14: Suggestion to add a figure displaying a finite
- (i.e. non-permanent) split.
+Re: Specific remark 14: Suggestion to add a figure
+  displaying a finite (i.e. non-permanent) split.
 
-    I have added a finite (i.e. non-permanent) split in the new Figure 6.
+    I have added a finite (i.e. non-permanent) split in
+    the new Figure 6.
 
-Re: Specific remarks 15-18: Some remarks on now-deleted sections
+Re: Specific remarks 15-18: Some remarks on now-deleted
+  sections
 
-    The sections in question have been removed as they are no longer relevant
-    after the switch from "species" to "specieslike clusters".
+    The sections in question have been removed as they
+    are no longer relevant after the switch from
+    "species" to "specieslike clusters".
 
 
 ==== Other changes ====
 
     Fixed a mis-spelling in the abstract.
 
-    In the abstract: changed "another less controversial axiom" to "a convexity axiom".
+    In the abstract: changed "another less controversial
+    axiom" to "a convexity axiom".
 
     Changed "homo sapiens" to "Homo sapiens".
 
-    Changed one instance of "Wright-Fisher population" to "two-parent variation
-    of the Wright-Fisher population".
+    Changed one instance of "Wright-Fisher population"
+    to "two-parent variation of the Wright-Fisher
+    population".
 
-    Slight rewording of the Socrates-Alcibiades-Zeus remark to make a confusing
-    nuance there less confusing.
+    Slight rewording of the Socrates-Alcibiades-Zeus
+    remark to make a confusing nuance there less confusing.
 
     Changed one instance of "adineta vaga" to "Adineta vaga".
