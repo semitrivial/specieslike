@@ -336,3 +336,5 @@ Re: Specific remarks 15-18: Some remarks on now-deleted sections
 
     Slight rewording of the Socrates-Alcibiades-Zeus remark to make a confusing
     nuance there less confusing.
+
+    Changed one instance of "adineta vaga" to "Adineta vaga".
