@@ -36,14 +36,14 @@ Re: Examples and "exercises":
 
     Re: "it would be helpful for the paper to include such examples":
 
-    Thanks for the suggestion. I've added some examples (Example 11)
+    Thanks for the suggestion. I've added some examples (Example 14)
     at the end of Section 6. I think your examples would be ideal if I were
     limited to not include figures, but since I'm not so limited, I opted to
     prefer some figures, which I think has a better return on investment for
     the reader since it removes the need to spell out the formal definitions
     in plain English.
 
-    Re: Not calling the uniqueness of common ancestors an exercise because it's
+Re: Not calling the uniqueness of common ancestors an exercise because it's
     too easy:
 
     Good point. I've modified the text as suggested.
@@ -59,16 +59,18 @@ Re: Demoting the common ancestor axiom to "convention":
 
     Upon further thought (and another look at the literature), I've come to
     agree with you completely. I have demoted the CA axiom to a "property",
-    no longer implied to be an inherent property of species nor to be
+    no longer implied to be an inherent aspect of species nor to be
     desirable for its own sake.
 
 Re: one could ask whether maximal sets satisfying only the other three
  axioms would necessarily exist for every organism, and providing a
  proof or a counterexample would be insightful:
 
-    I have added examples (Example 12) at the end of Section 6, showing that
-    Theorem 10 fails if any of CONV, CA, or REF is dropped. I point out in
-    the preamble before Example 12 that Theorem 10 would be trivially true
+    I have added examples (Example 15) at the end of Section 6, showing that
+    Theorem 10 [now Theorem 13] fails if any of CONV, CA, or REF is
+    dropped. I point out in
+    the preamble before Example 15 that Theorem 10 [now Theorem 13] would
+    be trivially true
     but useless if IAP were dropped (then the maximal sets in question would
     be exactly the clades of parentless organisms).
 
@@ -83,8 +85,8 @@ Re: "higher-order mules" distracting:
 
     Based on your advice, I have removed all discussion of higher-order mules.
     I have added a new paragraph shortly after the objective species theorem
-    (Theorem 3) mentioning the relationship between that theorem and mules, but
-    I have greatly de-emphasized this, speaking only of plain mules and using
+    (now Theorem 6) mentioning the relationship between that theorem and mules,
+    but I have greatly de-emphasized this, speaking only of plain mules and using
     the word "analogous" to make implicit what was previously explicit, which
     does indeed reduce distraction. Thanks!
 
@@ -171,7 +173,7 @@ Re: Presentation issue 2 side-remark: The possibility of constructing contrived
     note to my submission about this nuance; at least for this round of
     feedback, I've decided not to add it, since it really seems to be more of
     a note about Chang's paper than about mine. Incidentally, the
-    speed-of-light argument in 7.3 (now 7.2) has been replaced by a much
+    speed-of-light argument in 7.3 [now 7.2] has been replaced by a much
     slicker argument which avoids that whole issue, thanks to a suggestion
     from the other reviewer.
 
@@ -192,8 +194,8 @@ Re: Presentation issue 3: Importance of not hiding away the idea that the IAP
 Re: Presentation issue 4: 'species' as misnomer:
 
     We have switched from using the terminology "species" to using the terminology
-    "specieslike cluster". This is a pretty substantial narrative (though not
-    mathematical) change, and we have
+    "specieslike cluster". This is a pretty substantial narrative change
+    (though not a mathematical change), and we have
     made numerous changes throughout the whole paper to accomodate it, including
     in the abstract and in the title (the new title is "Specieslike clusters
     based on identical ancestor points"). The basic structure of the paper has
@@ -215,9 +217,9 @@ Re: Presentation issue 4: 'species' as misnomer:
     * We drop the vocabulary "atomic species" and replace it with
         "IAP \cap CONV \cap CA \cap REF-maximal set".
     * We delete the sections replying to anticipated objections about the
-        impractical computational aspects or finiteness problem, since
-        they are no longer relevant now that we are no longer explicitly
-        claiming a new species concept.
+        impractical computational aspects and the finiteness problem, since
+        they are no longer relevant now that we no longer explicitly
+        claim a species concept.
     * We have added some text in various places hinting at the possibility
         of IAP-CONV-CA-REF-maximal sets being considered species, but also
         pointing out the drawbacks of doing so, and pointing out that perhaps
@@ -294,13 +296,13 @@ Re: Specific remark 9: On the existence of a certain alpha:
 Re: Specific remark 10: Need for greater care in proving Theorem 7 (part 2):
 
     Nice catch. I've rewritten this part of the proof in much greater detail,
-    and it really brings out the fact that there's a lot of interesting mathematics
+    and it really brings out some interesting mathematics
     here which I had originally swept under the rug. Thank you.
 
 Re: Specific remark 11: T_i stabilizes for i>1:
 
     Nice! How did I not notice that? This nicely simplifies part of the proof
-    of Theorem 10, thank you very much.
+    of Theorem 10 [now Theorem 13], thank you very much.
 
 Re: Specific remark 12: A nuance about ring species
 
@@ -315,7 +317,7 @@ Re: Specific remark 13: A question about wording in the "finite species" objecti
 Re: Specific remark 14: Suggestion to add a figure displaying a finite
  (i.e. non-permanent) split.
 
-    I have added a finite (i.e. non-permanent) split in the new Figure 7.
+    I have added a finite (i.e. non-permanent) split in the new Figure 6.
 
 Re: Specific remarks 15-18: Some remarks on now-deleted sections
 
