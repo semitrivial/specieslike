@@ -39,3 +39,14 @@ Re: Add reference to Example 14.2 when first describing the shape of the maximal
 
     Done. Thank you.
 
+Re: Removing the {i,j}={1,n} conjunct in the definition of ring species:
+
+    Thank you, looking at the Wikipedia article, it appears you are correct,
+    sorry for my confusion. I have removed the {i,j}={1,n} special case in the
+    definition of ring species. As a bonus, this allows the mathematics in the
+    rest of the subsection to be simplified, as there is now no need to invoke
+    modular arithmetic.
+
+
+
+
