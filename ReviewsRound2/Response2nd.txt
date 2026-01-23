@@ -33,3 +33,9 @@ Re: Referring to Example 15 in Remark 3 (when Example 15 is much later in the pa
     This also allowed me to clean up Example 15 itself, which previously consisted
     of four parts, the first of which was a kind of awkward add-on specifically meant
     for Example 3; this first part has been removed, making Example 15 much nicer.
+
+Re: Add reference to Example 14.2 when first describing the shape of the maximal
+    sets in question (in the paragraph before Theorem 13):
+
+    Done. Thank you.
+
