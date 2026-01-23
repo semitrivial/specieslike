@@ -57,5 +57,13 @@ Re: Missing closing boxes for some informal arguments:
     to make it clearer that the argument continues, I've split that preceding
     paragraph into two paragraphs (the second paragraph starting "To be sure...")
 
+Re: Limiting organisms to at most two parents in Figures 4,5,6 (now 5,6,7):
+
+    For figure 4 (now 5), I preferred to keep the figure as is, because it is
+    more mathematically elegant this way. I added disclaimers both in the figure
+    caption, as well as in the paragraph where the figure is referred to, mentioning
+    that the example is chosen for its mathematical elegance and that more than
+    two parents is biologically unrealistic.
+
 
 
