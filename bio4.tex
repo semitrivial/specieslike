@@ -582,10 +582,29 @@ clusters.}
     but which have no specieslike cluster proper supersets).
     Unfortunately, depending on $G$, there may be some vertices which
     do not inhabit any maximal specieslike cluster
-    (see Example \ref{necessityexample} below). This would make
+    (\redder{for example, the topmost vertex in
+    Figure \ref{bigclusercounterexamplefig} does not belong to any
+    maximal specieslike cluster\footnote{To see this, note
+    that if such a specieslike cluster contained only finitely many vertices from
+    the left branch in the figure, then it could be enlarged by
+    adding one more vertex of that branch. Thus, a maximal such cluster
+    would have to contain infinitely many vertices from the left branch, and so
+    by convexity would contain the entire left branch. By identical reasoning,
+    it would contain the entire right branch as well.
+    But then it would clearly not satisfy the identical ancestor point axiom.}}).
+    This would make
     maximal specieslike clusters undesirable as a species notion if
     we assume that every organism should inhabit some species.}
 \end{remark}
+
+\begin{figure}
+    \begin{center}
+        \includegraphics[scale=0.5]{bigclustercounterexample.pdf}
+    \end{center}
+    \caption{An example of an infinitary biosphere in which a vertex fails
+    to be contained in any maximal specieslike cluster.}
+    \label{bigclusercounterexamplefig}
+\end{figure}
 
 \red{Remark \ref{largeclustersrmk} naturally leads to the following question.}
 
@@ -1480,9 +1499,6 @@ parentless organisms).}
     \red{(Necessity of $\mathrm{CONV}$,
     $\mathrm{CA}$, and $\mathrm{REF}$)}
     \begin{itemize}
-        \item
-        \red{If $G$ is as in Figure \ref{negativefigure} part a (or b),
-        then $v_1$ is not a member of any maximal specieslike cluster.}
         \item
         \red{Call a set $S\subseteq G$ an
         \emph{$\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{CA}$-maximal set}

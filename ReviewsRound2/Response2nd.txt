@@ -15,3 +15,21 @@ Re: Modifications to the final two sentences in the abstract:
 
     Thank you, I made the recommended changes almost exactly as you suggested.
 
+----------------------------
+
+Reply to Refrep2 full
+
+Thank you for your detailed review.
+
+Re: 'phylogenetical relationships' vs. 'genealogical relationships' in the abstract:
+
+    Thanks for catching this. I've changed the phrasing to "genealogical" as you
+    suggested.
+
+Re: Referring to Example 15 in Remark 3 (when Example 15 is much later in the paper):
+
+    Thanks, you're right. I have taken your advice and inserted a new figure near
+    Remark 3 so that it is not necessary to refer all the way ahead to Example 15.
+    This also allowed me to clean up Example 15 itself, which previously consisted
+    of four parts, the first of which was a kind of awkward add-on specifically meant
+    for Example 3; this first part has been removed, making Example 15 much nicer.
