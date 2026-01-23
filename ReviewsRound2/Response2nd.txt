@@ -47,6 +47,15 @@ Re: Removing the {i,j}={1,n} conjunct in the definition of ring species:
     rest of the subsection to be simplified, as there is now no need to invoke
     modular arithmetic.
 
+Re: Missing closing boxes for some informal arguments:
+
+    I double-checked that each of the five informal arguments does end with a
+    closing block. This is assuming that the paragraph starting "The goatsbeard
+    plant..." is part of the Third informal argument. I think the confusion might
+    have been caused by the preceding paragraph being rather large (making it
+    seem as if that paragraph was supposed to be the entire argument), so in order
+    to make it clearer that the argument continues, I've split that preceding
+    paragraph into two paragraphs (the second paragraph starting "To be sure...")
 
 
 
