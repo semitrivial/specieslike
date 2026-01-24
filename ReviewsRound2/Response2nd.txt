@@ -87,5 +87,11 @@ Re: Saying that a certain set "can be any positive integer":
 
     Whoops, thank you for catching that. I have fixed the grammar here.
 
+Re: "Top of p.33. In your analysis parents will live forever. And why should you
+    disallow interbreeding? Either given an explanation or skip this sentence."
 
+    I've decided to delete the subsection (Section 7.2) (which deletion was
+    actually recommended by Reviewer 1 in the previous round of reviews
+    anyway) because I couldn't come up with a way of explaining the interbreeding
+    clause without going off on a long distracting tangent.
 
