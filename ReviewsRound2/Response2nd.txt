@@ -68,3 +68,8 @@ Re: Limiting organisms to at most two parents in Figures 4,5,6 (now 5,6,7):
     For figures 5,6 (now 6,7), I have modified the figures to avoid any vertex
     having >2 parents.
 
+Re: Including 'connectedness' in the list of assumptions after the proof of
+    Theorem 6:
+
+    Done. Thank you.
+
