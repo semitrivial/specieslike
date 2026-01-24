@@ -73,3 +73,9 @@ Re: Including 'connectedness' in the list of assumptions after the proof of
 
     Done. Thank you.
 
+Re: Changing "non-descendants" to "non-descendants of w_n" on p.20, paragraph 2,
+    line -5,-4:
+
+    Actually it should be "non-descendants of w_{n+1}". I've rewritten the whole
+    sentence to make it (I hope) absolutely beyond ambiguity what is meant here.
+
