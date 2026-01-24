@@ -83,3 +83,9 @@ Re: Double use of "in fact" in last paragraph on p.24:
 
     I have removed the 2nd use of "in fact". Thank you.
 
+Re: Saying that a certain set "can be any positive integer":
+
+    Whoops, thank you for catching that. I have fixed the grammar here.
+
+
+
