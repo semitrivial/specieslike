@@ -79,3 +79,7 @@ Re: Changing "non-descendants" to "non-descendants of w_n" on p.20, paragraph 2,
     Actually it should be "non-descendants of w_{n+1}". I've rewritten the whole
     sentence to make it (I hope) absolutely beyond ambiguity what is meant here.
 
+Re: Double use of "in fact" in last paragraph on p.24:
+
+    I have removed the 2nd use of "in fact". Thank you.
+
