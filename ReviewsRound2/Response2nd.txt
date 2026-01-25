@@ -117,5 +117,5 @@ Re: Proposed alternative proof on p.15:
         descendants in S_2 (since w in gen(S_2)), it follows that
         v_i has infinitely many descendants in S_2."
 
-    ...thank you, this does seem to be slightly easier to follow.
+    ...thank you, this does seem to be easier to follow.
 
