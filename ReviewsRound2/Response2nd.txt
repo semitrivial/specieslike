@@ -99,3 +99,23 @@ Re: "oganism":
 
     Thanks, I have corrected that to "organism".
 
+Re: Proposed alternative proof on p.15:
+
+    In order to use Lemma 5 to establish that v_i is a generator in S_2,
+    first we need to establish that v_i is in S_2 (this is
+    a required hypothesis of Lemma 5). This limits how much the existing
+    proof can be improved by your remark. I have changed the 3rd-from-last
+    sentence in the proof from...
+
+        "Since v_i is a generator of S_1, it follows that v_i is an
+        ancestor of infinitely many members of gen(S_1)/\gen(S_2),
+        all of whom are members of S_2"
+
+    ...to...
+
+        "Since v_i is an ancestor of w, and w has infinitely many
+        descendants in S_2 (since w in gen(S_2)), it follows that
+        v_i has infinitely many descendants in S_2."
+
+    ...thank you, this does seem to be slightly easier to follow.
+
