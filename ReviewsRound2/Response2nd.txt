@@ -1,3 +1,11 @@
+Reply to editor
+
+Re: LaTeX fonts in figures:
+
+    Thank you. I have replaced all text in figures with LaTeX fonts.
+
+----------------------------
+
 Reply to JOMB-review_Samuel-Alexander-revision
 
 Thank you for your timely review.
