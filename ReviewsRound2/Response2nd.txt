@@ -118,7 +118,7 @@ Re: Proposed alternative proof on p.15:
         descendants in S_2 (since w in gen(S_2)), it follows that
         v_i has infinitely many descendants in S_2."
 
-    ...thank you, this does seem to be easier to follow.
+    Thank you, this does seem to be easier to follow.
 
 Re: Proposed alternative proof on p.25:
 
@@ -131,7 +131,13 @@ Re: Proposed alternative proof at bottom of p.21:
     Very nice, I have simplified the proof in question using your
     approach, which avoids the need to bring up the topic of cofinality.
 
+Re: Proposed alternate proof on p.25 just before Claim 2:
 
-
-
-
+    I'm not sure what you mean by "The counterexample that you constructed there."
+    The best I can guess is that you mean the T which is defined just before
+    Claim 3 (on p.26 in the version of the submission in question). If so, I
+    think it's better to "use Konig shallow", i.e., first use Konig's Lemma
+    to construct a contradictory object, then directly show this object is
+    contradictory. This is as opposed to "use Konig deep" as in your suggestion,
+    i.e., first directly construct a contradictory object, then use Konig's
+    Lemma for a sub-construction to show that that object is contradictory.
