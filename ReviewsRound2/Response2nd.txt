@@ -126,6 +126,11 @@ Re: Proposed alternative proof on p.25:
     proof based on this observation. Besides removing the mathematical induction,
     this also allowed removal of Figure 2.
 
+Re: Proposed alternative proof at bottom of p.21:
+
+    Very nice, I have simplified the proof in question using your
+    approach, which avoids the need to bring up the topic of cofinality.
+
 
 
 
