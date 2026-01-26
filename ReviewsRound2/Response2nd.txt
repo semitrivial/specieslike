@@ -57,15 +57,15 @@ Re: Missing closing boxes for some informal arguments:
     to make it clearer that the argument continues, I've split that preceding
     paragraph into two paragraphs (the second paragraph starting "To be sure...")
 
-Re: Limiting organisms to at most two parents in Figures 4,5,6 (now 5,6,7):
+Re: Limiting organisms to at most two parents in Figures 4,5,6:
 
-    For figure 4 (now 5), I preferred to keep the figure as is, because it is
+    For figure 4, I preferred to keep the figure as is, because it is
     more mathematically elegant this way. I added disclaimers both in the figure
     caption, as well as in the paragraph where the figure is referred to, mentioning
     that the example is chosen for its mathematical elegance and that more than
     two parents is biologically unrealistic.
 
-    For figures 5,6 (now 6,7), I have modified the figures to avoid any vertex
+    For figures 5,6, I have modified the figures to avoid any vertex
     having >2 parents.
 
 Re: Including 'connectedness' in the list of assumptions after the proof of
@@ -76,8 +76,9 @@ Re: Including 'connectedness' in the list of assumptions after the proof of
 Re: Changing "non-descendants" to "non-descendants of w_n" on p.20, paragraph 2,
     line -5,-4:
 
-    Actually it should be "non-descendants of w_{n+1}". I've rewritten the whole
-    sentence to make it (I hope) absolutely beyond ambiguity what is meant here.
+    The offending text has been removed anyway as a result of incorporating
+    your proposed alternative proof (see "Re: Proposed alternative proof on p.25")
+    below).
 
 Re: Double use of "in fact" in last paragraph on p.24:
 
@@ -103,9 +104,9 @@ Re: Proposed alternative proof on p.15:
 
     In order to use Lemma 5 to establish that v_i is a generator in S_2,
     first we need to establish that v_i is in S_2 (this is
-    a required hypothesis of Lemma 5). This limits how much the existing
-    proof can be improved by your remark. I have changed the 3rd-from-last
-    sentence in the proof from...
+    a required hypothesis of Lemma 5). Unless I'm overlooking something,
+    this limits how much the existing proof can be improved by your remark.
+    I have changed the 3rd-from-last sentence in the proof from...
 
         "Since v_i is a generator of S_1, it follows that v_i is an
         ancestor of infinitely many members of gen(S_1)/\gen(S_2),
@@ -118,4 +119,14 @@ Re: Proposed alternative proof on p.15:
         v_i has infinitely many descendants in S_2."
 
     ...thank you, this does seem to be easier to follow.
+
+Re: Proposed alternative proof on p.25:
+
+    Very nice! This is a nice simplification to the proof. I have modified the
+    proof based on this observation. Besides removing the mathematical induction,
+    this also allowed removal of Figure 2.
+
+
+
+
 

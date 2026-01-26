@@ -704,7 +704,7 @@ time $r$.}
     Since $v_i$ has an ancestor in $S_2$ (namely $v$)
     and a descendant in $S_2$ (namely $w$), and since
     $S_2$ satisfies the convexity axiom, we have $v_i\in S_2$.
-    \redderi{Since $v_i$ is an ancestor of $w$, and $w$ has infinitely many
+    \redder{Since $v_i$ is an ancestor of $w$, and $w$ has infinitely many
         descendants in $S_2$ (since $w\in\mathrm{gen}(S_2)$), it follows that
         $v_i$ has infinitely many descendants in $S_2$.}
     % Since $v_i$ is a generator of $S_1$, it follows that $v_i$
@@ -979,27 +979,43 @@ that organism itself, rather than $B$.
     \red{Since $C$ is the increasing union of the $C_\alpha$,
     there is some $\alpha\in X$ such that $v,w_1\in C_\alpha$.}
     % Now let $\alpha\in X$ be such that $v,w_1\in C_\alpha$.
-    We claim that $w_n\in C_\alpha$ for all $n$; we will prove this
-    by induction on $n$ (see Figure \ref{inductionfigure}).
-    The base case is given. Assume $w_n\in C_\alpha$.
-    Let $\beta\in X$ be such that $w_{n+1}\in C_\beta$, we may assume
+    We claim that $w_n\in C_\alpha$ for all $n$\redder{. Fix any $n$.}
+    Let $\beta\in X$ be such that $\redder{w_{n}}\in C_\beta$, we may assume
     $\beta\geq\alpha$.
-    Since $w_n$ has infinitely many descendants (namely $w_{n+1},w_{n+2},\ldots$),
-    the reflection \red{property} for $C_\alpha$ ensures $w_n$ has infinitely
-    many descendants in $C_\alpha$.
-    By a similar argument, $w_{n+1}$ has infinitely many descendants in
-    $C_\beta$.
-    \redder{Since $C_\beta$ satisfies the identical ancestor point axiom,
-    $C_\beta$ contains at most finitely many non-descendants of $w_{n+1}$.}
-    % By the identical ancestor point axiom for $C_\beta$,
-    % $w_{n+1}$ can have at most
-    % finitely many non-descendants in $C_\beta$.
-    Thus,
-    since $C_\alpha\subseteq C_\beta$, one of $w_n$'s infinitely many
-    descendants $d$ in $C_\alpha$ must be a descendant of $w_{n+1}$.
-    So $w_{n+1}$ has a descendant in $C_\alpha$ (namely $d$) and an ancestor
-    in $C_\alpha$ (namely $w_n$). By the convexity axiom for $C_\alpha$,
-    $w_{n+1}\in C_\alpha$. This completes the inductive argument.
+    \redder{Since $w_1$ has infinitely many descendants (namely
+    $w_2,w_3,\ldots$), the reflection property for $C_\alpha$ guarantees
+    $w_1$ has infinitely many descendants in $C_\alpha$, thus
+    $|C_\alpha|=\infty$. Since $w_n$ has infinitely many descendants
+    (namely $w_{n+1},w_{n+2},\ldots$), the reflection property for $C_\beta$
+    guarantees $w_n$ has infinitely many descendants in $C_\beta$.
+    By the identical ancestor point axiom for $C_\beta$, it follows that
+    $C_\beta$ cannot contain infinitely many non-descendants of $w_n$.
+    But $C_\alpha\subseteq C_\beta$ since $\mathscr C$ is an ascending chain.
+    Thus since $|C_\alpha|=\infty$, $C_\alpha$ must contain some descendant
+    of $w_n$. Since $w_n$ has a descendant in $C_\alpha$, and also an ancestor
+    (namely $w_1$) in $C_\alpha$, the convexity axiom for $C_\alpha$
+    forces $w_n\in C_\alpha$, as claimed.}
+    % ; we will prove this
+    % by induction on $n$ (see Figure \ref{inductionfigure}).
+    % The base case is given. Assume $w_n\in C_\alpha$.
+    % Let $\beta\in X$ be such that $w_{n+1}\in C_\beta$, we may assume
+    % $\beta\geq\alpha$.
+    % Since $w_n$ has infinitely many descendants (namely $w_{n+1},w_{n+2},\ldots$),
+    % the reflection \red{property} for $C_\alpha$ ensures $w_n$ has infinitely
+    % many descendants in $C_\alpha$.
+    % By a similar argument, $w_{n+1}$ has infinitely many descendants in
+    % $C_\beta$.
+    % \redder{Since $C_\beta$ satisfies the identical ancestor point axiom,
+    % $C_\beta$ contains at most finitely many non-descendants of $w_{n+1}$.}
+    % % By the identical ancestor point axiom for $C_\beta$,
+    % % $w_{n+1}$ can have at most
+    % % finitely many non-descendants in $C_\beta$.
+    % Thus,
+    % since $C_\alpha\subseteq C_\beta$, one of $w_n$'s infinitely many
+    % descendants $d$ in $C_\alpha$ must be a descendant of $w_{n+1}$.
+    % So $w_{n+1}$ has a descendant in $C_\alpha$ (namely $d$) and an ancestor
+    % in $C_\alpha$ (namely $w_n$). By the convexity axiom for $C_\alpha$,
+    % $w_{n+1}\in C_\alpha$. This completes the inductive argument.
 
     Since $v$ has infinitely many descendants and $v\in C_\alpha$,
     the reflection \red{property} for $C_\alpha$ ensures $v$ has infinitely
@@ -1009,15 +1025,15 @@ that organism itself, rather than $B$.
     This contradicts the identical ancestor point axiom for $C_\alpha$.
 \end{proof}
 
-\begin{figure}
-    \begin{center}
-        \includegraphics[scale=0.5]{induction.pdf}
-    \end{center}
-    \caption{Proof of a claim in the proof of the
-    $\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{CA}\cap\mathrm{REF}$
-    part of Theorem \ref{upwardgenericpositiveresultslemma}.}
-    \label{inductionfigure}
-\end{figure}
+% \begin{figure}
+%     \begin{center}
+%         \includegraphics[scale=0.5]{induction.pdf}
+%     \end{center}
+%     \caption{Proof of a claim in the proof of the
+%     $\mathrm{IAP}\cap\mathrm{CONV}\cap\mathrm{CA}\cap\mathrm{REF}$
+%     part of Theorem \ref{upwardgenericpositiveresultslemma}.}
+%     \label{inductionfigure}
+% \end{figure}
 
 \begin{theorem}
 \label{downwardgenericityresultslemma}
