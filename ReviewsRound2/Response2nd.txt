@@ -149,3 +149,10 @@ Re: Proposed alternate proof on p.25 just before Claim 2:
     contradictory. This is as opposed to "use Konig deep" as in your suggestion,
     i.e., first directly construct a contradictory object, then use Konig's
     Lemma for a sub-construction to show that that object is contradictory.
+
+----------------------------
+
+Other changes
+
+In Definition 5, the hypothesis "v in S" was redundantly stated twice. I have
+fixed that.
