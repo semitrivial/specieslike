@@ -2,7 +2,8 @@ Reply to editor
 
 Re: LaTeX fonts in figures:
 
-    Thank you. I have replaced all text in figures with LaTeX fonts.
+    Thank you. I have replaced all text in figures with LaTeX
+    fonts.
 
 ----------------------------
 
@@ -10,20 +11,21 @@ Reply to reviewer #1
 
 Thank you for your timely review.
 
-Re: 'I recommend the author use the word "chain" carefully in this context':
+Re: 'I recommend the author use the word "chain" carefully in
+    this context':
 
-    I have added a parenthetical "(not to be confused with the chains of
-    Section ...)" after the offending text. Thank you.
+    I have added a parenthetical "(not to be confused with the
+    chains of Section ...)" after the offending text. Thank you.
 
 Re: Replacing 'phylogenetic' with 'genealogical' in the abstract:
 
-    Thank you, I have made the recommended replacement and you're quite
-    right.
+    Thank you, I have made the recommended replacement and you're
+    quite right.
 
 Re: Modifications to the final two sentences in the abstract:
 
-    Thank you, I made the recommended changes almost exactly as you
-    suggested.
+    Thank you, I made the recommended changes almost exactly as
+    you suggested.
 
 ----------------------------
 
@@ -31,68 +33,76 @@ Reply to reviewers #3 and 4
 
 Thank you for your detailed review.
 
-Re: 'phylogenetical relationships' vs. 'genealogical relationships' in
-    the abstract:
+Re: 'phylogenetical relationships' vs. 'genealogical
+    relationships' in the abstract:
 
-    Thanks for catching this. I've changed the phrasing to "genealogical"
-    as you suggested.
+    Thanks for catching this. I've changed the phrasing to
+    "genealogical" as you suggested.
 
-Re: Referring to Example 15 in Remark 3 (when Example 15 is much later in
-    the paper):
+Re: Referring to Example 15 in Remark 3 (when Example 15 is
+    much later in the paper):
 
-    Thanks, you're right. I have taken your advice and inserted a new figure
-    near Remark 3 so that it is not necessary to refer all the way ahead to
-    Example 15. This also allowed me to clean up Example 15 itself, which
-    previously consisted of four parts, the first of which was a kind of
-    awkward add-on specifically meant for Example 3; this first part has
-    been removed, making Example 15 much nicer.
+    Thanks, you're right. I have taken your advice and
+    inserted a new figure near Remark 3 so that it is not
+    necessary to refer all the way ahead to Example 15. This
+    also allowed me to clean up Example 15 itself, which
+    previously consisted of four parts, the first of which was
+    a kind of awkward add-on specifically meant for Example 3;
+    this first part has been removed, making Example 15 much
+    nicer.
 
-Re: Add reference to Example 14.2 when first describing the shape of the
-    maximal sets in question (in the paragraph before Theorem 13):
+Re: Add reference to Example 14.2 when first describing the
+    shape of the maximal sets in question (in the paragraph
+    before Theorem 13):
 
     Done. Thank you.
 
-Re: Removing the {i,j}={1,n} conjunct in the definition of ring species:
+Re: Removing the {i,j}={1,n} conjunct in the definition of
+    ring species:
 
-    Thank you, looking at the Wikipedia article, it appears you are correct,
-    sorry for my confusion. I have removed the {i,j}={1,n} special case in
-    the definition of ring species. As a bonus, this allows the mathematics
-    in the rest of the subsection to be simplified, as there is now no need
-    to invoke modular arithmetic.
+    Thank you, looking at the Wikipedia article, it appears
+    you are correct, sorry for my confusion. I have removed
+    the {i,j}={1,n} special case in the definition of ring
+    species. As a bonus, this allows the mathematics in the
+    rest of the subsection to be simplified, as there is now
+    no need to invoke modular arithmetic.
 
 Re: Missing closing boxes for some informal arguments:
 
-    I double-checked that each of the five informal arguments does end with
-    a closing block. This is assuming that the paragraph starting "The
-    goatsbeard plant..." is part of the Third informal argument. I think
-    the confusion might have been caused by the preceding paragraph being
-    rather large (making it seem as if that paragraph was supposed to be the
-    entire argument), so in order to make it clearer that the argument
-    continues, I've split that preceding paragraph into two paragraphs (the
-    second paragraph starting "To be sure...")
+    I double-checked that each of the five informal arguments
+    does end with a closing block. This is assuming that the
+    paragraph starting "The goatsbeard plant..." is part of the
+    Third informal argument. I think the confusion might have
+    been caused by the preceding paragraph being rather large
+    (making it seem as if that paragraph was supposed to be the
+    entire argument), so in order to make it clearer that the
+    argument continues, I've split that preceding paragraph
+    into two paragraphs (the second paragraph starting "To be
+    sure...")
 
 Re: Limiting organisms to at most two parents in Figures 4,5,6:
 
-    For figure 4, I preferred to keep the figure as is, because it is
-    more mathematically elegant this way. I added disclaimers both in the
-    figure caption, as well as in the paragraph where the figure is
-    referred to, mentioning that the example is chosen for its mathematical
-    elegance and that more than two parents is biologically unrealistic.
+    For figure 4, I preferred to keep the figure as is, because
+    it is more mathematically elegant this way. I added
+    disclaimers both in the figure caption, as well as in the
+    paragraph where the figure is referred to, mentioning that
+    the example is chosen for its mathematical elegance and
+    that more than two parents is biologically unrealistic.
 
-    For figures 5,6, I have modified the figures to avoid any vertex
-    having >2 parents.
+    For figures 5,6, I have modified the figures to avoid any
+    vertex having >2 parents.
 
-Re: Including 'connectedness' in the list of assumptions after the proof of
-    Theorem 6:
+Re: Including 'connectedness' in the list of assumptions after
+    the proof of Theorem 6:
 
     Done. Thank you.
 
-Re: Changing "non-descendants" to "non-descendants of w_n" on p.20,
-    paragraph 2, line -5,-4:
+Re: Changing "non-descendants" to "non-descendants of w_n" on
+    p.20, paragraph 2, line -5,-4:
 
     The offending text has been removed anyway as a result of
-    incorporating your proposed alternative proof (see "Re: Proposed
-    alternative proof on p.25") below).
+    incorporating your proposed alternative proof (see "Re:
+    Proposed alternative proof on p.25") below).
 
 Re: Double use of "in fact" in last paragraph on p.24:
 
@@ -100,17 +110,18 @@ Re: Double use of "in fact" in last paragraph on p.24:
 
 Re: Saying that a certain set "can be any positive integer":
 
-    Whoops, thank you for catching that. I have fixed the grammar here.
+    Whoops, thank you for catching that. I have fixed the
+    grammar here.
 
-Re: "Top of p.33. In your analysis parents will live forever. And why
-    should you disallow interbreeding? Either given an explanation or
-    skip this sentence."
+Re: "Top of p.33. In your analysis parents will live forever.
+    And why should you disallow interbreeding? Either given an
+    explanation or skip this sentence."
 
-    I've decided to delete the subsection (Section 7.2) (which deletion
-    was actually recommended by Reviewer 1 in the previous round of
-    reviews anyway) because I couldn't come up with a way of explaining
-    the interbreeding clause without going off on a long distracting
-    tangent.
+    I've decided to delete the subsection (Section 7.2) (which
+    deletion was actually recommended by Reviewer 1 in the
+    previous round of reviews anyway) because I couldn't come
+    up with a way of explaining the interbreeding clause
+    without going off on a long distracting tangent.
 
 Re: "oganism":
 
@@ -118,50 +129,56 @@ Re: "oganism":
 
 Re: Proposed alternative proof on p.15:
 
-    In order to use Lemma 5 to establish that v_i is a generator in S_2,
-    first we need to establish that v_i is in S_2 (this is
-    a required hypothesis of Lemma 5). Unless I'm overlooking something,
-    this limits how much the existing proof can be improved by your remark.
-    I have changed the 3rd-from-last sentence in the proof from...
+    In order to use Lemma 5 to establish that v_i is a
+    generator in S_2, first we need to establish that v_i is
+    in S_2 (this is a required hypothesis of Lemma 5). Unless
+    I'm overlooking something, this limits how much the
+    existing proof can be improved by your remark. I have
+    changed the 3rd-from-last sentence in the proof from...
 
-        "Since v_i is a generator of S_1, it follows that v_i is an
-        ancestor of infinitely many members of gen(S_1)/\gen(S_2),
-        all of whom are members of S_2"
+        "Since v_i is a generator of S_1, it follows that v_i
+        is an ancestor of infinitely many members of
+        gen(S_1)/\gen(S_2), all of whom are members of S_2"
 
     ...to...
 
-        "Since v_i is an ancestor of w, and w has infinitely many
-        descendants in S_2 (since w in gen(S_2)), it follows that
-        v_i has infinitely many descendants in S_2."
+        "Since v_i is an ancestor of w, and w has infinitely
+        many descendants in S_2 (since w in gen(S_2)), it
+        follows that v_i has infinitely many descendants
+        in S_2."
 
     Thank you, this does seem to be easier to follow.
 
 Re: Proposed alternative proof on p.25:
 
-    Very nice! This is a nice simplification to the proof. I have modified
-    the proof based on this observation. Besides removing the mathematical
-    induction, this also allowed removal of Figure 2.
+    Very nice! This is a nice simplification to the proof. I
+    have modified the proof based on this observation. Besides
+    removing the mathematical induction, this also allowed
+    removal of Figure 2.
 
 Re: Proposed alternative proof at bottom of p.21:
 
-    Very nice, I have simplified the proof in question using your
-    approach, which avoids the need to bring up the topic of cofinality.
+    Very nice, I have simplified the proof in question using
+    your approach, which avoids the need to bring up the topic
+    of cofinality.
 
 Re: Proposed alternate proof on p.25 just before Claim 2:
 
-    I'm not sure what you mean by "The counterexample that you constructed
-    there." The best I can guess is that you mean the T which is defined
-    just before Claim 3 (on p.26 in the version of the submission in
-    question). If so, I think it's better to "use Konig shallow", i.e.,
-    first use Konig's Lemma to construct a contradictory object, then
-    directly show this object is contradictory. This is as opposed to
-    "use Konig deep" as in your suggestion, i.e., first directly construct
-    a contradictory object, then use Konig's Lemma for a sub-construction
-    to show that that object is contradictory.
+    I'm not sure what you mean by "The counterexample that you
+    constructed there." The best I can guess is that you mean
+    the T which is defined just before Claim 3 (on p.26 in the
+    version of the submission in question). If so, I think
+    it's better to "use Konig shallow", i.e., first use
+    Konig's Lemma to construct a contradictory object, then
+    directly show this object is contradictory. This is as
+    opposed to "use Konig deep" as in your suggestion, i.e.,
+    first directly construct a contradictory object, then use
+    Konig's Lemma for a sub-construction to show that that
+    object is contradictory.
 
 ----------------------------
 
 Other changes
 
-In Definition 5, the hypothesis "v in S" was redundantly stated twice. I
-have fixed that.
+In Definition 5, the hypothesis "v in S" was redundantly
+stated twice. I have fixed that.
